@@ -559,7 +559,7 @@
                 <option value="quintana-roo">Quintana Roo</option>
               </select>
               <button type="button" class="btn-play" id="btn-play"><span class="ic" id="btn-play-ic" aria-hidden="true">▶</span> <span id="btn-play-txt">Escuchar la última emisión</span></button>
-              <audio id="player-audio" controls preload="none" aria-label="Reproductor de la última emisión"></audio>
+              <audio id="player-audio" controls preload="none" aria-label="Reproductor de la última emisión" style="display:none"></audio>
               <p class="player-now" id="player-now" aria-live="polite"></p>
             </div>
           </div>
@@ -8567,8 +8567,8 @@
           playerLoad(false);
           pSel.addEventListener('change', function(){ playerLoad(true); });
           if (pBtn) pBtn.addEventListener('click', function(){
-            if (pAudio.paused){ var pr = pAudio.play(); if (pr && pr.catch) pr.catch(function(){}); }
-            else { pAudio.pause(); }
+            var info = LATEST[pSel.value] || LATEST['nayarit'];
+            if (info && info.url){ window.open(info.url, '_blank'); }
           });
           pAudio.addEventListener('play', playerSyncBtn);
           pAudio.addEventListener('pause', playerSyncBtn);
