@@ -557,6 +557,7 @@
                 <option value="campeche">Campeche</option>
                 <option value="yucatan">Yucatán</option>
                 <option value="quintana-roo">Quintana Roo</option>
+                <option value="california">California</option>
               </select>
               <button type="button" class="btn-play" id="btn-play"><span class="ic" id="btn-play-ic" aria-hidden="true">▶</span> <span id="btn-play-txt">Escuchar la última emisión</span></button>
               <audio id="player-audio" controls preload="none" aria-label="Reproductor de la última emisión" style="display:none"></audio>
@@ -740,6 +741,7 @@
               <select id="hist-pais" name="pais">
                 <option value="">Todos los países</option>
                 <option value="mx">México</option>
+                <option value="us">Estados Unidos</option>
               </select>
             </div>
             <div>
@@ -778,6 +780,7 @@
                 <option value="campeche">Campeche</option>
                 <option value="yucatan">Yucatán</option>
                 <option value="quintana-roo">Quintana Roo</option>
+                <option value="california">California</option>
               </select>
             </div>
             <div>
@@ -8541,8 +8544,12 @@
           'tabasco':     { name:'Tabasco',          dur:'36 min 59 s',  url:'https://muse.ai/files/995663493641320/1499615362065117/14hgbdhsnr9xi1ev3uli6esm/noticias-con-nena-noche-28-noviembre-2026-tabasco-96k.mp3' },
           'campeche':    { name:'Campeche',         dur:'35 min 44 s',  url:'https://muse.ai/files/995663493641320/1504058524927529/osgdtdjwi83x47ofhorfj3i0/noticias-con-nena-noche-28-noviembre-2026-campeche-96k.mp3' },
           'yucatan':     { name:'Yucatán',          dur:'36 min 52 s',  url:'https://muse.ai/files/995663493641320/1182666054431360/ksjk99j1lu7jhdfvq3wq094u/noticias-con-nena-noche-28-noviembre-2026-yucatan-96k.mp3' },
-          'quintana-roo': { name:'Quintana Roo',     dur:'36 min 57 s',  url:'https://muse.ai/files/995663493641320/1056513330794315/2f6o2qk0g9xn5o8t99b92men/noticias-con-nena-noche-28-noviembre-2026-quintana-roo-96k.mp3' }
+          'quintana-roo': { name:'Quintana Roo',     dur:'36 min 57 s',  url:'https://muse.ai/files/995663493641320/1056513330794315/2f6o2qk0g9xn5o8t99b92men/noticias-con-nena-noche-28-noviembre-2026-quintana-roo-96k.mp3' },
+          'california':     { name:'California',       dur:'69 min 39 s',  url:'https://muse.ai/files/995663493641320/1815779579480450/1nqh6llz04d0vcmxe1ug0vaa/noticias-con-nena-california-manana-29-noviembre-2026-64k-v2.mp3' }
         };
+        /* California (debut 29 nov 2026): se conserva aunque el script de
+           inserción de tarjetas reconstruya LATEST con los 32 estados. */
+        if (!LATEST['california']) LATEST['california'] = { name:'California', dur:'69 min 39 s', url:'https://muse.ai/files/995663493641320/1815779579480450/1nqh6llz04d0vcmxe1ug0vaa/noticias-con-nena-california-manana-29-noviembre-2026-64k-v2.mp3' };
         var pSel = document.getElementById('player-estado'),
             pAudio = document.getElementById('player-audio'),
             pBtn = document.getElementById('btn-play'),
@@ -8574,6 +8581,12 @@
           pAudio.addEventListener('pause', playerSyncBtn);
           pAudio.addEventListener('ended', playerSyncBtn);
         }
+
+        /* ?estado=<slug>: preselecciona el estado del enlace Programa. */
+        (function(){
+          var m = window.location.search.match(/[?&]estado=([a-z0-9-]+)/);
+          if (m && pSel && LATEST[m[1]]){ pSel.value = m[1]; playerLoad(false); }
+        })();
 
         /* Next edition in the app (Tepic time) */
         var eds = [
