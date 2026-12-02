@@ -172,6 +172,7 @@
         font:inherit; font-weight:800; font-size:1.2rem; padding:15px 20px; min-height:60px;
       }
       .btn-play:hover{ background:var(--red-dark); }
+      .btn-play:disabled{ opacity:.55; cursor:not-allowed; }
       @media (prefers-color-scheme: dark){ .btn-play:hover{ background:#c9453c; } }
       .btn-play .ic{ font-size:1.05rem; }
       .player-controls audio{ width:100%; margin-top:14px; display:block; }
@@ -498,9 +499,9 @@
         <div class="hero">
           <div class="hero-grid">
             <div class="hero-copy">
-              <p class="over">Agencia informativa · Cobertura nacional · Los 32 estados de México</p>
+              <p class="over">Agencia informativa · Cobertura nacional e internacional</p>
               <h1>Noticias con Nena, tres veces al día</h1>
-              <p class="lede">Agencia informativa con sede en Tepic, Nayarit, y cobertura en todo el país: una edición para cada uno de los 32 estados de México. Periodismo neutral, datos verificados y fuentes citadas: lo más importante de tu estado, de México y del mundo.</p>
+              <p class="lede">Agencia informativa con sede en Tepic, Nayarit, y cobertura en todo el país: una edición para cada uno de los 32 estados de México, y ediciones internacionales en Estados Unidos, Canadá, Guatemala y El Salvador. Periodismo neutral, datos verificados y fuentes citadas: lo más importante de tu estado, de México y del mundo.</p>
               <div class="cta-row">
                 <a class="btn btn-red" href="#ultima-emision">▶ Escuchar la última emisión</a>
                 <a class="btn btn-ghost" href="#codigo" style="border-color:var(--gold); background:var(--gold); color:#141311;">🎁 Gana tokens con J4PNYW</a>
@@ -520,10 +521,18 @@
               <p class="over">Última emisión · Ya al aire</p>
               <h2>Escucha la última emisión</h2>
               <p class="p-meta">«Como vamos con Nena» · Martes 1 de diciembre de 2026 · 2:11 pm</p>
-              <p class="p-desc">Sin buscar nada más: elige tu estado y toca el botón. Suena la edición estatal más reciente de Noticias con Nena, la de hoy en la tarde.</p>
+              <p class="p-desc">Sin buscar nada más: elige tu país, tu estado o provincia y tu idioma, y toca el botón. Suena la edición más reciente de Noticias con Nena.</p>
               <p style="margin:14px 0 0;"><a class="btn btn-ghost" style="color:#fff; border-color:rgba(255,255,255,.55);" href="https://whatsapp.com/channel/0029VbEuR0v002THLnvhzV1S" target="_blank" rel="noopener noreferrer">Canal de WhatsApp — Aimoszar</a></p>
             </div>
             <div class="player-controls">
+              <label for="player-pais">Elige tu país</label>
+              <select id="player-pais">
+                <option value="mx" selected>México</option>
+                <option value="us">Estados Unidos</option>
+                <option value="ca">Canadá</option>
+                <option value="gt">Guatemala</option>
+                <option value="sv">El Salvador</option>
+              </select>
               <label for="player-estado">Elige tu estado</label>
               <select id="player-estado">
                 <option value="baja-california">Baja California</option>
@@ -558,8 +567,15 @@
                 <option value="campeche">Campeche</option>
                 <option value="yucatan">Yucatán</option>
                 <option value="quintana-roo">Quintana Roo</option>
-                <option value="california">California</option>
               </select>
+              <div id="player-idioma-wrap" style="display:none">
+                <label for="player-idioma">Idioma</label>
+                <select id="player-idioma">
+                  <option value="es" selected>Español</option>
+                  <option value="en">English</option>
+                  <option value="fr">Français</option>
+                </select>
+              </div>
               <button type="button" class="btn-play" id="btn-play"><span class="ic" id="btn-play-ic" aria-hidden="true">▶</span> <span id="btn-play-txt">Escuchar la última emisión</span></button>
               <audio id="player-audio" controls preload="none" aria-label="Reproductor de la última emisión" style="display:none"></audio>
               <p class="player-now" id="player-now" aria-live="polite"></p>
@@ -13831,31 +13847,137 @@
         /* California (debut 29 nov 2026): se conserva aunque el script de
            inserción de tarjetas reconstruya LATEST con los 32 estados. */
         if (!LATEST['california']) LATEST['california'] = { name:'California', dur:'69 min 39 s', url:'https://muse.ai/files/995663493641320/1815779579480450/1nqh6llz04d0vcmxe1ug0vaa/noticias-con-nena-california-manana-29-noviembre-2026-64k-v2.mp3' };
+        /* Ediciones internacionales (mañana 1 dic 2026, 6:11 am): se conservan
+           aunque el script de inserción de tarjetas reconstruya LATEST con los
+           32 estados. Clave: <lugar>-<idioma>. url:null = aún no debuta. */
+        var INTL = {
+          'california-es': { name:'California', dur:'69 min 58 s', fecha:'Lunes 1 de diciembre de 2026 · 6:11 am', url:'https://muse.ai/files/995663493641320/2369142937267127/4a01yt0kypj6cgyx68dmrl6t/noticias-con-nena-manana-1-diciembre-2026-california-64k.mp3' },
+          'california-en': { name:'California (English)', dur:'67 min 34 s', fecha:'Lunes 1 de diciembre de 2026 · 6:11 am', url:'https://muse.ai/files/995663493641320/1124865483646539/ayh8phyic0ijje7wx563dfhk/noticias-con-nena-manana-1-diciembre-2026-california-ingles-64k.mp3' },
+          'texas-es': { name:'Texas', dur:'56 min 48 s', fecha:'Lunes 1 de diciembre de 2026 · 6:11 am', url:'https://muse.ai/files/995663493641320/1670851874539857/ybfl1s0h0qom6iyi49p0th9s/noticias-con-nena-manana-1-diciembre-2026-texas-64k.mp3' },
+          'texas-en': { name:'Texas (English)', dur:'53 min 13 s', fecha:'Lunes 1 de diciembre de 2026 · 6:11 am', url:'https://muse.ai/files/995663493641320/1172134835275934/l1qmfs2m20cikr5jxzfyr3je/noticias-con-nena-manana-1-diciembre-2026-texas-ingles-64k.mp3' },
+          'illinois-es': { name:'Illinois', dur:'54 min 7 s', fecha:'Lunes 1 de diciembre de 2026 · 6:11 am', url:'https://muse.ai/files/995663493641320/1902489020770402/65ijmz8rdqjx3qrbxszg6u0n/noticias-con-nena-manana-1-diciembre-2026-illinois-64k.mp3' },
+          'illinois-en': { name:'Illinois (English)', dur:'52 min 0 s', fecha:'Lunes 1 de diciembre de 2026 · 6:11 am', url:'https://muse.ai/files/995663493641320/2604229476728114/ovmxjf6hgtd9v2qbzxgu5ljq/noticias-con-nena-manana-1-diciembre-2026-illinois-ingles-64k.mp3' },
+          'arizona-es': { name:'Arizona', dur:'39 min 43 s', fecha:'Lunes 1 de diciembre de 2026 · 6:11 am', url:'https://muse.ai/files/995663493641320/1088332020927400/rd2hxo18osekeitgrog4hyu8/noticias-con-nena-manana-1-diciembre-2026-arizona-64k.mp3' },
+          'arizona-en': { name:'Arizona (English)', dur:'36 min 55 s', fecha:'Lunes 1 de diciembre de 2026 · 6:11 am', url:'https://muse.ai/files/995663493641320/29547046271596445/vzlernhnijj4r8ifpm4zbz1n/noticias-con-nena-manana-1-diciembre-2026-arizona-ingles-64k.mp3' },
+          'nuevo-mexico-es': { name:'Nuevo México', dur:'36 min 10 s', fecha:'Lunes 1 de diciembre de 2026 · 6:11 am', url:'https://muse.ai/files/995663493641320/1121580584029958/yf0285q9dnww2oxm9nfajnl6/noticias-con-nena-manana-1-diciembre-2026-nuevo-mexico-64k.mp3' },
+          'nuevo-mexico-en': { name:'Nuevo México (English)', dur:'33 min 51 s', fecha:'Lunes 1 de diciembre de 2026 · 6:11 am', url:'https://muse.ai/files/995663493641320/1506107274754594/pe85kkj5157fdt86fr2viqiv/noticias-con-nena-manana-1-diciembre-2026-nuevo-mexico-ingles-64k.mp3' },
+          'ontario-es': { name:'Ontario', dur:'', fecha:'', url:null, debut:'Miércoles 2 de diciembre de 2026 · 6:11 am' },
+          'ontario-en': { name:'Ontario (English)', dur:'', fecha:'', url:null, debut:'Miércoles 2 de diciembre de 2026 · 6:11 am' },
+          'quebec-es': { name:'Quebec', dur:'', fecha:'', url:null, debut:'Miércoles 2 de diciembre de 2026 · 6:11 am' },
+          'quebec-fr': { name:'Quebec (français)', dur:'', fecha:'', url:null, debut:'Miércoles 2 de diciembre de 2026 · 6:11 am' },
+          'columbia-britanica-es': { name:'Columbia Británica', dur:'', fecha:'', url:null, debut:'Jueves 3 de diciembre de 2026 · 6:11 am' },
+          'columbia-britanica-en': { name:'Columbia Británica (English)', dur:'', fecha:'', url:null, debut:'Jueves 3 de diciembre de 2026 · 6:11 am' },
+          'guatemala-es': { name:'Guatemala', dur:'', fecha:'', url:null, debut:'Jueves 3 de diciembre de 2026 · 6:11 am' },
+          'el-salvador-es': { name:'El Salvador', dur:'', fecha:'', url:null, debut:'Viernes 4 de diciembre de 2026 · 6:11 am' }
+        };
+        for (var k in INTL){ if (!LATEST[k]) LATEST[k] = INTL[k]; }
+        /* California en español: la línea del literal trae la mañana del 30 nov;
+           se actualiza a la mañana del 1 dic (la más reciente disponible). */
+        LATEST['california'] = INTL['california-es'];
+
+        /* Regiones e idiomas por país (1 dic 2026). México solo español;
+           EE.UU. español+inglés; Ontario y Columbia Británica español+inglés;
+           Quebec español+francés; Guatemala y El Salvador solo español. */
+        var REGIONES = {
+          mx: null, /* se toma de las opciones del select (32 estados) */
+          us: [['california','California'], ['texas','Texas'], ['illinois','Illinois'], ['arizona','Arizona'], ['nuevo-mexico','Nuevo México']],
+          ca: [['ontario','Ontario'], ['quebec','Quebec'], ['columbia-britanica','Columbia Británica']],
+          gt: [['guatemala','Guatemala']],
+          sv: [['el-salvador','El Salvador']]
+        };
+        var IDIOMAS_REGION = {
+          'ontario': [['es','Español'], ['en','English']],
+          'quebec': [['es','Español'], ['fr','Français']],
+          'columbia-britanica': [['es','Español'], ['en','English']]
+        };
         var pSel = document.getElementById('player-estado'),
             pAudio = document.getElementById('player-audio'),
             pBtn = document.getElementById('btn-play'),
             pIc = document.getElementById('btn-play-ic'),
             pTxt = document.getElementById('btn-play-txt'),
             pNow = document.getElementById('player-now');
+        function playerKey(){
+          var pais = pPais ? pPais.value : 'mx';
+          var lang = pIdioma ? pIdioma.value : 'es';
+          if (pais === 'mx') return pSel.value;
+          var k = pSel.value + '-' + lang;
+          if (LATEST[k]) return k;
+          return pSel.value;
+        }
         function playerLoad(keepState){
           if (!pSel || !pAudio) return;
-          var info = LATEST[pSel.value] || LATEST['nayarit'];
+          var info = LATEST[playerKey()] || LATEST['nayarit'];
+          if (!info.url){
+            if (pNow) pNow.innerHTML = 'Primera edición de <b>' + info.name + '</b>: ' + info.debut + '.';
+            if (pBtn){ pBtn.disabled = true; if (pTxt) pTxt.textContent = 'Próximamente'; }
+            pAudio.removeAttribute('src'); pAudio.load();
+            return;
+          }
           var wasPlaying = !pAudio.paused && !pAudio.ended;
           pAudio.src = info.url;
           pAudio.load();
-          if (pNow) pNow.innerHTML = 'Edición de <b>' + info.name + '</b> · Sábado 28 de noviembre de 2026 · ' + info.dur;
+          if (pBtn){ pBtn.disabled = false; }
+          if (pNow) pNow.innerHTML = 'Edición de <b>' + info.name + '</b> · ' + (info.fecha || 'Martes 1 de diciembre de 2026 · 2:11 pm') + ' · ' + info.dur;
           if (keepState && wasPlaying){ var pr = pAudio.play(); if (pr && pr.catch) pr.catch(function(){}); }
+          playerSyncBtn();
         }
         function playerSyncBtn(){
           if (!pAudio || !pIc || !pTxt) return;
           if (pAudio.paused){ pIc.textContent = '▶'; pTxt.textContent = 'Escuchar la última emisión'; }
           else { pIc.textContent = '⏸'; pTxt.textContent = 'Pausar'; }
         }
+        var pPais = document.getElementById('player-pais'),
+            pIdioma = document.getElementById('player-idioma'),
+            pIdiomaWrap = document.getElementById('player-idioma-wrap'),
+            MX_OPCIONES = [];
+        if (pSel){
+          for (var oi = 0; oi < pSel.options.length; oi++){
+            if (pSel.options[oi].value !== 'california') MX_OPCIONES.push([pSel.options[oi].value, pSel.options[oi].text]);
+          }
+        }
+        REGIONES.mx = MX_OPCIONES;
+        function idiomasDe(pais, region){
+          if (pais === 'us') return [['es','Español'], ['en','English']];
+          if (pais === 'ca') return IDIOMAS_REGION[region] || [['es','Español']];
+          return [['es','Español']];
+        }
+        function rebuildRegiones(keepRegion){
+          if (!pSel || !pPais) return;
+          var lista = REGIONES[pPais.value] || REGIONES.mx;
+          var anterior = keepRegion ? pSel.value : null;
+          pSel.innerHTML = '';
+          for (var i = 0; i < lista.length; i++){
+            var o = document.createElement('option');
+            o.value = lista[i][0]; o.textContent = lista[i][1];
+            pSel.appendChild(o);
+          }
+          var defecto = { mx:'nayarit', us:'texas', ca:'ontario', gt:'guatemala', sv:'el-salvador' }[pPais.value] || 'nayarit';
+          var ok = false;
+          for (var j = 0; j < lista.length; j++){ if (lista[j][0] === anterior) ok = true; }
+          pSel.value = (anterior && ok) ? anterior : defecto;
+        }
+        function rebuildIdioma(){
+          if (!pIdioma) return;
+          var lista = idiomasDe(pPais ? pPais.value : 'mx', pSel ? pSel.value : '');
+          var anterior = pIdioma.value;
+          pIdioma.innerHTML = '';
+          for (var i = 0; i < lista.length; i++){
+            var o = document.createElement('option');
+            o.value = lista[i][0]; o.textContent = lista[i][1];
+            pIdioma.appendChild(o);
+          }
+          var ok = false;
+          for (var j = 0; j < lista.length; j++){ if (lista[j][0] === anterior) ok = true; }
+          pIdioma.value = ok ? anterior : 'es';
+          if (pIdiomaWrap) pIdiomaWrap.style.display = (lista.length > 1) ? '' : 'none';
+        }
         if (pSel && pAudio){
           playerLoad(false);
-          pSel.addEventListener('change', function(){ playerLoad(true); });
+          pSel.addEventListener('change', function(){ rebuildIdioma(); playerLoad(true); });
+          if (pPais) pPais.addEventListener('change', function(){ rebuildRegiones(false); rebuildIdioma(); playerLoad(true); });
+          if (pIdioma) pIdioma.addEventListener('change', function(){ playerLoad(true); });
           if (pBtn) pBtn.addEventListener('click', function(){
-            var info = LATEST[pSel.value] || LATEST['nayarit'];
+            var info = LATEST[playerKey()] || LATEST['nayarit'];
             if (info && info.url){ window.open(info.url, '_blank'); }
           });
           pAudio.addEventListener('play', playerSyncBtn);
@@ -13863,10 +13985,38 @@
           pAudio.addEventListener('ended', playerSyncBtn);
         }
 
-        /* ?estado=<slug>: preselecciona el estado del enlace Programa. */
+        /* ?pais=<mx|us|ca|gt|sv>&estado=<slug>&idioma=<es|en|fr>: preselecciona
+           la edición del enlace Programa (también ?estado=<slug> solo: el país
+           se deduce del lugar). */
         (function(){
-          var m = window.location.search.match(/[?&]estado=([a-z0-9-]+)/);
-          if (m && pSel && LATEST[m[1]]){ pSel.value = m[1]; playerLoad(false); }
+          var q = window.location.search;
+          var mp = q.match(/[?&]pais=([a-z]{2})/);
+          var me = q.match(/[?&]estado=([a-z0-9-]+)/);
+          var mi = q.match(/[?&]idioma=([a-z]{2})/);
+          if (!me) return;
+          var slug = me[1];
+          var pais = mp ? mp[1] : null;
+          if (!pais){
+            if (['california','texas','illinois','arizona','nuevo-mexico'].indexOf(slug) >= 0) pais = 'us';
+            else if (['ontario','quebec','columbia-britanica'].indexOf(slug) >= 0) pais = 'ca';
+            else if (slug === 'guatemala') pais = 'gt';
+            else if (slug === 'el-salvador') pais = 'sv';
+            else pais = 'mx';
+          }
+          if (!REGIONES[pais]) pais = 'mx';
+          if (pPais){ pPais.value = pais; rebuildRegiones(false); }
+          if (pSel){
+            var existe = false;
+            for (var i = 0; i < pSel.options.length; i++){ if (pSel.options[i].value === slug){ existe = true; break; } }
+            if (existe) pSel.value = slug;
+          }
+          rebuildIdioma();
+          if (mi && pIdioma){
+            var langs = idiomasDe(pais, slug), okL = false;
+            for (var j = 0; j < langs.length; j++){ if (langs[j][0] === mi[1]) okL = true; }
+            if (okL) pIdioma.value = mi[1];
+          }
+          playerLoad(false);
         })();
 
         /* Next edition in the app (Tepic time) */
