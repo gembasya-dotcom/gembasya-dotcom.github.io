@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Agencia Informativa moszar: qué es y por qué es. El Manifiesto 'Basta de cuentos' y el Decálogo AImoszar. Información que respeta, verifica y te deja pensar." />
+    <link rel="canonical" href="https://gembasya-dotcom.github.io/manifiesto.html" />
+    <meta property="og:title" content="Manifiesto y Decálogo AImoszar — Agencia moszar" />
+    <meta property="og:description" content="Información que respeta, verifica y te deja pensar. El Manifiesto 'Basta de cuentos' y el Decálogo AImoszar." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://gembasya-dotcom.github.io/manifiesto.html" />
+    <meta property="og:locale" content="es_MX" />
+    <meta property="og:site_name" content="Agencia moszar" />
+    <meta property="og:image" content="https://gembasya-dotcom.github.io/logo-agencia-moszar.png" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Manifiesto y Decálogo AImoszar — Agencia moszar" />
+    <meta name="twitter:description" content="Información que respeta, verifica y te deja pensar. El Manifiesto 'Basta de cuentos' y el Decálogo AImoszar." />
+    <meta name="twitter:image" content="https://gembasya-dotcom.github.io/logo-agencia-moszar.png" />
+    <title>Manifiesto y Decálogo AImoszar — Agencia moszar</title>
+    <style>
+      :root{
+        --paper:#f7f5f0; --surface:#ffffff; --ink:#1a1a18; --ink-soft:#4c4a44;
+        --line:#ddd8cc; --red:#b3271e; --red-dark:#8c1d16; --navy:#16324a;
+        --gold:#c8912a; --chip:#efece3; --shadow:0 10px 30px rgba(26,26,24,.10);
+      }
+      *{ box-sizing:border-box; }
+      body{
+        margin:0; background:var(--paper); color:var(--ink);
+        font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+        font-size:1.06rem; line-height:1.7;
+      }
+      .wrap{ max-width:820px; margin:0 auto; padding:0 20px; }
+      a{ color:var(--red); }
+      /* topbar */
+      .topbar{ position:sticky; top:0; z-index:10; background:var(--paper); border-bottom:1px solid var(--line); }
+      .topbar-in{ max-width:1100px; margin:0 auto; padding:10px 20px; display:flex; gap:14px; align-items:center; flex-wrap:wrap; }
+      .brand{ font-weight:800; font-size:1.25rem; color:var(--ink); text-decoration:none; }
+      .brand span{ color:var(--red); }
+      .topnav{ margin-left:auto; display:flex; gap:4px; flex-wrap:wrap; align-items:center; }
+      .topnav a{ color:var(--ink); text-decoration:none; font-size:.9rem; font-weight:600; padding:8px 10px; border-radius:6px; }
+      .topnav a:hover{ background:var(--chip); }
+      .topnav a.cta{ background:var(--red); color:#fff; }
+      /* hero */
+      .hero{ padding:44px 0 10px; }
+      .over{ font-size:.8rem; font-weight:800; letter-spacing:.14em; text-transform:uppercase; color:var(--red); margin:0 0 10px; }
+      .hero h1{ font-family:Georgia,'Times New Roman',serif; font-size:clamp(2rem,5vw,3rem); line-height:1.08; margin:0 0 12px; }
+      .hero .lede{ font-size:1.25rem; color:var(--ink-soft); margin:0 0 6px; }
+      .hero .meta{ font-size:.9rem; color:var(--ink-soft); margin:0 0 18px; }
+      .chips{ display:flex; gap:8px; flex-wrap:wrap; margin:0 0 8px; }
+      .chips a{
+        text-decoration:none; font-weight:700; font-size:.88rem; color:var(--ink);
+        background:var(--surface); border:1px solid var(--line); border-radius:999px; padding:8px 14px;
+      }
+      .chips a:hover{ border-color:var(--red); color:var(--red); }
+      /* doc */
+      .doc-sec{ padding:26px 0 8px; }
+      .doc-sec h2{
+        font-family:Georgia,'Times New Roman',serif; font-size:clamp(1.5rem,3.6vw,2rem);
+        line-height:1.2; margin:0 0 16px; padding-top:14px; border-top:3px solid var(--red);
+      }
+      .doc-sec p{ margin:0 0 16px; }
+      .open{
+        font-family:Georgia,'Times New Roman',serif; font-size:2rem; font-weight:700;
+        margin:0 0 16px; color:var(--red);
+      }
+      .pull{
+        font-family:Georgia,'Times New Roman',serif; font-size:1.35rem; line-height:1.45;
+        border-left:4px solid var(--gold); padding:6px 0 6px 18px; margin:22px 0; color:var(--ink);
+      }
+      .close-line{
+        font-family:Georgia,'Times New Roman',serif; font-size:1.3rem; font-weight:700; color:var(--navy);
+      }
+      ul{ margin:0 0 16px; padding-left:22px; }
+      li{ margin-bottom:8px; }
+      /* decálogo */
+      .princ{
+        display:flex; gap:16px; align-items:flex-start; background:var(--surface);
+        border:1px solid var(--line); border-radius:12px; padding:18px 20px; margin:0 0 14px;
+        box-shadow:var(--shadow);
+      }
+      .princ .num{
+        flex:0 0 46px; width:46px; height:46px; border-radius:50%; background:var(--red); color:#fff;
+        display:flex; align-items:center; justify-content:center;
+        font-family:Georgia,'Times New Roman',serif; font-weight:700; font-size:1.25rem;
+      }
+      .princ h3{ font-family:Georgia,'Times New Roman',serif; font-size:1.22rem; margin:2px 0 6px; line-height:1.3; }
+      .princ p{ margin:0; color:var(--ink-soft); }
+      .brand-close{
+        background:var(--navy); color:#fff; border-radius:12px; padding:22px 24px; margin:22px 0;
+      }
+      .brand-close p{ margin:0 0 6px; }
+      .brand-close .gold{ color:var(--gold); font-weight:700; }
+      figure.infografia{ margin:26px 0; background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:14px; box-shadow:var(--shadow); }
+      figure.infografia svg{ display:block; width:100%; height:auto; border-radius:6px; }
+      figure.infografia figcaption{ font-size:.88rem; color:var(--ink-soft); text-align:center; margin-top:10px; }
+      .listen-box{
+        background:var(--surface); border:1px solid var(--line); border-radius:12px;
+        padding:20px 22px; box-shadow:var(--shadow);
+      }
+      .listen-box a{ font-weight:700; }
+      footer{ margin-top:44px; border-top:3px double var(--ink); padding:24px 0 40px; }
+      footer p{ margin:0 0 6px; color:var(--ink-soft); font-size:.9rem; }
+      @media (max-width:640px){
+        body{ font-size:1rem; }
+        .princ{ padding:14px 16px; }
+        .princ .num{ flex-basis:38px; width:38px; height:38px; font-size:1.05rem; }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-in">
+        <a class="brand" href="index.html">Agencia <span>moszar</span></a>
+        <nav class="topnav" aria-label="Principal">
+          <a href="index.html">Inicio</a>
+          <a href="#que-es">Qué es</a>
+          <a href="#manifiesto">Manifiesto</a>
+          <a href="#decalogo">Decálogo</a>
+          <a class="cta" href="index.html#ultima-emision">Escuchar el programa</a>
+        </nav>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="hero">
+        <p class="over">Agencia Informativa moszar · Tepic, Nayarit, México</p>
+        <h1>Qué es y por qué es moszar</h1>
+        <p class="lede">Información que respeta, verifica y te deja pensar.</p>
+        <p class="meta">Texto definitivo — 3 de diciembre de 2026 · Autor: Manuel Moscoso Zarate, director de Agencia Informativa moszar.</p>
+        <nav class="chips" aria-label="Secciones">
+          <a href="#que-es">Qué es moszar</a>
+          <a href="#manifiesto">Manifiesto: Basta de cuentos</a>
+          <a href="#empresa">También lo hacemos para tu empresa</a>
+          <a href="#decalogo">Decálogo AImoszar</a>
+          <a href="#escuchanos">Escúchanos</a>
+        </nav>
+      </div>
+<section id="que-es" class="doc-sec">
+<h2>Qué es Agencia Informativa moszar</h2>
+<p>Agencia Informativa moszar es una agencia de noticias con sede en Tepic, Nayarit, México, nacida para devolverle a la ciudadanía el control de su propio criterio frente a la polarización y la manipulación informativa. Su noticiero diario, Noticias con Nena, se emite tres veces al día —6:11 de la mañana, 2:11 de la tarde y 11:11 de la noche, hora de Tepic— con una edición por cada uno de los 32 estados de México y ediciones internacionales en Estados Unidos, Canadá, Guatemala y El Salvador.</p>
+<p>Operamos con una base de fuentes clasificadas por credibilidad, objetividad e imparcialidad —desde las grandes voces públicas hasta la calle, el barrio y los corresponsales locales—. Cada nota lleva paternidad de fuente: se dice qué es y quién lo dice. Si una fuente es débil, se advierte. Si nos equivocamos, lo reconocemos, lo aceptamos, lo explicamos, pedimos disculpas y asumimos las consecuencias, las veces que sean necesarias.</p>
+<p>Cada nota ofrece derecho de réplica antes de emitirse: se contacta a la persona o institución aludida, se le da un plazo breve para responder y su respuesta se incorpora a la nota o se hace constar su silencio. Cuando el daño a una persona no se justifica, la nota se omite.</p>
+<p>La línea editorial pasa por un filtro de inteligencia artificial con reglas que define la agencia y que son públicas: cualquiera puede conocerlas y cuestionarlas. El filtro revisa cada nota antes de emitirse; si se equivoca, el error se corrige y se explica en público, como cualquier otro error nuestro. La parte humana entrega el hecho escueto; el juicio, las creencias y las interpretaciones pertenecen a cada persona, por respeto básico.</p>
+<p>También elaboramos noticiarios personalizados para empresas, personas, ligas deportivas, asociaciones civiles y asociaciones de condóminos (ver &quot;También lo hacemos para tu empresa&quot;, más abajo).</p>
+<p>Todo, sin filias ni fobias.</p>
+<p>---</p>
+</section>
+<section id="manifiesto" class="doc-sec">
+<h2>Por qué es — Manifiesto moszar: Basta de cuentos</h2>
+<p class="open">Me cansé.</p>
+<p>Me cansé de que me sirvieran noticias para que yo mirara con los ojos de otros, entendiera con el guion de otros y caminara hacia donde otros querían llevarme. Me cansé de un desfile interminable de manipulaciones, de un lado y del otro, disfrazadas de verdades a medias o lanzadas como mentiras descaradas.</p>
+<p>Llegué al punto de construir mi propio noticiario para escuchar verdades de verdad: para tener una visión clara, limpia y verificable, y para formar mi propio criterio sin tutores.</p>
+<p>Pero no es solo mi cansancio: nos cansamos. Nos cansamos de la información que manipula y trata a la ciudadanía como si careciera de criterio propio. Nos cansamos de los espacios antigobierno cargados de animadversión gratuita y de los aparatos de poder que recurren a granjas de bots o pregoneros pagados. Y nos cansamos de algo todavía más destructivo: ver cómo la verdad se convierte en camiseta de equipo.</p>
+<p>Hoy, en el debate público de México, casi nadie discute los hechos: se denosta a las personas. De un lado, etiquetas de chairo; del otro, de fifí. Cada bando exige lealtad ciega, no evidencia; cada trinchera tiene su verdad prefabricada, su culpable a modo y su insulto listo. En medio, la mayoría que solo quiere saber qué pasó quedó sin voz ni espacio. Nos dividieron hasta golpearnos entre iguales, y en esa guerra de bandos la verdad fue la primera víctima.</p>
+<p>Por eso hicimos un noticiario a nuestra medida.</p>
+<p>Este proyecto nace para romper inercias y sacudir cánones donde lo único que importa es el peso del apellido o el micrófono del turno. Yo no me asumo como periodista tradicional ni como un medio convencional: somos una agencia que administra noticias. Ponemos sobre la mesa lo que dice Juan y lo que dice Pedro, sin inclinar la balanza ni tomar partido. Nuestra fuerza no es la consigna; es la trazabilidad: saber qué existe, qué se dijo y quién lo dijo. Porque nosotros no fabricamos la noticia: la verificamos y la exponemos.</p>
+<p>En Agencia moszar y en Noticias con Nena no te decimos qué pensar. Te decimos qué es y quién lo dice. No nos interesa imponer una creencia: creer, dudar o imaginar es un derecho y una libertad intransferible de cada persona. Cada nota lleva paternidad de fuente. Si una fuente es débil, lo decimos de frente.</p>
+<p class="pull">“Lo que no son cuentas son cuentos.”</p>
+        <p>Nuestra regla es directa: narra lo que ves. Y nuestro detector de mentiras se resume en una sentencia: lo que no son cuentas son cuentos.</p>
+<p>Cuando exiges un dato duro y te responden con retórica vacía, ahí hay un cuento. Cuando faltan respuestas sólidas, honestas y argumentos verificables, aparecen la diatriba, el engaño, la evasión, culpar al pasado, señalar chivos expiatorios o desviar la atención con otros datos. Basta del político farsante, mentiroso y engaña-tontos. A quien miente con descaro ya no le regalamos tribuna ni credibilidad: queda señalado con su propio historial.</p>
+<p>Lo aprendimos dirigiendo equipos y operaciones en la vida real. En cualquier junta seria, el resultado es consecuencia de personas y procesos cumplidos. Por eso, al evaluar, no preguntábamos primero por el número final, sino por las condiciones que lo hicieron posible: rotación, herramientas, capacitación, certificación, capacidad instalada, remuneración, bonos, clima laboral, disciplina, cumplimiento, mejoras y desviaciones. Lo decisivo era saber si el responsable comprendía el origen del resultado —bueno o malo—, cómo se llegó ahí, qué acciones se tomaron y cómo resolverlo. Es un método probado de rigor y ejecución. Veni, vidi, vici: vine, vi y vencí.</p>
+<p>Así trabajamos también la información: primero las fuentes, el cruce de datos y los procesos de verificación; el resultado —la nota— llega como consecuencia. Con este trabajo crece una red viva de reporteros y comunicadores locales que acerca la noticia al territorio, con mayor cercanía, oportunidad y arraigo.</p>
+<p>Las corresponsalías se evalúan con exigencia constante —veracidad, oportunidad, certeza y honestidad— y se integran a un catálogo vivo que cruza información y abre puertas a voces locales que históricamente quedaron fuera de los grandes escaparates. Estamos construyendo algo que, con franqueza, parecía difícil de lograr, y hoy toma forma todos los días.</p>
+<p>Por eso nuestra línea editorial pasa por un filtro de inteligencia artificial con reglas definidas por la agencia y abiertas al escrutinio público: un blindaje técnico contra la tentación humana de manipular. La parte humana entrega el hecho escueto; el análisis y la interpretación son tuyos, por respeto básico.</p>
+<p>La verdad no se compra con dinero ni con software costoso. No depende de aplicaciones caras, sino de elegir las herramientas justas, trabajar con disciplina y tener la entereza de no pedirle a nadie que nos diga lo que queremos oír. Lo que buscamos es escuchar con objetividad para construir criterio, tomar decisiones informadas y sostener un análisis limpio.</p>
+<p>Defendemos la libertad de expresión plena y el derecho social a la verdad. La verdad no es un adorno ni una opción secundaria: es una cultura cívica que se construye con el tiempo, se exige en toda relación basada en el respeto y se defiende con hechos, fuentes claras y réplica inmediata.</p>
+<p>Hace tiempo escuché una idea que resume este compromiso: &quot;Puedo no estar de acuerdo con lo que dices, pero lucharé y haré todo lo necesario para que tengas la libertad de decir lo que tú piensas y lo que tú sientes&quot;. Ese es el horizonte ético que guía este proyecto.</p>
+<p>Se suele repetir que hablar de política, fútbol, deportes o religión es un tabú peligroso. Al contrario: debemos hablar de todo con madurez democrática y respeto humano. Tener una postura política distinta, una preferencia distinta, una creencia distinta o elegir un platillo diferente no convierte a nadie en enemigo. Cuando perdemos la capacidad de distinguir y respetar la individualidad del otro, el problema está en nuestra intolerancia, no en la diferencia ajena. Respetar las diferencias es lo que hace fuerte, plural y valiosa a una sociedad.</p>
+<p>Trabajamos sin filias ni fobias. Cuando un gobierno, una empresa o una persona hace bien las cosas, se reconoce sin mezquindad. Cuando falla, se documentan los hechos y las evidencias. Ojalá haya cada vez más razones para destacar lo que funciona bien y elevar la calidad de la conversación pública.</p>
+<p>Durante demasiado tiempo, frente a lo que ocurre en el país, nos hemos quedado en el papel de espectadores o comentaristas a la distancia: criticamos, nos quejamos, pero rara vez pasamos a la acción. Ya es hora de pasar del lamento a la iniciativa y cambiar actitudes desde lo cotidiano. Si este esfuerzo y este espacio informativo resultan útiles para construir criterio y ciudadanía, aquí estamos para sumar con quien quiera hacer las cosas bien.</p>
+<p>Si tú también estás cansado de que te manipulen; si al primer indicio de adoctrinamiento o simulación pierdes la confianza; si buscas información directa, sin rodeos ni maquillaje, y confías en tu propio juicio, este es tu lugar.</p>
+<p class="close-line">Bienvenido a moszar. Aquí las cosas como son. Aquí te decimos lo que es y quién lo dice.</p>
+<p>---</p>
+</section>
+<section id="empresa" class="doc-sec">
+<h2>También lo hacemos para tu empresa</h2>
+<p>Y este mismo método lo ponemos al alcance de quien decida adoptarlo. Lo que diseñé para ordenar mi propia información puede adaptarse a empresas, personas, ligas deportivas, asociaciones civiles y asociaciones de condóminos. Es un paso natural hacia una comunicación más sana: dejar atrás la manipulación y elegir qué información necesitas, cuándo la necesitas y con qué profundidad. En el ámbito empresarial, el noticiario personalizado retoma la estructura informativa general y la profundiza en las ciudades donde opera la compañía, integrando comunicados internos, capacitación, seguridad, salud, certificaciones, encuestas y evaluaciones. Todo bajo un esquema cerrado, de propiedad exclusiva de la organización, con acuerdo de confidencialidad y ética firmado y garantizado, en apego a la Constitución, la Ley Federal del Trabajo, el Reglamento Federal de Seguridad y Salud en el Trabajo y las normas oficiales aplicables. En organizaciones del sector financiero donde aplicamos esta dinámica en su primera etapa, hemos visto mejoras significativas. Por ejemplo: mejor capacitación, menor rotación, un clima laboral con erradicación del acoso, mayor sentido de pertenencia, identidad y marca, eficiencia y resultados.</p>
+<p>---</p>
+</section>
+      <section id="decalogo" class="doc-sec">
+        <h2>Decálogo AImoszar</h2>
+        <p><strong>Información que respeta, verifica y te deja pensar.</strong></p>
+        <p>En AImoszar no creemos en la información que grita; creemos en la que respeta. Este decálogo es nuestra promesa con el lector, con las fuentes y con quien piensa distinto.</p>
+        <figure class="infografia">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" role="img" aria-label="Infografía del Decálogo AImoszar">
+<rect width="1080" height="1350" fill="#f7f5f0"/>
+<text x="60" y="80" font-family="'DejaVu Sans', Arial, sans-serif" font-size="21" font-weight="bold" fill="#b3271e">AGENCIA MOSZAR  ·  NOTICIAS CON NENA</text>
+<text x="60" y="148" font-family="'DejaVu Serif', Georgia, serif" font-size="62" font-weight="bold" fill="#1a1a18">Decálogo AImoszar</text>
+<text x="60" y="192" font-family="'DejaVu Sans', Arial, sans-serif" font-size="27" fill="#4c4a44">Información que respeta, verifica y te deja pensar.</text>
+<line x1="60" y1="212" x2="1020" y2="212" stroke="#c8912a" stroke-width="3"/>
+<circle cx="91" cy="256" r="31" fill="#b3271e"/>
+<text x="91" y="266" text-anchor="middle" font-family="'DejaVu Serif', Georgia, serif" font-size="30" font-weight="bold" fill="#ffffff">1</text>
+<text x="144" y="246" font-family="'DejaVu Serif', Georgia, serif" font-size="28" font-weight="bold" fill="#1a1a18">La verdad se ejerce, no se declara.</text>
+<text x="144" y="278" font-family="'DejaVu Sans', Arial, sans-serif" font-size="22" fill="#4c4a44">La verdad no es opción: es cultura; se defiende con hechos, fuentes y réplica.</text>
+<line x1="144" y1="304" x2="1020" y2="304" stroke="#ddd8cc" stroke-width="1"/>
+<circle cx="91" cy="356" r="31" fill="#b3271e"/>
+<text x="91" y="366" text-anchor="middle" font-family="'DejaVu Serif', Georgia, serif" font-size="30" font-weight="bold" fill="#ffffff">2</text>
+<text x="144" y="346" font-family="'DejaVu Serif', Georgia, serif" font-size="28" font-weight="bold" fill="#1a1a18">Cada dato tiene nombre y apellido.</text>
+<text x="144" y="378" font-family="'DejaVu Sans', Arial, sans-serif" font-size="22" fill="#4c4a44">Decimos qué es y quién lo dice; si la fuente es débil, se advierte.</text>
+<line x1="144" y1="404" x2="1020" y2="404" stroke="#ddd8cc" stroke-width="1"/>
+<circle cx="91" cy="456" r="31" fill="#b3271e"/>
+<text x="91" y="466" text-anchor="middle" font-family="'DejaVu Serif', Georgia, serif" font-size="30" font-weight="bold" fill="#ffffff">3</text>
+<text x="144" y="446" font-family="'DejaVu Serif', Georgia, serif" font-size="28" font-weight="bold" fill="#1a1a18">Ni aplausos de encargo ni silencios cómplices.</text>
+<text x="144" y="478" font-family="'DejaVu Sans', Arial, sans-serif" font-size="22" fill="#4c4a44">Sin filias ni fobias: lo bueno se reconoce, lo malo se documenta.</text>
+<line x1="144" y1="504" x2="1020" y2="504" stroke="#ddd8cc" stroke-width="1"/>
+<circle cx="91" cy="556" r="31" fill="#b3271e"/>
+<text x="91" y="566" text-anchor="middle" font-family="'DejaVu Serif', Georgia, serif" font-size="30" font-weight="bold" fill="#ffffff">4</text>
+<text x="144" y="546" font-family="'DejaVu Serif', Georgia, serif" font-size="28" font-weight="bold" fill="#1a1a18">Tu criterio es tuyo; nuestro trabajo es darte contexto.</text>
+<text x="144" y="578" font-family="'DejaVu Sans', Arial, sans-serif" font-size="22" fill="#4c4a44">No te decimos qué pensar: informar no es adoctrinar.</text>
+<line x1="144" y1="604" x2="1020" y2="604" stroke="#ddd8cc" stroke-width="1"/>
+<circle cx="91" cy="656" r="31" fill="#b3271e"/>
+<text x="91" y="666" text-anchor="middle" font-family="'DejaVu Serif', Georgia, serif" font-size="30" font-weight="bold" fill="#ffffff">5</text>
+<text x="144" y="646" font-family="'DejaVu Serif', Georgia, serif" font-size="28" font-weight="bold" fill="#1a1a18">Escuchar primero también es verificar.</text>
+<text x="144" y="678" font-family="'DejaVu Sans', Arial, sans-serif" font-size="22" fill="#4c4a44">Réplica antes de emitir; si el daño no se justifica, la nota se omite.</text>
+<line x1="144" y1="704" x2="1020" y2="704" stroke="#ddd8cc" stroke-width="1"/>
+<circle cx="91" cy="756" r="31" fill="#b3271e"/>
+<text x="91" y="766" text-anchor="middle" font-family="'DejaVu Serif', Georgia, serif" font-size="30" font-weight="bold" fill="#ffffff">6</text>
+<text x="144" y="746" font-family="'DejaVu Serif', Georgia, serif" font-size="28" font-weight="bold" fill="#1a1a18">La corrección también es noticia.</text>
+<text x="144" y="778" font-family="'DejaVu Sans', Arial, sans-serif" font-size="22" fill="#4c4a44">Si nos equivocamos, lo decimos y asumimos las consecuencias.</text>
+<line x1="144" y1="804" x2="1020" y2="804" stroke="#ddd8cc" stroke-width="1"/>
+<circle cx="91" cy="856" r="31" fill="#b3271e"/>
+<text x="91" y="866" text-anchor="middle" font-family="'DejaVu Serif', Georgia, serif" font-size="30" font-weight="bold" fill="#ffffff">7</text>
+<text x="144" y="846" font-family="'DejaVu Serif', Georgia, serif" font-size="28" font-weight="bold" fill="#1a1a18">Datos duros o retórica: no comemos cuento.</text>
+<text x="144" y="878" font-family="'DejaVu Sans', Arial, sans-serif" font-size="22" fill="#4c4a44">Lo que no son cuentas son cuentos; lo no probado, se quita.</text>
+<line x1="144" y1="904" x2="1020" y2="904" stroke="#ddd8cc" stroke-width="1"/>
+<circle cx="91" cy="956" r="31" fill="#b3271e"/>
+<text x="91" y="966" text-anchor="middle" font-family="'DejaVu Serif', Georgia, serif" font-size="30" font-weight="bold" fill="#ffffff">8</text>
+<text x="144" y="946" font-family="'DejaVu Serif', Georgia, serif" font-size="28" font-weight="bold" fill="#1a1a18">Defendemos tu derecho a decir lo que no compartimos.</text>
+<text x="144" y="978" font-family="'DejaVu Sans', Arial, sans-serif" font-size="22" fill="#4c4a44">Libertad de expresión absoluta y respeto a las diferencias.</text>
+<line x1="144" y1="1004" x2="1020" y2="1004" stroke="#ddd8cc" stroke-width="1"/>
+<circle cx="91" cy="1056" r="31" fill="#b3271e"/>
+<text x="91" y="1066" text-anchor="middle" font-family="'DejaVu Serif', Georgia, serif" font-size="30" font-weight="bold" fill="#ffffff">9</text>
+<text x="144" y="1046" font-family="'DejaVu Serif', Georgia, serif" font-size="28" font-weight="bold" fill="#1a1a18">Reglas públicas, IA auditable.</text>
+<text x="144" y="1078" font-family="'DejaVu Sans', Arial, sans-serif" font-size="22" fill="#4c4a44">La línea editorial se blinda con reglas públicas y auditables.</text>
+<line x1="144" y1="1104" x2="1020" y2="1104" stroke="#ddd8cc" stroke-width="1"/>
+<circle cx="91" cy="1156" r="31" fill="#b3271e"/>
+<text x="91" y="1166" text-anchor="middle" font-family="'DejaVu Serif', Georgia, serif" font-size="30" font-weight="bold" fill="#ffffff">10</text>
+<text x="144" y="1146" font-family="'DejaVu Serif', Georgia, serif" font-size="28" font-weight="bold" fill="#1a1a18">No inventamos el ruido: lo verificamos.</text>
+<text x="144" y="1178" font-family="'DejaVu Sans', Arial, sans-serif" font-size="22" fill="#4c4a44">No fabricamos la noticia: la verificamos y la exponemos.</text>
+<rect x="0" y="1216" width="1080" height="134" fill="#16324a"/>
+<text x="60" y="1264" font-family="'DejaVu Serif', Georgia, serif" font-size="30" font-weight="bold" fill="#ffffff">AImoszar · Agencia Informativa</text>
+<text x="60" y="1306" font-family="'DejaVu Sans', Arial, sans-serif" font-size="24" fill="#ffffff">Información que respeta, verifica y te deja pensar.</text>
+<text x="60" y="1342" font-family="'DejaVu Sans', Arial, sans-serif" font-size="22" font-weight="bold" fill="#c8912a">Lee, cuestiona, réplica.  —  gembasya-dotcom.github.io</text>
+</svg>
+          <figcaption>Decálogo AImoszar — los diez principios de la agencia. También disponible como imagen para compartir en redes sociales.</figcaption>
+        </figure>
+<article class="princ"><span class="num">1</span><div><h3>La verdad se ejerce, no se declara.</h3><p>La verdad no es una opción: es cultura. Se exige en toda relación basada en el respeto y se defiende con hechos, fuentes claras y derecho a réplica. No basta con decir &quot;es verdad&quot;; hay que demostrarlo.</p></div></article>
+<article class="princ"><span class="num">2</span><div><h3>Cada dato tiene nombre y apellido.</h3><p>Decimos qué es y quién lo dice. Cada nota lleva paternidad de fuente; si una fuente es débil, se advierte. No disfrazamos rumores de certezas ni opiniones de datos.</p></div></article>
+<article class="princ"><span class="num">3</span><div><h3>Ni aplausos de encargo ni silencios cómplices.</h3><p>Sin filias ni fobias. Si un gobierno, una empresa o una persona hace bien las cosas, se reconoce sin mezquindad; si falla, se documentan los hechos y las evidencias. Reconocer lo bueno no nos resta; documentar lo malo no nos hace enemigos.</p></div></article>
+<article class="princ"><span class="num">4</span><div><h3>Tu criterio es tuyo; nuestro trabajo es darte contexto.</h3><p>No te decimos qué pensar. El juicio, las creencias y las interpretaciones son tuyos, por respeto básico. No confundimos informar con adoctrinar.</p></div></article>
+<article class="princ"><span class="num">5</span><div><h3>Escuchar primero también es verificar.</h3><p>Réplica antes de emitir. Contactamos al aludido, le damos un plazo breve para responder y su respuesta se incorpora o se hace constar su silencio. Cuando el daño no se justifica, la nota se omite. La empatía no debilita la noticia: la hace justa.</p></div></article>
+<article class="princ"><span class="num">6</span><div><h3>La corrección también es noticia.</h3><p>Si nos equivocamos, lo decimos. Lo reconocemos, lo aceptamos, lo explicamos, pedimos disculpas y asumimos las consecuencias, las veces que sean necesarias. Corregir en público es respeto por el lector y rigor profesional.</p></div></article>
+<article class="princ"><span class="num">7</span><div><h3>Datos duros o retórica: no comemos cuento.</h3><p>Lo que no son cuentas son cuentos. Cuando exiges un dato duro y te responden con retórica vacía, ahí hay un cuento. Lo que no podamos documentar o probar, lo quitamos.</p></div></article>
+<article class="princ"><span class="num">8</span><div><h3>Defendemos tu derecho a decir lo que no compartimos.</h3><p>Libertad de expresión absoluta. Puedo no estar de acuerdo con lo que dices, pero lucharé para que tengas la libertad de decirlo. Respetar las diferencias es lo que nos hace una sociedad rica y valiosa.</p></div></article>
+<article class="princ"><span class="num">9</span><div><h3>Reglas públicas, IA auditable.</h3><p>La línea editorial se blinda con reglas públicas. Un filtro de inteligencia artificial con reglas que cualquiera puede conocer y cuestionar; si falla, se corrige y se explica en público. La tecnología no nos da la razón: nos exige transparencia.</p></div></article>
+<article class="princ"><span class="num">10</span><div><h3>No inventamos el ruido: lo verificamos.</h3><p>No fabricamos la noticia: la verificamos y la exponemos. Narramos lo que vemos. Administramos lo que dice Juan como lo que dice Pedro, sin inclinar la balanza ni tomar partido.</p></div></article>
+        <div class="brand-close">
+          <p><strong>AImoszar Agencia Informativa: información que respeta, verifica y te deja pensar.</strong></p>
+          <p class="gold">Lee, cuestiona, réplica. La confianza también se construye en público.</p>
+        </div>
+      </section>
+      <section id="escuchanos" class="doc-sec">
+        <h2>Escúchanos</h2>
+        <div class="listen-box">
+          <p><strong>Noticias con Nena, todos los días: 6:11 a. m., 2:11 p. m. y 11:11 p. m. (hora de Tepic, Nayarit).</strong></p>
+          <p>Web: <a href="https://gembasya-dotcom.github.io/">https://gembasya-dotcom.github.io/</a> — Entra a la página, selecciona tu estado y reproduce la última emisión.</p>
+          <p>Canal de WhatsApp: <a href="https://whatsapp.com/channel/0029VbEuR0v002THLnvhzV1S">Aimoszar</a></p>
+          <p>Correo: <a href="mailto:aimoszar@gmail.com">aimoszar@gmail.com</a> · WhatsApp: +52 311 497 4407</p>
+          <p>Síguenos: <a href="https://www.facebook.com/profile.php?id=61596330579872">Facebook</a> · <a href="https://www.instagram.com/aimoszar">Instagram @aimoszar</a> · <a href="https://x.com/AImoszar">X @AImoszar</a> · <a href="https://www.linkedin.com/company/agencia-moszar/">LinkedIn</a> · <a href="https://www.youtube.com/@AgenciaMoszar">YouTube @AgenciaMoszar</a> · <a href="https://www.tiktok.com/@aimoszaragenciain">TikTok @aimoszaragenciain</a></p>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <p>Agencia moszar · Dirección: Manuel Moscoso Zarate · Tepic, Nayarit, México.</p>
+        <p>Contenido elaborado con asistencia de inteligencia artificial (Muse) y revisado por el equipo editorial de Agencia moszar.</p>
+        <p><a href="index.html">← Volver a Noticias con Nena</a></p>
+      </div>
+    </footer>
+  </body>
+</html>
