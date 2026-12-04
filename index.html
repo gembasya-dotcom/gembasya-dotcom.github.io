@@ -4,10 +4,10 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
-    <meta name="description" content="Agencia moszar — agencia informativa con cobertura en todo México: una edición para cada uno de los 32 estados. Periodismo neutral, datos verificados y fuentes citadas. Noticias con Nena, tres ediciones al día." />
+    <meta name="description" content="Agencia moszar — agencia informativa con cobertura en todo México: una edición para cada uno de los 32 estados. Periodismo neutral, datos verificados y fuentes citadas. Noticias con Nena, dos ediciones al día." />
     <link rel="canonical" href="https://gembasya-dotcom.github.io/" />
     <meta property="og:title" content="Noticias con Nena — Agencia moszar" />
-    <meta property="og:description" content="Agencia moszar — agencia informativa con cobertura en todo México: una edición para cada uno de los 32 estados. Periodismo neutral, datos verificados y fuentes citadas. Noticias con Nena, tres ediciones al día." />
+    <meta property="og:description" content="Agencia moszar — agencia informativa con cobertura en todo México: una edición para cada uno de los 32 estados. Periodismo neutral, datos verificados y fuentes citadas. Noticias con Nena, dos ediciones al día." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://gembasya-dotcom.github.io/" />
     <meta property="og:locale" content="es_MX" />
@@ -18,7 +18,7 @@
     <meta property="og:image:alt" content="Agencia moszar — Noticias con Nena" />
     <meta name="twitter:card" content="summary" />
     <meta name="twitter:title" content="Noticias con Nena — Agencia moszar" />
-    <meta name="twitter:description" content="Agencia moszar — agencia informativa con cobertura en todo México: una edición para cada uno de los 32 estados. Periodismo neutral, datos verificados y fuentes citadas. Noticias con Nena, tres ediciones al día." />
+    <meta name="twitter:description" content="Agencia moszar — agencia informativa con cobertura en todo México: una edición para cada uno de los 32 estados. Periodismo neutral, datos verificados y fuentes citadas. Noticias con Nena, dos ediciones al día." />
     <meta name="twitter:image" content="https://gembasya-dotcom.github.io/logo-agencia-moszar.png" />
     <script type="application/ld+json">
     {
@@ -361,6 +361,7 @@
       .status-tag.scheduled{ background:var(--chip); color:var(--ink-soft); border:1px solid var(--line); }
       @media (prefers-color-scheme: dark){ .status-tag.published{ background:#1e3324; color:#8fd19b; border-color:#2f5238; } }
       .status-tag i{ width:7px; height:7px; border-radius:50%; background:currentColor; display:inline-block; }
+      .update-tag{ display:inline-block; background:var(--gold); color:#141311; font-size:.72rem; font-weight:800; letter-spacing:.04em; text-transform:uppercase; border-radius:999px; padding:3px 9px; margin-left:8px; vertical-align:middle; }
       .prog-links{ display:flex; gap:8px; flex-wrap:wrap; margin-left:auto; }
       .prog-links a{ font-size:.88rem; font-weight:700; text-decoration:none; border:1.5px solid var(--line); color:var(--ink); border-radius:8px; padding:8px 12px; min-height:38px; display:inline-flex; align-items:center; }
       .prog-links a.primary{ background:var(--red); border-color:var(--red); color:#fff; }
@@ -486,6 +487,7 @@
           <a href="#contacto">Contacto</a>
           <a href="manifiesto.html">Manifiesto</a>
           <a href="opinion-justicia-contra-certeza.html">Opinión</a>
+          <a href="cambios-diciembre-2026.html">Cambios</a>
           <a href="https://muse.ai/s/nuestros-anunciantes-xab6gxsn8txdxhk/E0IiChDBp8jg2IPg332CZ40orV0o16f7mz__LBEPoAs" target="_blank" rel="noopener noreferrer">Anunciantes</a>
         </nav>
         <div class="viewswitch" role="group" aria-label="Cambiar vista">
@@ -502,7 +504,7 @@
           <div class="hero-grid">
             <div class="hero-copy">
               <p class="over">Agencia informativa · Cobertura nacional e internacional</p>
-              <h1>Noticias con Nena, tres veces al día</h1>
+              <h1>Noticias con Nena, dos veces al día</h1>
               <p class="lede">Agencia informativa con sede en Tepic, Nayarit, y cobertura en todo el país: una edición para cada uno de los 32 estados de México, y ediciones internacionales en Estados Unidos, Canadá, Guatemala y El Salvador. Periodismo neutral, datos verificados y fuentes citadas: lo más importante de tu estado, de México y del mundo.</p>
               <div class="cta-row">
                 <a class="btn btn-red" href="#ultima-emision">▶ Escuchar la última emisión</a>
@@ -579,7 +581,7 @@
                 </select>
               </div>
               <button type="button" class="btn-play" id="btn-play"><span class="ic" id="btn-play-ic" aria-hidden="true">▶</span> <span id="btn-play-txt">Escuchar la última emisión</span></button>
-              <audio id="player-audio" controls preload="none" aria-label="Reproductor de la última emisión" style="display:none"></audio>
+              <audio id="player-audio" controls preload="none" aria-label="Reproductor de la última emisión" style="width:100%; margin-top:10px"></audio>
               <p class="player-now" id="player-now" aria-live="polite"></p>
             </div>
           </div>
@@ -589,7 +591,7 @@
           <div class="code-campaign-in">
             <p class="over">Invitación de Agencia moszar · Muse</p>
             <h2>Entra a Muse, usa nuestro código y <em>gana tokens gratis</em></h2>
-            <p class="code-lede">Nena vive en <b>Muse</b>, la app de inteligencia artificial que produce Noticias con Nena todos los días. Si todavía no la tienes, <b>descárgala, crea tu cuenta y canjea nuestro código</b>: tú ganas tokens para usar Muse y la agencia también gana tokens para seguir publicando las tres ediciones diarias. Ganamos todos.</p>
+            <p class="code-lede">Nena vive en <b>Muse</b>, la app de inteligencia artificial que produce Noticias con Nena todos los días. Si todavía no la tienes, <b>descárgala, crea tu cuenta y canjea nuestro código</b>: tú ganas tokens para usar Muse y la agencia también gana tokens para seguir publicando las dos ediciones diarias. Ganamos todos.</p>
 
             <div class="code-box">
               <div>
@@ -640,12 +642,12 @@
 
         <section class="blk" id="ediciones">
           <div class="sec-head">
-            <h2>Las tres ediciones</h2>
-            <p>Todos los días, hora de Tepic</p>
+            <h2>Las ediciones</h2>
+            <p>Dos ediciones al día, hora de Tepic · más actualizaciones en vivo</p>
           </div>
           <div class="editions">
             <article class="ed">
-              <div class="time">6:11 <small>am</small></div>
+              <div class="time">8:11 <small>am</small></div>
               <h3>Como amanecemos con Nena</h3>
               <p class="fmt">Programa amplio · sin duración fija</p>
               <p>La edición completa para empezar el día, con las secciones especiales de la mañana. Será tan amplio como sea necesario: el contenido del día marca su duración.</p>
@@ -658,21 +660,21 @@
               </ul>
             </article>
             <article class="ed">
-              <div class="time">2:11 <small>pm</small></div>
-              <h3>Como vamos con Nena</h3>
-              <p class="fmt">Podcast breve · 8–12 min</p>
-              <p>El avance del día en formato ágil: las 30 notas esenciales, condensadas.</p>
+              <div class="time">En vivo</div>
+              <h3>Actualizaciones en vivo</h3>
+              <p class="fmt">Durante el día · sin horario fijo</p>
+              <p>La edición de las 2:11 pm deja de ser un programa completo: durante el día las notas se actualizan en vivo y la próxima edición profunda las recoge.</p>
               <ul>
-                <li>Lo urgente y lo que se movió en el día</li>
-                <li>Estados de la República Mexicana: la nota principal de cada estado</li>
+                <li>Lo urgente, en cuanto llega</li>
+                <li>Lo que se movió en el día, estado por estado</li>
                 <li>«En un día como hoy el mundo se escuchaba así»</li>
-                <li>Clima de la tarde</li>
+                <li>Clima y los temas por venir</li>
               </ul>
             </article>
             <article class="ed">
-              <div class="time">11:11 <small>pm</small></div>
+              <div class="time">8:11 <small>pm</small></div>
               <h3>Cierre nocturno con Nena</h3>
-              <p class="fmt">Flash informativo · 7–9 min</p>
+              <p class="fmt">Flash informativo · ~55 min por estado</p>
               <p>El cierre del día con las 5 a 7 notas más importantes y un vistazo a lo que viene.</p>
               <ul>
                 <li>Las notas que definieron la jornada</li>
@@ -715,7 +717,7 @@
                 <span class="host">Nena<small>Conductora principal</small></span>
                 <span class="host">Alex<small>Co-conductor</small></span>
               </div>
-              <p style="color:var(--ink-soft); margin:0 0 16px;">Cada edición se publica en audio y video. Suscríbete con el canal RSS en tu aplicación de podcast favorita, o síguenos en la página de Facebook de la agencia, donde aparece cada publicación.</p>
+              <p style="color:var(--ink-soft); margin:0 0 16px;">Cada edición se publica en audio. Suscríbete con el canal RSS en tu aplicación de podcast favorita, o síguenos en la página de Facebook de la agencia, donde aparece cada publicación.</p>
               <div class="cta-row">
                 <a class="btn btn-red" href="https://muse.ai/podcasts/feed/995663493641320/175bbc2e-55a3-47dd-9409-cc173b14f4f9" target="_blank" rel="noopener noreferrer">Canal RSS del podcast</a>
                 <a class="btn btn-ghost" href="https://www.facebook.com/profile.php?id=61596330579872" target="_blank" rel="noopener noreferrer">Página en Facebook</a>
@@ -733,7 +735,7 @@
           <div class="notify-box" aria-label="Activa las notificaciones de programa nuevo">
             <div>
               <h3>Que te avise cada programa nuevo</h3>
-              <p>Nadie puede activar las notificaciones por ti: <b>tú las prendes una sola vez en la red o app que prefieras</b> y, desde entonces, esa red te avisa cuando salga una edición nueva — a las <b>6:11 am, 2:11 pm y 11:11 pm</b>.</p>
+              <p>Nadie puede activar las notificaciones por ti: <b>tú las prendes una sola vez en la red o app que prefieras</b> y, desde entonces, esa red te avisa cuando salga una edición nueva — a las <b>8:11 am y 8:11 pm</b>.</p>
               <p>Elige tu red en los pasos de la derecha, sigue a <b>Agencia moszar / @AImoszar</b> y toca la campana. Si usas una app de podcasts, suscríbete con el canal RSS y activa las notificaciones de esa app.</p>
               <div class="cta-row" style="margin-top:12px;">
                 <a class="btn btn-wa" href="https://whatsapp.com/channel/0029VbEuR0v002THLnvhzV1S" target="_blank" rel="noopener noreferrer">Canal de WhatsApp — Aimoszar</a>
@@ -806,9 +808,9 @@
               <label for="hist-edition">Hora / Edición</label>
               <select id="hist-edition" name="edicion">
                 <option value="">Todas las horas</option>
-                <option value="manana">6:11 am — Como amanecemos con Nena</option>
+                <option value="manana">8:11 am — Como amanecemos con Nena</option>
                 <option value="tarde">2:11 pm — Como vamos con Nena</option>
-                <option value="noche">11:11 pm — Cierre nocturno con Nena</option>
+                <option value="noche">8:11 pm — Cierre nocturno con Nena</option>
               </select>
             </div>
             <div class="field-search">
@@ -20129,7 +20131,7 @@
             <span id="hist-empty-crit"></span>Prueba con otra fecha, elige «Todas las horas», «Todos los países» o «Todos los estados», o borra la búsqueda. El histórico arranca el viernes 20 de noviembre de 2026, día del relanzamiento.
           </div>
 
-          <p class="hist-note">Cómo usarlo: elige una <b>fecha</b> en el calendario, filtra por <b>hora de edición</b> (6:11 am, 2:11 pm o 11:11 pm), por <b>país</b> y por <b>estado</b>, o busca un tema. Cada programa publicado trae su enlace directo para escucharlo o verlo en Facebook, Instagram, LinkedIn, X o tu app de podcasts por RSS. Las ediciones programadas se marcan como tal y su enlace aparece al publicarse.</p>
+          <p class="hist-note">Cómo usarlo: elige una <b>fecha</b> en el calendario, filtra por <b>hora de edición</b> (8:11 am, 2:11 pm o 8:11 pm), por <b>país</b> y por <b>estado</b>, o busca un tema. Cada programa publicado trae su enlace directo para escucharlo o verlo en Facebook, Instagram, LinkedIn, X o tu app de podcasts por RSS. Las ediciones programadas se marcan como tal y su enlace aparece al publicarse.</p>
         </section>
 
         <section class="blk" id="segmentos">
@@ -20141,7 +20143,7 @@
             <article class="seg live">
               <div class="num">01</div>
               <h3>Noticias con Nena</h3>
-              <p>El noticiero de la agencia: tres ediciones diarias con lo más importante de los 32 estados de México y del mundo, con una edición para cada estado, urgente primero y con tono neutral.</p>
+              <p>El noticiero de la agencia: dos ediciones diarias con lo más importante de los 32 estados de México y del mundo, con una edición para cada estado, urgente primero y con tono neutral.</p>
               <span class="tag">Relanzamiento · 20 nov 2026</span>
             </article>
             <article class="seg">
@@ -20264,6 +20266,7 @@
             <a href="#segmentos">Segmentos</a>
             <a href="manifiesto.html">Manifiesto y Decálogo AImoszar</a>
             <a href="opinion-justicia-contra-certeza.html">Opinión: Justicia contra certeza</a>
+            <a href="cambios-diciembre-2026.html">Cambios de diciembre</a>
             <a href="https://muse.ai/s/nuestros-anunciantes-xab6gxsn8txdxhk/E0IiChDBp8jg2IPg332CZ40orV0o16f7mz__LBEPoAs" target="_blank" rel="noopener noreferrer">Anunciantes y socios comerciales</a>
             <a href="https://www.linkedin.com/company/agencia-moszar/" target="_blank" rel="noopener noreferrer">LinkedIn — Agencia moszar</a>
             <a href="https://www.tiktok.com/@aimoszaragenciain" target="_blank" rel="noopener noreferrer">TikTok — @aimoszaragenciain</a>
@@ -20298,16 +20301,16 @@
                   <div class="d" id="next-d">—</div>
                 </div>
                 <div class="app-ed">
-                  <span class="tm">6:11 am</span>
+                  <span class="tm">8:11 am</span>
                   <div><h4>Como amanecemos con Nena</h4><p>Programa amplio · sin duración fija · Con las secciones de la mañana</p></div>
                 </div>
                 <div class="app-ed">
-                  <span class="tm">2:11 pm</span>
-                  <div><h4>Como vamos con Nena</h4><p>Podcast breve · 8–12 min · El avance del día y los estados</p></div>
+                  <span class="tm">En vivo</span>
+                  <div><h4>Actualizaciones en vivo</h4><p>Durante el día · Las notas se actualizan en vivo</p></div>
                 </div>
                 <div class="app-ed">
-                  <span class="tm">11:11 pm</span>
-                  <div><h4>Cierre nocturno con Nena</h4><p>Flash informativo · 7–9 min · Radio de archivo y temas por venir</p></div>
+                  <span class="tm">8:11 pm</span>
+                  <div><h4>Cierre nocturno con Nena</h4><p>Flash informativo · ~55 min por estado · Radio de archivo y temas por venir</p></div>
                 </div>
                 <div class="app-note" style="border:2px solid var(--gold); background:var(--surface);">
                   <b>🎁 Gana tokens gratis en Muse</b><br>
@@ -20325,21 +20328,21 @@
                 <div class="app-note"><b>Histórico por fecha y hora.</b> Vie 20 nov 2026 · 6:11 am «Como amanecemos» — publicado (programa completo en Facebook). Vie 20 nov · 2:11 pm «Como vamos» — publicado, 11 min 45 s (Facebook, LinkedIn y X). Vie 20 nov · 11:11 pm «Cierre nocturno» — programado. En la vista <b>Página web</b>, sección Histórico, puedes filtrar por fecha, hora y tema y abrir cada enlace.</div>
                 <div class="app-note"><b>Todos los días, hora de Tepic.</b> Cada edición trae el Top 10 de los 32 estados, de México y del mundo, lo urgente primero.</div>
                 <div class="app-ed">
-                  <span class="tm">6:11 am</span>
+                  <span class="tm">8:11 am</span>
                   <div><h4>Programa amplio</h4><p>Sin duración fija, tan amplio como sea necesario · Monitoreo de corrupción, tecnología e IA, campo ganadería y pesca, clima y radio de archivo.</p></div>
                 </div>
                 <div class="app-ed">
-                  <span class="tm">2:11 pm</span>
-                  <div><h4>Podcast breve</h4><p>8–12 min · 30 notas condensadas, la nota principal de cada estado de la República y radio de archivo.</p></div>
+                  <span class="tm">En vivo</span>
+                  <div><h4>Actualizaciones en vivo</h4><p>Durante el día · Las notas se actualizan al llegar la información.</p></div>
                 </div>
                 <div class="app-ed">
-                  <span class="tm">11:11 pm</span>
-                  <div><h4>Flash informativo</h4><p>7–9 min · Las 5–7 notas más importantes, «En un día como hoy el mundo se escuchaba así» y los temas por venir.</p></div>
+                  <span class="tm">8:11 pm</span>
+                  <div><h4>Flash informativo</h4><p>~55 min por estado · Las 5–7 notas más importantes, «En un día como hoy el mundo se escuchaba así» y los temas por venir.</p></div>
                 </div>
               </div>
 
               <div class="app-panel" id="panel-segmentos">
-                <button class="app-seg" data-goto="escuchar"><b>Noticias con Nena</b><span>Relanzamiento 20 nov · Tres ediciones diarias</span></button>
+                <button class="app-seg" data-goto="escuchar"><b>Noticias con Nena</b><span>Relanzamiento 20 nov · Dos ediciones diarias</span></button>
                 <button class="app-seg"><b>Deportes</b><span>En preparación</span></button>
                 <button class="app-seg"><b>Cultura</b><span>Eventos, fechas y lugares · En preparación</span></button>
                 <button class="app-seg"><b>Tecnología</b><span>Novedades e IA · En preparación</span></button>
@@ -20438,43 +20441,40 @@
 
         /* Última emisión: audio estatal más reciente (vie 4 dic 2026, 2:11 pm) */
         var LATEST = {
-          'baja-california': { name:'Baja California',  dur:'48 min 48 s',  url:'https://muse.ai/files/995663493641320/2235690970695660/nr9e31607467zlim0is5bjv5/noticias-con-nena-tarde-4-diciembre-2026-baja-california-64k.mp3' },
-          'baja-california-sur': { name:'Baja California Sur',  dur:'48 min 06 s',  url:'https://muse.ai/files/995663493641320/994221643362769/pjbjanzktkbcvfu3rf9grkrl/noticias-con-nena-tarde-4-diciembre-2026-baja-california-sur-64k.mp3' },
-          'sonora':      { name:'Sonora',           dur:'48 min 20 s',  url:'https://muse.ai/files/995663493641320/1487803979973497/fq6oshixfsbuk0pq3cmq3kyg/noticias-con-nena-tarde-4-diciembre-2026-sonora-64k.mp3' },
-          'chihuahua':   { name:'Chihuahua',        dur:'47 min 23 s',  url:'https://muse.ai/files/995663493641320/2104039456971058/6ql6l8kanqs7s15ls23srpgm/noticias-con-nena-tarde-4-diciembre-2026-chihuahua-64k.mp3' },
-          'coahuila':    { name:'Coahuila',         dur:'47 min 17 s',  url:'https://muse.ai/files/995663493641320/1613608444203520/9cdtqdhn2147pwe68s2prmg2/noticias-con-nena-tarde-4-diciembre-2026-coahuila-64k.mp3' },
-          'nuevo-leon':  { name:'Nuevo León',       dur:'48 min 24 s',  url:'https://muse.ai/files/995663493641320/2449165259153090/a495waefpbrfglvow9kwkqsj/noticias-con-nena-tarde-4-diciembre-2026-nuevo-leon-64k.mp3' },
-          'tamaulipas':  { name:'Tamaulipas',       dur:'46 min 32 s',  url:'https://muse.ai/files/995663493641320/1138694278784679/mephnowdusmmo8n4q67hnmt6/noticias-con-nena-tarde-4-diciembre-2026-tamaulipas-64k.mp3' },
-          'sinaloa':     { name:'Sinaloa',          dur:'46 min 53 s',  url:'https://muse.ai/files/995663493641320/1146195794819178/cd0n69gjj4o5m5941c3sitox/noticias-con-nena-tarde-4-diciembre-2026-sinaloa-64k.mp3' },
-          'durango':     { name:'Durango',          dur:'47 min 46 s',  url:'https://muse.ai/files/995663493641320/4657197161195100/bhlrq4r0qlzo1z32ajeytl0y/noticias-con-nena-tarde-4-diciembre-2026-durango-64k.mp3' },
-          'zacatecas':   { name:'Zacatecas',        dur:'46 min 59 s',  url:'https://muse.ai/files/995663493641320/1953092288994870/y3p2d23fxpcly8b0uvflcbvd/noticias-con-nena-tarde-4-diciembre-2026-zacatecas-64k.mp3' },
-          'san-luis-potosi': { name:'San Luis Potosí',  dur:'45 min 51 s',  url:'https://muse.ai/files/995663493641320/1474390731326518/dhoj85jiyoz3svhyn0me2en3/noticias-con-nena-tarde-4-diciembre-2026-san-luis-potosi-64k.mp3' },
-          'nayarit':     { name:'Nayarit',          dur:'48 min 53 s',  url:'https://muse.ai/files/995663493641320/4213963798738653/613dy9lyic82eic7lsoo4ldv/noticias-con-nena-tarde-4-diciembre-2026-nayarit-64k.mp3' },
-          'jalisco':     { name:'Jalisco',          dur:'47 min 23 s',  url:'https://muse.ai/files/995663493641320/1459570695757944/xs9wmu9qym4yf3ceregwygwd/noticias-con-nena-tarde-4-diciembre-2026-jalisco-64k.mp3' },
-          'colima':      { name:'Colima',           dur:'46 min 19 s',  url:'https://muse.ai/files/995663493641320/1503021538376656/4w4n3a3go2cy8xe7sq31ahmf/noticias-con-nena-tarde-4-diciembre-2026-colima-64k.mp3' },
-          'michoacan':   { name:'Michoacán',        dur:'47 min 50 s',  url:'https://muse.ai/files/995663493641320/2435668617174445/uvb4avvgw3bziymlcp4ghx6h/noticias-con-nena-tarde-4-diciembre-2026-michoacan-64k.mp3' },
-          'guanajuato':  { name:'Guanajuato',       dur:'46 min 41 s',  url:'https://muse.ai/files/995663493641320/1515912167102967/5fgmmzgg27pxxr7jz56u1dj2/noticias-con-nena-tarde-4-diciembre-2026-guanajuato-64k.mp3' },
-          'aguascalientes': { name:'Aguascalientes',   dur:'46 min 50 s',  url:'https://muse.ai/files/995663493641320/1471552691074932/3yi3td62wjs7m28ueyk6xw27/noticias-con-nena-tarde-4-diciembre-2026-aguascalientes-64k.mp3' },
-          'queretaro':   { name:'Querétaro',        dur:'47 min 09 s',  url:'https://muse.ai/files/995663493641320/1132498806063126/djgpi9r6112tsr8d1p704mh2/noticias-con-nena-tarde-4-diciembre-2026-queretaro-64k.mp3' },
-          'hidalgo':     { name:'Hidalgo',          dur:'47 min 28 s',  url:'https://muse.ai/files/995663493641320/1195245129606585/juqkv0esot08gvirkqbkoxbp/noticias-con-nena-tarde-4-diciembre-2026-hidalgo-64k.mp3' },
-          'estado-de-mexico': { name:'Estado de México',  dur:'48 min 16 s',  url:'https://muse.ai/files/995663493641320/1139136795534256/eq4h3egw3yye1fl3xxrwhnlu/noticias-con-nena-tarde-4-diciembre-2026-estado-de-mexico-64k.mp3' },
-          'ciudad-de-mexico': { name:'Ciudad de México',  dur:'48 min 12 s',  url:'https://muse.ai/files/995663493641320/2245085089384399/w8ec0vvj7c3ghxtcx9dskdm0/noticias-con-nena-tarde-4-diciembre-2026-ciudad-de-mexico-64k.mp3' },
-          'morelos':     { name:'Morelos',          dur:'47 min 27 s',  url:'https://muse.ai/files/995663493641320/29811216625184982/3ysywi46uc5ri662fbxe8m6b/noticias-con-nena-tarde-4-diciembre-2026-morelos-64k.mp3' },
-          'puebla':      { name:'Puebla',           dur:'48 min 51 s',  url:'https://muse.ai/files/995663493641320/1103741459382724/ly5vaon7fxryrx5rrt4c3iru/noticias-con-nena-tarde-4-diciembre-2026-puebla-64k.mp3' },
-          'tlaxcala':    { name:'Tlaxcala',         dur:'47 min 33 s',  url:'https://muse.ai/files/995663493641320/1926809382072409/282m214g1yvscklod00ilb3b/noticias-con-nena-tarde-4-diciembre-2026-tlaxcala-64k.mp3' },
-          'veracruz':    { name:'Veracruz',         dur:'48 min 29 s',  url:'https://muse.ai/files/995663493641320/1670597204844860/u4af8n8wvuul2f6jz02ikby3/noticias-con-nena-tarde-4-diciembre-2026-veracruz-64k.mp3' },
-          'guerrero':    { name:'Guerrero',         dur:'47 min 03 s',  url:'https://muse.ai/files/995663493641320/1601663705332738/hcb2r4mfut8rybyu2r115o0k/noticias-con-nena-tarde-4-diciembre-2026-guerrero-64k.mp3' },
-          'oaxaca':      { name:'Oaxaca',           dur:'47 min 07 s',  url:'https://muse.ai/files/995663493641320/1137063769195628/ztvm8zi3ahoeiapixcuwho4b/noticias-con-nena-tarde-4-diciembre-2026-oaxaca-64k.mp3' },
-          'chiapas':     { name:'Chiapas',          dur:'47 min 01 s',  url:'https://muse.ai/files/995663493641320/1007801765218000/04qf5phhgh4rdusppgel5g9s/noticias-con-nena-tarde-4-diciembre-2026-chiapas-64k.mp3' },
-          'tabasco':     { name:'Tabasco',          dur:'46 min 34 s',  url:'https://muse.ai/files/995663493641320/1122166177308868/oi6jtjnzwp6tba5d3hqldewr/noticias-con-nena-tarde-4-diciembre-2026-tabasco-64k.mp3' },
-          'campeche':    { name:'Campeche',         dur:'47 min 14 s',  url:'https://muse.ai/files/995663493641320/1489031563164951/p7kbd1xwlvpvzx41vbftj0sc/noticias-con-nena-tarde-4-diciembre-2026-campeche-64k.mp3' },
-          'yucatan':     { name:'Yucatán',          dur:'46 min 20 s',  url:'https://muse.ai/files/995663493641320/1710357144034109/sg9vya3xes02itw1clm3jvqb/noticias-con-nena-tarde-4-diciembre-2026-yucatan-64k.mp3' },
-          'quintana-roo': { name:'Quintana Roo',     dur:'47 min 34 s',  url:'https://muse.ai/files/995663493641320/1935692651179293/e91km1gmlw6pmrlww4tv0unl/noticias-con-nena-tarde-4-diciembre-2026-quintana-roo-64k.mp3' },
-          'california':  { name:'California',         dur:'84 min 47 s',  url:'https://muse.ai/files/995663493641320/2434405234038832/aqj31cm9dh4f7zzq8gpr9w19/noticias-con-nena-manana-30-noviembre-2026-california.mp3' }
+          'baja-california': { name:'Baja California',  dur:'48 min 48 s', fecha:'Viernes 4 de diciembre de 2026 · 2:11 pm', url:'https://muse.ai/files/995663493641320/2235690970695660/nr9e31607467zlim0is5bjv5/noticias-con-nena-tarde-4-diciembre-2026-baja-california-64k.mp3' },
+          'baja-california-sur': { name:'Baja California Sur',  dur:'48 min 06 s', fecha:'Viernes 4 de diciembre de 2026 · 2:11 pm', url:'https://muse.ai/files/995663493641320/994221643362769/pjbjanzktkbcvfu3rf9grkrl/noticias-con-nena-tarde-4-diciembre-2026-baja-california-sur-64k.mp3' },
+          'sonora':      { name:'Sonora',           dur:'48 min 20 s', fecha:'Viernes 4 de diciembre de 2026 · 2:11 pm', url:'https://muse.ai/files/995663493641320/1487803979973497/fq6oshixfsbuk0pq3cmq3kyg/noticias-con-nena-tarde-4-diciembre-2026-sonora-64k.mp3' },
+          'chihuahua':   { name:'Chihuahua',        dur:'47 min 23 s', fecha:'Viernes 4 de diciembre de 2026 · 2:11 pm', url:'https://muse.ai/files/995663493641320/2104039456971058/6ql6l8kanqs7s15ls23srpgm/noticias-con-nena-tarde-4-diciembre-2026-chihuahua-64k.mp3' },
+          'coahuila':    { name:'Coahuila',         dur:'47 min 17 s', fecha:'Viernes 4 de diciembre de 2026 · 2:11 pm', url:'https://muse.ai/files/995663493641320/1613608444203520/9cdtqdhn2147pwe68s2prmg2/noticias-con-nena-tarde-4-diciembre-2026-coahuila-64k.mp3' },
+          'nuevo-leon':  { name:'Nuevo León',       dur:'48 min 24 s', fecha:'Viernes 4 de diciembre de 2026 · 2:11 pm', url:'https://muse.ai/files/995663493641320/2449165259153090/a495waefpbrfglvow9kwkqsj/noticias-con-nena-tarde-4-diciembre-2026-nuevo-leon-64k.mp3' },
+          'tamaulipas':  { name:'Tamaulipas',       dur:'46 min 32 s', fecha:'Viernes 4 de diciembre de 2026 · 2:11 pm', url:'https://muse.ai/files/995663493641320/1138694278784679/mephnowdusmmo8n4q67hnmt6/noticias-con-nena-tarde-4-diciembre-2026-tamaulipas-64k.mp3' },
+          'sinaloa':     { name:'Sinaloa',          dur:'46 min 53 s', fecha:'Viernes 4 de diciembre de 2026 · 2:11 pm', url:'https://muse.ai/files/995663493641320/1146195794819178/cd0n69gjj4o5m5941c3sitox/noticias-con-nena-tarde-4-diciembre-2026-sinaloa-64k.mp3' },
+          'durango':     { name:'Durango',          dur:'47 min 46 s', fecha:'Viernes 4 de diciembre de 2026 · 2:11 pm', url:'https://muse.ai/files/995663493641320/4657197161195100/bhlrq4r0qlzo1z32ajeytl0y/noticias-con-nena-tarde-4-diciembre-2026-durango-64k.mp3' },
+          'zacatecas':   { name:'Zacatecas',        dur:'46 min 59 s', fecha:'Viernes 4 de diciembre de 2026 · 2:11 pm', url:'https://muse.ai/files/995663493641320/1953092288994870/y3p2d23fxpcly8b0uvflcbvd/noticias-con-nena-tarde-4-diciembre-2026-zacatecas-64k.mp3' },
+          'san-luis-potosi': { name:'San Luis Potosí',  dur:'45 min 51 s', fecha:'Viernes 4 de diciembre de 2026 · 2:11 pm', url:'https://muse.ai/files/995663493641320/1474390731326518/dhoj85jiyoz3svhyn0me2en3/noticias-con-nena-tarde-4-diciembre-2026-san-luis-potosi-64k.mp3' },
+          'nayarit':     { name:'Nayarit',          dur:'48 min 53 s', fecha:'Viernes 4 de diciembre de 2026 · 2:11 pm', url:'https://muse.ai/files/995663493641320/4213963798738653/613dy9lyic82eic7lsoo4ldv/noticias-con-nena-tarde-4-diciembre-2026-nayarit-64k.mp3' },
+          'jalisco':     { name:'Jalisco',          dur:'47 min 23 s', fecha:'Viernes 4 de diciembre de 2026 · 2:11 pm', url:'https://muse.ai/files/995663493641320/1459570695757944/xs9wmu9qym4yf3ceregwygwd/noticias-con-nena-tarde-4-diciembre-2026-jalisco-64k.mp3' },
+          'colima':      { name:'Colima',           dur:'46 min 19 s', fecha:'Viernes 4 de diciembre de 2026 · 2:11 pm', url:'https://muse.ai/files/995663493641320/1503021538376656/4w4n3a3go2cy8xe7sq31ahmf/noticias-con-nena-tarde-4-diciembre-2026-colima-64k.mp3' },
+          'michoacan':   { name:'Michoacán',        dur:'47 min 50 s', fecha:'Viernes 4 de diciembre de 2026 · 2:11 pm', url:'https://muse.ai/files/995663493641320/2435668617174445/uvb4avvgw3bziymlcp4ghx6h/noticias-con-nena-tarde-4-diciembre-2026-michoacan-64k.mp3' },
+          'guanajuato':  { name:'Guanajuato',       dur:'46 min 41 s', fecha:'Viernes 4 de diciembre de 2026 · 2:11 pm', url:'https://muse.ai/files/995663493641320/1515912167102967/5fgmmzgg27pxxr7jz56u1dj2/noticias-con-nena-tarde-4-diciembre-2026-guanajuato-64k.mp3' },
+          'aguascalientes': { name:'Aguascalientes',   dur:'46 min 50 s', fecha:'Viernes 4 de diciembre de 2026 · 2:11 pm', url:'https://muse.ai/files/995663493641320/1471552691074932/3yi3td62wjs7m28ueyk6xw27/noticias-con-nena-tarde-4-diciembre-2026-aguascalientes-64k.mp3' },
+          'queretaro':   { name:'Querétaro',        dur:'47 min 09 s', fecha:'Viernes 4 de diciembre de 2026 · 2:11 pm', url:'https://muse.ai/files/995663493641320/1132498806063126/djgpi9r6112tsr8d1p704mh2/noticias-con-nena-tarde-4-diciembre-2026-queretaro-64k.mp3' },
+          'hidalgo':     { name:'Hidalgo',          dur:'47 min 28 s', fecha:'Viernes 4 de diciembre de 2026 · 2:11 pm', url:'https://muse.ai/files/995663493641320/1195245129606585/juqkv0esot08gvirkqbkoxbp/noticias-con-nena-tarde-4-diciembre-2026-hidalgo-64k.mp3' },
+          'estado-de-mexico': { name:'Estado de México',  dur:'48 min 16 s', fecha:'Viernes 4 de diciembre de 2026 · 2:11 pm', url:'https://muse.ai/files/995663493641320/1139136795534256/eq4h3egw3yye1fl3xxrwhnlu/noticias-con-nena-tarde-4-diciembre-2026-estado-de-mexico-64k.mp3' },
+          'ciudad-de-mexico': { name:'Ciudad de México',  dur:'48 min 12 s', fecha:'Viernes 4 de diciembre de 2026 · 2:11 pm', url:'https://muse.ai/files/995663493641320/2245085089384399/w8ec0vvj7c3ghxtcx9dskdm0/noticias-con-nena-tarde-4-diciembre-2026-ciudad-de-mexico-64k.mp3' },
+          'morelos':     { name:'Morelos',          dur:'47 min 27 s', fecha:'Viernes 4 de diciembre de 2026 · 2:11 pm', url:'https://muse.ai/files/995663493641320/29811216625184982/3ysywi46uc5ri662fbxe8m6b/noticias-con-nena-tarde-4-diciembre-2026-morelos-64k.mp3' },
+          'puebla':      { name:'Puebla',           dur:'48 min 51 s', fecha:'Viernes 4 de diciembre de 2026 · 2:11 pm', url:'https://muse.ai/files/995663493641320/1103741459382724/ly5vaon7fxryrx5rrt4c3iru/noticias-con-nena-tarde-4-diciembre-2026-puebla-64k.mp3' },
+          'tlaxcala':    { name:'Tlaxcala',         dur:'47 min 33 s', fecha:'Viernes 4 de diciembre de 2026 · 2:11 pm', url:'https://muse.ai/files/995663493641320/1926809382072409/282m214g1yvscklod00ilb3b/noticias-con-nena-tarde-4-diciembre-2026-tlaxcala-64k.mp3' },
+          'veracruz':    { name:'Veracruz',         dur:'48 min 29 s', fecha:'Viernes 4 de diciembre de 2026 · 2:11 pm', url:'https://muse.ai/files/995663493641320/1670597204844860/u4af8n8wvuul2f6jz02ikby3/noticias-con-nena-tarde-4-diciembre-2026-veracruz-64k.mp3' },
+          'guerrero':    { name:'Guerrero',         dur:'47 min 03 s', fecha:'Viernes 4 de diciembre de 2026 · 2:11 pm', url:'https://muse.ai/files/995663493641320/1601663705332738/hcb2r4mfut8rybyu2r115o0k/noticias-con-nena-tarde-4-diciembre-2026-guerrero-64k.mp3' },
+          'oaxaca':      { name:'Oaxaca',           dur:'47 min 07 s', fecha:'Viernes 4 de diciembre de 2026 · 2:11 pm', url:'https://muse.ai/files/995663493641320/1137063769195628/ztvm8zi3ahoeiapixcuwho4b/noticias-con-nena-tarde-4-diciembre-2026-oaxaca-64k.mp3' },
+          'chiapas':     { name:'Chiapas',          dur:'47 min 01 s', fecha:'Viernes 4 de diciembre de 2026 · 2:11 pm', url:'https://muse.ai/files/995663493641320/1007801765218000/04qf5phhgh4rdusppgel5g9s/noticias-con-nena-tarde-4-diciembre-2026-chiapas-64k.mp3' },
+          'tabasco':     { name:'Tabasco',          dur:'46 min 34 s', fecha:'Viernes 4 de diciembre de 2026 · 2:11 pm', url:'https://muse.ai/files/995663493641320/1122166177308868/oi6jtjnzwp6tba5d3hqldewr/noticias-con-nena-tarde-4-diciembre-2026-tabasco-64k.mp3' },
+          'campeche':    { name:'Campeche',         dur:'47 min 14 s', fecha:'Viernes 4 de diciembre de 2026 · 2:11 pm', url:'https://muse.ai/files/995663493641320/1489031563164951/p7kbd1xwlvpvzx41vbftj0sc/noticias-con-nena-tarde-4-diciembre-2026-campeche-64k.mp3' },
+          'yucatan':     { name:'Yucatán',          dur:'46 min 20 s', fecha:'Viernes 4 de diciembre de 2026 · 2:11 pm', url:'https://muse.ai/files/995663493641320/1710357144034109/sg9vya3xes02itw1clm3jvqb/noticias-con-nena-tarde-4-diciembre-2026-yucatan-64k.mp3' },
+          'quintana-roo': { name:'Quintana Roo',     dur:'47 min 34 s', fecha:'Viernes 4 de diciembre de 2026 · 2:11 pm', url:'https://muse.ai/files/995663493641320/1935692651179293/e91km1gmlw6pmrlww4tv0unl/noticias-con-nena-tarde-4-diciembre-2026-quintana-roo-64k.mp3' },
+          'california':  { name:'California',         dur:'84 min 47 s', fecha:'Lunes 30 de noviembre de 2026 · 6:11 am', url:'https://muse.ai/files/995663493641320/2434405234038832/aqj31cm9dh4f7zzq8gpr9w19/noticias-con-nena-manana-30-noviembre-2026-california.mp3' }
         };
-        /* California (debut 29 nov 2026): se conserva aunque el script de
-           inserción de tarjetas reconstruya LATEST con los 32 estados. */
-        if (!LATEST['california']) LATEST['california'] = { name:'California', dur:'69 min 39 s', url:'https://muse.ai/files/995663493641320/1815779579480450/1nqh6llz04d0vcmxe1ug0vaa/noticias-con-nena-california-manana-29-noviembre-2026-64k-v2.mp3' };
         /* Ediciones internacionales (mañana 4 dic 2026, 6:11 am): se conservan
            aunque el script de inserción de tarjetas reconstruya LATEST con los
            32 estados. Clave: <lugar>-<idioma>. */
@@ -20545,7 +20545,7 @@
           pAudio.src = info.url;
           pAudio.load();
           if (pBtn){ pBtn.disabled = false; }
-          if (pNow) pNow.innerHTML = 'Edición de <b>' + info.name + '</b> · ' + (info.fecha || 'Martes 1 de diciembre de 2026 · 2:11 pm') + ' · ' + info.dur;
+          if (pNow) pNow.innerHTML = 'Edición de <b>' + info.name + '</b>' + (info.fecha ? ' · ' + info.fecha : '') + ' · ' + info.dur;
           if (keepState && wasPlaying){ var pr = pAudio.play(); if (pr && pr.catch) pr.catch(function(){}); }
           playerSyncBtn();
         }
@@ -20605,8 +20605,9 @@
           if (pPais) pPais.addEventListener('change', function(){ rebuildRegiones(false); rebuildIdioma(); playerLoad(true); });
           if (pIdioma) pIdioma.addEventListener('change', function(){ playerLoad(true); });
           if (pBtn) pBtn.addEventListener('click', function(){
-            var info = LATEST[playerKey()] || LATEST['nayarit'];
-            if (info && info.url){ window.open(info.url, '_blank'); }
+            if (!pAudio) return;
+            if (pAudio.paused){ var pr = pAudio.play(); if (pr && pr.catch) pr.catch(function(){}); }
+            else { pAudio.pause(); }
           });
           pAudio.addEventListener('play', playerSyncBtn);
           pAudio.addEventListener('pause', playerSyncBtn);
@@ -20649,9 +20650,8 @@
 
         /* Next edition in the app (Tepic time) */
         var eds = [
-          { h:6,  min:11, name:'Como amanecemos con Nena', fmt:'Programa amplio · sin duración fija' },
-          { h:14, min:11, name:'Como vamos con Nena',      fmt:'Podcast breve · 8–12 min' },
-          { h:23, min:11, name:'Cierre nocturno con Nena', fmt:'Flash informativo · 7–9 min' }
+          { h:8,  min:11, name:'Como amanecemos con Nena', fmt:'Programa amplio · sin duración fija' },
+          { h:20, min:11, name:'Cierre nocturno con Nena', fmt:'Flash informativo · ~55 min por estado' }
         ];
         function tepicNow(){
           var parts = new Intl.DateTimeFormat('en-US',{ timeZone:TZ, hour:'numeric', minute:'numeric', hour12:false }).formatToParts(new Date());
@@ -20742,8 +20742,8 @@
           });
           var parts = [];
           if (d) parts.push('fecha ' + d);
-          if (e) parts.push('hora ' + (e==='manana' ? '6:11 am' : e==='tarde' ? '2:11 pm' : '11:11 pm'));
-          if (p) parts.push('país México');
+          if (e) parts.push('hora ' + (e==='manana' ? '8:11 am' : e==='tarde' ? '2:11 pm' : '8:11 pm'));
+          if (p && histPais && histPais.selectedIndex >= 0) parts.push('país ' + histPais.options[histPais.selectedIndex].text);
           if (s && histEstado && histEstado.selectedIndex >= 0) parts.push('estado ' + histEstado.options[histEstado.selectedIndex].text);
           if (q) parts.push('búsqueda «' + (histQ ? histQ.value.trim() : '') + '»');
           if (histCount) histCount.innerHTML = '<b>' + visible + (visible===1 ? ' programa' : ' programas') + '</b> en el histórico' + (parts.length ? ' con ese criterio (' + parts.join(' · ') + ')' : '');
