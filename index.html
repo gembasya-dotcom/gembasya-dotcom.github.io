@@ -581,7 +581,6 @@
                 </select>
               </div>
               <button type="button" class="btn-play" id="btn-play"><span class="ic" id="btn-play-ic" aria-hidden="true">▶</span> <span id="btn-play-txt">Escuchar la última emisión</span></button>
-              <audio id="player-audio" controls preload="metadata" referrerpolicy="no-referrer" aria-label="Reproductor de la última emisión" style="width:100%; margin-top:10px"></audio>
               <p class="player-now" id="player-now" aria-live="polite"></p>
             </div>
           </div>
@@ -21738,7 +21737,6 @@
           'columbia-britanica': [['es','Español'], ['en','English']]
         };
         var pSel = document.getElementById('player-estado'),
-            pAudio = document.getElementById('player-audio'),
             pBtn = document.getElementById('btn-play'),
             pIc = document.getElementById('btn-play-ic'),
             pTxt = document.getElementById('btn-play-txt'),
@@ -21751,27 +21749,23 @@
           if (LATEST[k]) return k;
           return pSel.value;
         }
+        /* El audio se abre en el reproductor nativo del teléfono (enlace
+           directo): el <audio> incrustado no cargaba los mp3 de muse.ai
+           (subrecurso entre sitios bloqueado) y quedaba en 0:00. */
         function playerLoad(keepState){
-          if (!pSel || !pAudio) return;
+          if (!pSel || !pBtn) return;
           var info = LATEST[playerKey()] || LATEST['nayarit'];
           if (!info.url){
             if (pNow) pNow.innerHTML = 'Primera edición de <b>' + info.name + '</b>: ' + info.debut + '.';
-            if (pBtn){ pBtn.disabled = true; if (pTxt) pTxt.textContent = 'Próximamente'; }
-            pAudio.removeAttribute('src'); pAudio.load();
+            pBtn.disabled = true; if (pTxt) pTxt.textContent = 'Próximamente';
+            pBtn.removeAttribute('data-url');
             return;
           }
-          var wasPlaying = !pAudio.paused && !pAudio.ended;
-          pAudio.src = info.url;
-          pAudio.load();
-          if (pBtn){ pBtn.disabled = false; }
+          pBtn.setAttribute('data-url', info.url);
+          pBtn.disabled = false;
+          if (pIc) pIc.textContent = '▶';
+          if (pTxt) pTxt.textContent = 'Escuchar la última emisión';
           if (pNow) pNow.innerHTML = 'Edición de <b>' + info.name + '</b>' + (info.fecha ? ' · ' + info.fecha : '') + ' · ' + info.dur;
-          if (keepState && wasPlaying){ var pr = pAudio.play(); if (pr && pr.catch) pr.catch(function(){}); }
-          playerSyncBtn();
-        }
-        function playerSyncBtn(){
-          if (!pAudio || !pIc || !pTxt) return;
-          if (pAudio.paused){ pIc.textContent = '▶'; pTxt.textContent = 'Escuchar la última emisión'; }
-          else { pIc.textContent = '⏸'; pTxt.textContent = 'Pausar'; }
         }
         var pPais = document.getElementById('player-pais'),
             pIdioma = document.getElementById('player-idioma'),
@@ -21818,19 +21812,17 @@
           pIdioma.value = ok ? anterior : 'es';
           if (pIdiomaWrap) pIdiomaWrap.style.display = (lista.length > 1) ? '' : 'none';
         }
-        if (pSel && pAudio){
+        if (pSel && pBtn){
           playerLoad(false);
           pSel.addEventListener('change', function(){ rebuildIdioma(); playerLoad(true); });
           if (pPais) pPais.addEventListener('change', function(){ rebuildRegiones(false); rebuildIdioma(); playerLoad(true); });
           if (pIdioma) pIdioma.addEventListener('change', function(){ playerLoad(true); });
-          if (pBtn) pBtn.addEventListener('click', function(){
-            if (!pAudio) return;
-            if (pAudio.paused){ var pr = pAudio.play(); if (pr && pr.catch) pr.catch(function(){}); }
-            else { pAudio.pause(); }
+          pBtn.addEventListener('click', function(){
+            var u = pBtn.getAttribute('data-url');
+            if (!u) return;
+            var w = window.open(u, '_blank');
+            if (!w) window.location.href = u;
           });
-          pAudio.addEventListener('play', playerSyncBtn);
-          pAudio.addEventListener('pause', playerSyncBtn);
-          pAudio.addEventListener('ended', playerSyncBtn);
         }
 
         /* ?pais=<mx|us|ca|gt|sv>&estado=<slug>&idioma=<es|en|fr>: preselecciona
