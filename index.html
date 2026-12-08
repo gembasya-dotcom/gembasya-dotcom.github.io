@@ -65,7 +65,15 @@
       ]
     }
     </script>
-    <link rel="icon" href="data:," />
+    <meta name="theme-color" content="#b3271e" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Noticias con Nena" />
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <title>Agencia moszar — Noticias con Nena</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -536,6 +544,13 @@
                 <option value="ca">Canadá</option>
                 <option value="gt">Guatemala</option>
                 <option value="sv">El Salvador</option>
+                <option value="hn">Honduras</option>
+                <option value="ni">Nicaragua</option>
+                <option value="cu">Cuba</option>
+                <option value="jm">Jamaica</option>
+                <option value="do">República Dominicana</option>
+                <option value="pa">Panamá</option>
+                <option value="pe">Perú</option>
               </select>
               <label for="player-estado">Elige tu estado</label>
               <select id="player-estado">
@@ -762,6 +777,16 @@
                 <option value="">Todos los países</option>
                 <option value="mx">México</option>
                 <option value="us">Estados Unidos</option>
+                <option value="ca">Canadá</option>
+                <option value="gt">Guatemala</option>
+                <option value="sv">El Salvador</option>
+                <option value="hn">Honduras</option>
+                <option value="ni">Nicaragua</option>
+                <option value="cu">Cuba</option>
+                <option value="jm">Jamaica</option>
+                <option value="do">República Dominicana</option>
+                <option value="pa">Panamá</option>
+                <option value="pe">Perú</option>
               </select>
             </div>
             <div>
@@ -23901,48 +23926,56 @@
           'quintana-roo': { name:'Quintana Roo',     dur:'56 min 26 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am',  url:'https://muse.ai/files/995663493641320/1898743678631456/xpn9o8h9rq83vzq7bbjj3qfy/noticias-con-nena-manana-8-diciembre-2026-quintana-roo-64k.mp3' },
           'california':  { name:'California',         dur:'84 min 47 s', fecha:'Lunes 30 de noviembre de 2026 · 6:11 am', url:'https://muse.ai/files/995663493641320/2434405234038832/aqj31cm9dh4f7zzq8gpr9w19/noticias-con-nena-manana-30-noviembre-2026-california.mp3' }
         };
-        /* Ediciones internacionales (mañana 4 dic 2026, 6:11 am): se conservan
+        /* Ediciones internacionales (mañana 8 dic 2026, 8:11 am; 45 ediciones:
+           38 existentes + 7 debuts Centroamérica/Caribe): se conservan
            aunque el script de inserción de tarjetas reconstruya LATEST con los
            32 estados. Clave: <lugar>-<idioma>. */
         var INTL = {
-          'california-es': { name:'California', dur:'58 min 46 s', fecha:'Lunes 7 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1026713900489171/687w5cjtfyc8ywdkckbau7ac/noticias-con-nena-manana-7-diciembre-2026-california-es-64k.mp3' },
-          'california-en': { name:'California (English)', dur:'55 min 31 s', fecha:'Lunes 7 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1144041881825457/birtqyj0fb7m25ox0oymj6q0/noticias-con-nena-manana-7-diciembre-2026-california-en-64k.mp3' },
-          'texas-es': { name:'Texas', dur:'59 min 46 s', fecha:'Lunes 7 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1169598485467929/hq9mvfsppqmem7j15v4lfmzc/noticias-con-nena-manana-7-diciembre-2026-texas-es-64k.mp3' },
-          'texas-en': { name:'Texas (English)', dur:'56 min 38 s', fecha:'Lunes 7 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1062475946876268/4vl94r5yuef5fg5rb71z0xqz/noticias-con-nena-manana-7-diciembre-2026-texas-en-64k.mp3' },
-          'illinois-es': { name:'Illinois', dur:'59 min 49 s', fecha:'Lunes 7 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1830433574888205/z4l2nx6iqoc5scxhwdhjxqqf/noticias-con-nena-manana-7-diciembre-2026-illinois-es-64k.mp3' },
-          'illinois-en': { name:'Illinois (English)', dur:'56 min 38 s', fecha:'Lunes 7 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1753350616412904/pqyeqgxqplekkq1srpqkmasy/noticias-con-nena-manana-7-diciembre-2026-illinois-en-64k.mp3' },
-          'arizona-es': { name:'Arizona', dur:'60 min 47 s', fecha:'Lunes 7 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1428855365685022/u8580euusky0wgk5g6u9aj9v/noticias-con-nena-manana-7-diciembre-2026-arizona-es-64k.mp3' },
-          'arizona-en': { name:'Arizona (English)', dur:'57 min 35 s', fecha:'Lunes 7 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1463727368733596/3ia676pdzza6up7zhohy157b/noticias-con-nena-manana-7-diciembre-2026-arizona-en-64k.mp3' },
-          'nuevo-mexico-es': { name:'Nuevo México', dur:'60 min 8 s', fecha:'Lunes 7 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/2055286718761178/vb42zg39ibxk565qc5eml1kb/noticias-con-nena-manana-7-diciembre-2026-nuevo-mexico-es-64k.mp3' },
-          'nuevo-mexico-en': { name:'Nuevo México (English)', dur:'56 min 41 s', fecha:'Lunes 7 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1823838472245376/6x678kty31jj5teji44w81u2/noticias-con-nena-manana-7-diciembre-2026-nuevo-mexico-en-64k.mp3' },
-          'ontario-es': { name:'Ontario', dur:'62 min 24 s', fecha:'Lunes 7 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1612100340806950/apmquvpv82l1sbgpadlcnxdg/noticias-con-nena-manana-7-diciembre-2026-ontario-es-64k.mp3' },
-          'ontario-en': { name:'Ontario (English)', dur:'59 min 16 s', fecha:'Lunes 7 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/4847596965567708/b2emwxl3fg9szdlbvdpctgvt/noticias-con-nena-manana-7-diciembre-2026-ontario-en-64k.mp3' },
-          'quebec-es': { name:'Quebec', dur:'63 min 48 s', fecha:'Lunes 7 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1139004928759577/7rqp6l348ygp45n18wcrerlx/noticias-con-nena-manana-7-diciembre-2026-quebec-es-64k.mp3' },
-          'quebec-fr': { name:'Quebec (français)', dur:'61 min 44 s', fecha:'Lunes 7 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1159926080249829/ucdecix1h249od0lmiymju5i/noticias-con-nena-manana-7-diciembre-2026-quebec-fr-64k.mp3' },
-          'columbia-britanica-es': { name:'Columbia Británica', dur:'63 min 41 s', fecha:'Lunes 7 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1137644275976878/n83bhwjusahy76ytat1nc481/noticias-con-nena-manana-7-diciembre-2026-columbia-britanica-es-64k.mp3' },
-          'columbia-britanica-en': { name:'Columbia Británica (English)', dur:'60 min 26 s', fecha:'Lunes 7 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/2676171216129251/z0v5f30f1o4mauudw0k0uex6/noticias-con-nena-manana-7-diciembre-2026-columbia-britanica-en-64k.mp3' },
-          'guatemala-es': { name:'Guatemala', dur:'65 min 51 s', fecha:'Lunes 7 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/3632779960230203/d6lkou4dz2z5bth02k33z44p/noticias-con-nena-manana-7-diciembre-2026-guatemala-es-64k.mp3' },
-          'el-salvador-es': { name:'El Salvador', dur:'65 min 35 s', fecha:'Lunes 7 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1475821697860074/ounjsen4kxpha8aeaajoovid/noticias-con-nena-manana-7-diciembre-2026-el-salvador-es-64k.mp3' },
-          'colorado-es': { name:'Colorado', dur:'58 min 58 s', fecha:'Lunes 7 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1130457723160179/393v5861yrjeozpt6q6vpkmr/noticias-con-nena-manana-7-diciembre-2026-colorado-es-64k.mp3' },
-          'colorado-en': { name:'Colorado (English)', dur:'55 min 47 s', fecha:'Lunes 7 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/2240133993566607/h00a06qx9ba665zwsgyw5tun/noticias-con-nena-manana-7-diciembre-2026-colorado-en-64k.mp3' },
-          'washington-es': { name:'Washington', dur:'61 min 57 s', fecha:'Lunes 7 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1656903355297456/ddodjn09kb0oi7cjz99irn2d/noticias-con-nena-manana-7-diciembre-2026-washington-es-64k.mp3' },
-          'washington-en': { name:'Washington (English)', dur:'58 min 17 s', fecha:'Lunes 7 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1698603458597888/i0n84wvew0dp82v1b2rkzbhc/noticias-con-nena-manana-7-diciembre-2026-washington-en-64k.mp3' },
-          'florida-es': { name:'Florida', dur:'59 min 49 s', fecha:'Lunes 7 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1747207563627975/6xehbx36e43wqj6nnxij9znz/noticias-con-nena-manana-7-diciembre-2026-florida-es-64k.mp3' },
-          'florida-en': { name:'Florida (English)', dur:'56 min 41 s', fecha:'Lunes 7 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1902984491060158/is1k5es2xca6k4bn16rxxi66/noticias-con-nena-manana-7-diciembre-2026-florida-en-64k.mp3' },
-          'nevada-es': { name:'Nevada', dur:'58 min 59 s', fecha:'Lunes 7 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/30324879460448257/zszfr2fhzyd4kzsu050kxhkb/noticias-con-nena-manana-7-diciembre-2026-nevada-es-64k.mp3' },
-          'nevada-en': { name:'Nevada (English)', dur:'55 min 52 s', fecha:'Lunes 7 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1032870322464852/1kt3729nwpfrgjjngjegx6pg/noticias-con-nena-manana-7-diciembre-2026-nevada-en-64k.mp3' },
-          'georgia-es': { name:'Georgia', dur:'55 min 49 s', fecha:'Lunes 7 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1796111581952402/2165vtlw1wdk3612e54np95n/noticias-con-nena-manana-7-diciembre-2026-georgia-es-64k.mp3' },
-          'georgia-en': { name:'Georgia (English)', dur:'52 min 59 s', fecha:'Lunes 7 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/3835486173271099/dr8vwr69z003j1nk7xrrz7xr/noticias-con-nena-manana-7-diciembre-2026-georgia-en-64k.mp3' },
-          'carolina-del-norte-es': { name:'Carolina del Norte', dur:'61 min 48 s', fecha:'Lunes 7 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1677982407321011/frntaqnoltwj5usnlo4j3zep/noticias-con-nena-manana-7-diciembre-2026-carolina-del-norte-es-64k.mp3' },
-          'carolina-del-norte-en': { name:'Carolina del Norte (English)', dur:'58 min 6 s', fecha:'Lunes 7 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1787507838982931/p681zdy4agobexvymjm3fb52/noticias-con-nena-manana-7-diciembre-2026-carolina-del-norte-en-64k.mp3' },
-          'nueva-york-es': { name:'Nueva York', dur:'63 min 57 s', fecha:'Lunes 7 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1027495859741865/2wk0hwcped3oymxo3t7lvmlp/noticias-con-nena-manana-7-diciembre-2026-nueva-york-es-64k.mp3' },
-          'nueva-york-en': { name:'Nueva York (English)', dur:'60 min 19 s', fecha:'Lunes 7 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/974443045542094/ra10z4uazwalk6iig72jzk5c/noticias-con-nena-manana-7-diciembre-2026-nueva-york-en-64k.mp3' },
-          'oregon-es': { name:'Oregón', dur:'58 min 6 s', fecha:'Lunes 7 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/974612962180951/vzskfvw58vgj3lwpkinz3m4f/noticias-con-nena-manana-7-diciembre-2026-oregon-es-64k.mp3' },
-          'oregon-en': { name:'Oregón (English)', dur:'55 min 2 s', fecha:'Lunes 7 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1703786258140513/bjfm3g1cw49lrfz3d2if5pu8/noticias-con-nena-manana-7-diciembre-2026-oregon-en-64k.mp3' },
-          'michigan-es': { name:'Michigan', dur:'56 min 56 s', fecha:'Lunes 7 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/2267632087114934/u94a9jk107yfkh2ec1x3neiz/noticias-con-nena-manana-7-diciembre-2026-michigan-es-64k.mp3' },
-          'michigan-en': { name:'Michigan (English)', dur:'53 min 59 s', fecha:'Lunes 7 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1470356665182287/5ehzg038obw2nikscvkl8u3i/noticias-con-nena-manana-7-diciembre-2026-michigan-en-64k.mp3' },
-          'indiana-es': { name:'Indiana', dur:'58 min 46 s', fecha:'Lunes 7 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/2239986456891095/rfjjsfdsku9eepamdnitdrbd/noticias-con-nena-manana-7-diciembre-2026-indiana-es-64k.mp3' },
-          'indiana-en': { name:'Indiana (English)', dur:'55 min 24 s', fecha:'Lunes 7 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1667227685140927/zaxqcy536r7fvmsjxb2squxh/noticias-con-nena-manana-7-diciembre-2026-indiana-en-64k.mp3' }
+          'california-es': { name:'California', dur:'36 min 22 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/2163470057874229/8143n12caa7rl9d0x7d1gzcn/noticias-con-nena-manana-8-diciembre-2026-california-es-64k.mp3' },
+          'california-en': { name:'California (English)', dur:'33 min 47 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1142301498670767/6m4rzcxof3nw9zmo2re1kw4c/noticias-con-nena-manana-8-diciembre-2026-california-en-64k.mp3' },
+          'texas-es': { name:'Texas', dur:'35 min 38 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1877274473267285/er13ksmg7iwtedm9eol4f7yb/noticias-con-nena-manana-8-diciembre-2026-texas-es-64k.mp3' },
+          'texas-en': { name:'Texas (English)', dur:'33 min 17 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1875265966978763/ncxm2ggpf82u5f2xbejb1bi2/noticias-con-nena-manana-8-diciembre-2026-texas-en-64k.mp3' },
+          'illinois-es': { name:'Illinois', dur:'35 min 22 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1544619357787957/4glhefow0zj26i3f6lcz1469/noticias-con-nena-manana-8-diciembre-2026-illinois-es-64k.mp3' },
+          'illinois-en': { name:'Illinois (English)', dur:'32 min 57 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1966821967620211/nd01mi1lomencia0uai8uutw/noticias-con-nena-manana-8-diciembre-2026-illinois-en-64k.mp3' },
+          'arizona-es': { name:'Arizona', dur:'36 min 05 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1965584838157675/u9rhxjmrh04o82wt98pz42d2/noticias-con-nena-manana-8-diciembre-2026-arizona-es-64k.mp3' },
+          'arizona-en': { name:'Arizona (English)', dur:'33 min 39 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1154101200861737/bvm3wb9dlsz1rrrnmdjrj88g/noticias-con-nena-manana-8-diciembre-2026-arizona-en-64k.mp3' },
+          'nuevo-mexico-es': { name:'Nuevo México', dur:'34 min 58 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1753527546507845/gwr85h06hn4e0su3d4wtibny/noticias-con-nena-manana-8-diciembre-2026-nuevo-mexico-es-64k.mp3' },
+          'nuevo-mexico-en': { name:'Nuevo México (English)', dur:'32 min 33 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/2169706983910703/15wfci01joapkur3a9vahyd8/noticias-con-nena-manana-8-diciembre-2026-nuevo-mexico-en-64k.mp3' },
+          'ontario-es': { name:'Ontario', dur:'46 min 03 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1765719471826337/7qb3o8bwgyisn92f661gunhz/noticias-con-nena-manana-8-diciembre-2026-ontario-es-64k.mp3' },
+          'ontario-en': { name:'Ontario (English)', dur:'42 min 43 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1542723687689995/9eknx5c1l87qxqlana5gy7kg/noticias-con-nena-manana-8-diciembre-2026-ontario-en-64k.mp3' },
+          'quebec-es': { name:'Quebec', dur:'46 min 39 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1194822823068354/yg8xgzsfn1zrvk3ykztqcpfv/noticias-con-nena-manana-8-diciembre-2026-quebec-es-64k.mp3' },
+          'quebec-fr': { name:'Quebec (français)', dur:'44 min 07 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/2463288301108465/w9xyb09az94c0vjcdsuepny6/noticias-con-nena-manana-8-diciembre-2026-quebec-fr-64k.mp3' },
+          'columbia-britanica-es': { name:'Columbia Británica', dur:'46 min 26 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1146088284707661/7gvgrme1ctx7ga14e67rawoj/noticias-con-nena-manana-8-diciembre-2026-columbia-britanica-es-64k.mp3' },
+          'columbia-britanica-en': { name:'Columbia Británica (English)', dur:'43 min 15 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1133250916359660/pawj6wy4whh9awcjtq4kzjhu/noticias-con-nena-manana-8-diciembre-2026-columbia-britanica-en-64k.mp3' },
+          'guatemala-es': { name:'Guatemala', dur:'50 min 08 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1962338995140703/vpw3cn38ynu8xg3mn6tlz444/noticias-con-nena-manana-8-diciembre-2026-guatemala-es-64k.mp3' },
+          'el-salvador-es': { name:'El Salvador', dur:'49 min 23 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/29997037873319641/mvygdzy9pxoys92dzyg8glwj/noticias-con-nena-manana-8-diciembre-2026-el-salvador-es-64k.mp3' },
+          'colorado-es': { name:'Colorado', dur:'36 min 51 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1668206388366579/ew6naqk8r04t4qz1nrxzqvwp/noticias-con-nena-manana-8-diciembre-2026-colorado-es-64k.mp3' },
+          'colorado-en': { name:'Colorado (English)', dur:'34 min 10 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1450733933884359/oeq47mnnh1f1fk1n2gpaein5/noticias-con-nena-manana-8-diciembre-2026-colorado-en-64k.mp3' },
+          'washington-es': { name:'Washington', dur:'36 min 31 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1880331569635362/bo0mdg4f5982xxkfpqnmdplq/noticias-con-nena-manana-8-diciembre-2026-washington-es-64k.mp3' },
+          'washington-en': { name:'Washington (English)', dur:'33 min 46 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/2535270353665560/3tcsl3a4uhjfy2uggiktqlut/noticias-con-nena-manana-8-diciembre-2026-washington-en-64k.mp3' },
+          'florida-es': { name:'Florida', dur:'37 min 39 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1840869813862510/rowo61yi0tf9wawqdhe5jo8f/noticias-con-nena-manana-8-diciembre-2026-florida-es-64k.mp3' },
+          'florida-en': { name:'Florida (English)', dur:'35 min 01 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1690349995872951/477m71z4embes5ub6mbwis65/noticias-con-nena-manana-8-diciembre-2026-florida-en-64k.mp3' },
+          'nevada-es': { name:'Nevada', dur:'36 min 51 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1695432592015903/jccysawkfun0usq9jqrirj8j/noticias-con-nena-manana-8-diciembre-2026-nevada-es-64k.mp3' },
+          'nevada-en': { name:'Nevada (English)', dur:'34 min 14 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/2123265768310276/g7xn2l51yphcjhhq09ja2cug/noticias-con-nena-manana-8-diciembre-2026-nevada-en-64k.mp3' },
+          'georgia-es': { name:'Georgia', dur:'37 min 02 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/3216901405319076/q4wo1dxc9l226e57hu1l9vu6/noticias-con-nena-manana-8-diciembre-2026-georgia-es-64k.mp3' },
+          'georgia-en': { name:'Georgia (English)', dur:'34 min 25 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1865340324681495/tzesjsfrgj5nw8ha8ahglfzk/noticias-con-nena-manana-8-diciembre-2026-georgia-en-64k.mp3' },
+          'carolina-del-norte-es': { name:'Carolina del Norte', dur:'37 min 06 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/30148308891439903/ep2f4zy3yejs576thycvv8g4/noticias-con-nena-manana-8-diciembre-2026-carolina-del-norte-es-64k.mp3' },
+          'carolina-del-norte-en': { name:'Carolina del Norte (English)', dur:'34 min 08 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/2120377515588184/ovy14cc4y9zikv7dxu1tlc3p/noticias-con-nena-manana-8-diciembre-2026-carolina-del-norte-en-64k.mp3' },
+          'nueva-york-es': { name:'Nueva York', dur:'38 min 00 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1703104461327713/bn13aeohdf6mhvq7h4rrtsn9/noticias-con-nena-manana-8-diciembre-2026-nueva-york-es-64k.mp3' },
+          'nueva-york-en': { name:'Nueva York (English)', dur:'35 min 11 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1138608158935351/nmwxg6ol7ol2oed48skmcg98/noticias-con-nena-manana-8-diciembre-2026-nueva-york-en-64k.mp3' },
+          'oregon-es': { name:'Oregón', dur:'37 min 35 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1885319145955746/9lu4r43r3cxw44mk6dcved1p/noticias-con-nena-manana-8-diciembre-2026-oregon-es-64k.mp3' },
+          'oregon-en': { name:'Oregón (English)', dur:'34 min 52 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1539999587959268/2fcm5ffhjko6qszn1ljk60xk/noticias-con-nena-manana-8-diciembre-2026-oregon-en-64k.mp3' },
+          'michigan-es': { name:'Michigan', dur:'36 min 41 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/3662975740517356/tk4i7yo14y9fq4bts0gjiz4p/noticias-con-nena-manana-8-diciembre-2026-michigan-es-64k.mp3' },
+          'michigan-en': { name:'Michigan (English)', dur:'34 min 06 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1702444474800813/ah2ee5uwlv69655kzso5figh/noticias-con-nena-manana-8-diciembre-2026-michigan-en-64k.mp3' },
+          'indiana-es': { name:'Indiana', dur:'37 min 11 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/983345284595549/i74firgumk9meiwpjqppo8wg/noticias-con-nena-manana-8-diciembre-2026-indiana-es-64k.mp3' },
+          'indiana-en': { name:'Indiana (English)', dur:'34 min 29 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/2946262829076133/71ow9f5edr1tv4uale0p4p9z/noticias-con-nena-manana-8-diciembre-2026-indiana-en-64k.mp3' },
+          'honduras-es': { name:'Honduras', dur:'48 min 18 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1476267737926925/5s9zk83c87inmn2fpr3j3ob3/noticias-con-nena-manana-8-diciembre-2026-honduras-es-64k.mp3' },
+          'nicaragua-es': { name:'Nicaragua', dur:'46 min 51 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/2169944593893826/c9dfqbwyzsxs5twchm032v8c/noticias-con-nena-manana-8-diciembre-2026-nicaragua-es-64k.mp3' },
+          'cuba-es': { name:'Cuba', dur:'47 min 12 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/2407077316765979/lmki5svu4gquf6f6fxgnurcy/noticias-con-nena-manana-8-diciembre-2026-cuba-es-64k.mp3' },
+          'jamaica-es': { name:'Jamaica', dur:'44 min 36 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1856119818760145/wkh9muq46dma5o4s4u9t8ljh/noticias-con-nena-manana-8-diciembre-2026-jamaica-es-64k.mp3' },
+          'republica-dominicana-es': { name:'República Dominicana', dur:'43 min 28 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1643954510867452/pfg2d0e6lgl97nbp7xcdhyvf/noticias-con-nena-manana-8-diciembre-2026-republica-dominicana-es-64k.mp3' },
+          'panama-es': { name:'Panamá', dur:'45 min 47 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/933044489803224/ehfggdihdjwwb65fx06vnmrl/noticias-con-nena-manana-8-diciembre-2026-panama-es-64k.mp3' },
+          'peru-es': { name:'Perú', dur:'47 min 17 s', fecha:'Martes 8 de diciembre de 2026 · 8:11 am', url:'https://muse.ai/files/995663493641320/1745914560584320/m92oujdqieu26kp7xix0u4dx/noticias-con-nena-manana-8-diciembre-2026-peru-es-64k.mp3' }
         };
         for (var k in INTL){ if (!LATEST[k]) LATEST[k] = INTL[k]; }
         /* California en español: el literal trae ahora la MAÑANA del 7 dic
@@ -23957,7 +23990,14 @@
           us: [['california','California'], ['texas','Texas'], ['illinois','Illinois'], ['arizona','Arizona'], ['nuevo-mexico','Nuevo México'], ['colorado','Colorado'], ['washington','Washington'], ['florida','Florida'], ['nevada','Nevada'], ['georgia','Georgia'], ['carolina-del-norte','Carolina del Norte'], ['nueva-york','Nueva York'], ['oregon','Oregón'], ['michigan','Michigan'], ['indiana','Indiana']],
           ca: [['ontario','Ontario'], ['quebec','Quebec'], ['columbia-britanica','Columbia Británica']],
           gt: [['guatemala','Guatemala']],
-          sv: [['el-salvador','El Salvador']]
+          sv: [['el-salvador','El Salvador']],
+          hn: [['honduras','Honduras']],
+          ni: [['nicaragua','Nicaragua']],
+          cu: [['cuba','Cuba']],
+          jm: [['jamaica','Jamaica']],
+          do: [['republica-dominicana','República Dominicana']],
+          pa: [['panama','Panamá']],
+          pe: [['peru','Perú']]
         };
         var IDIOMAS_REGION = {
           'ontario': [['es','Español'], ['en','English']],
@@ -24020,7 +24060,7 @@
             o.value = lista[i][0]; o.textContent = lista[i][1];
             pSel.appendChild(o);
           }
-          var defecto = { mx:'nayarit', us:'texas', ca:'ontario', gt:'guatemala', sv:'el-salvador' }[pPais.value] || 'nayarit';
+          var defecto = { mx:'nayarit', us:'texas', ca:'ontario', gt:'guatemala', sv:'el-salvador', hn:'honduras', ni:'nicaragua', cu:'cuba', jm:'jamaica', do:'republica-dominicana', pa:'panama', pe:'peru' }[pPais.value] || 'nayarit';
           var ok = false;
           for (var j = 0; j < lista.length; j++){ if (lista[j][0] === anterior) ok = true; }
           pSel.value = (anterior && ok) ? anterior : defecto;
@@ -24053,7 +24093,7 @@
           });
         }
 
-        /* ?pais=<mx|us|ca|gt|sv>&estado=<slug>&idioma=<es|en|fr>: preselecciona
+        /* ?pais=<mx|us|ca|gt|sv|hn|ni|cu|jm|do|pa|pe>&estado=<slug>&idioma=<es|en|fr>: preselecciona
            la edición del enlace Programa (también ?estado=<slug> solo: el país
            se deduce del lugar). */
         (function(){
@@ -24069,6 +24109,13 @@
             else if (['ontario','quebec','columbia-britanica'].indexOf(slug) >= 0) pais = 'ca';
             else if (slug === 'guatemala') pais = 'gt';
             else if (slug === 'el-salvador') pais = 'sv';
+            else if (slug === 'honduras') pais = 'hn';
+            else if (slug === 'nicaragua') pais = 'ni';
+            else if (slug === 'cuba') pais = 'cu';
+            else if (slug === 'jamaica') pais = 'jm';
+            else if (slug === 'republica-dominicana') pais = 'do';
+            else if (slug === 'panama') pais = 'pa';
+            else if (slug === 'peru') pais = 'pe';
             else pais = 'mx';
           }
           if (!REGIONES[pais]) pais = 'mx';
