@@ -1,0 +1,59 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Noticias con Nena — Grabadora</title><link rel="manifest" href="manifest-grabadora.json"><meta name="theme-color" content="#111111">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>body{font-family:Arial;background:#111;color:#fff;text-align:center;padding:20px}select,button{font-size:26px;padding:16px;margin:8px;border-radius:16px}button{min-width:105px}#play{background:#e91e63;color:#fff;font-size:40px;min-width:220px}#share{background:#25d366;font-size:30px}#install{background:#2196f3;color:#fff}input{width:90%}</style></head><body>
+<h1>📻 Noticias con Nena</h1><p id="edicion">Cargando edición más reciente…</p>
+<select id="estado"></select><br>
+<button onclick="seek(-60)">⏪ 1 min</button><button onclick="seek(-15)">◀ 15 s</button>
+<button id="play" onclick="toggle()">▶ ESCUCHAR</button>
+<button onclick="seek(15)">15 s ▶</button><button onclick="seek(60)">1 min ⏩</button><br>
+<button onclick="stopAudio()">⏹ ALTO</button><button onclick="vol(-.1)">🔉</button><button onclick="vol(.1)">🔊</button>
+<button onclick="speed()">Velocidad <span id="sp">1x</span></button><br>
+<button id="share" onclick="shareApp()">📤 COMPARTIR</button>
+<button id="install" onclick="installApp()" hidden>⬇ INSTALAR APP</button>
+<p>Se actualiza sola a las 8:11 am y 8:11 pm (Tepic). Quien la reciba puede compartirla e instalarla.</p>
+<p id="time">0:00 / 0:00</p><input id="bar" type="range" value="0" min="0" max="100" onchange="jump(this.value)">
+<audio id="a" preload="metadata"></audio>
+<script>
+const a=document.getElementById('a'),sel=document.getElementById('estado'),play=document.getElementById('play');let firma='';
+async function cargar(){
+ try{
+  const txt=await (await fetch('index.html?ts='+Date.now(),{cache:'no-store'})).text();
+  const bloque=txt.match(/var LATEST = \{([\s\S]*?)\n        \};/);
+  if(!bloque) throw 0;
+  const items=[...bloque[1].matchAll(/'([a-z0-9-]+)':\s*\{ name:'([^']+)',[^}]*url:'([^']+)' \}/g)].map(m=>({slug:m[1],name:m[2],url:m[3]}));
+  const nueva=items.map(x=>x.url).join('|');
+  if(items.length&&nueva!==firma){
+    const actual=sel.value; firma=nueva; sel.innerHTML='';
+    items.forEach(x=>{const o=document.createElement('option');o.value=x.url;o.textContent=x.name;sel.appendChild(o)});
+    const nay=items.find(x=>x.slug==='nayarit'); sel.value=[...sel.options].some(o=>o.value===actual)?actual:(nay?nay.url:items[0].url);
+    if(a.paused){a.src=sel.value;play.textContent='▶ ESCUCHAR'}
+    document.getElementById('edicion').textContent='Edición más reciente · '+items.length+' estados · actualizada '+new Date().toLocaleTimeString('es-MX');
+  }
+ }catch(e){document.getElementById('edicion').textContent='Sin conexión para actualizar; reintento automático.'}
+}
+cargar(); setInterval(cargar,60000);
+// Revisión reforzada a las 8:11 am/pm hora de Tepic
+setInterval(()=>{const t=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Mazatlan'}));if((t.getHours()===8||t.getHours()===20)&&t.getMinutes()===11)cargar()},20000);
+sel.onchange=()=>{a.src=sel.value;play.textContent='▶ ESCUCHAR'};
+function toggle(){if(a.paused){a.play();play.textContent='⏸ PAUSA'}else{a.pause();play.textContent='▶ ESCUCHAR'}}
+function seek(s){a.currentTime=Math.max(0,a.currentTime+s)}
+function stopAudio(){a.pause();a.currentTime=0;play.textContent='▶ ESCUCHAR'}
+function vol(d){a.volume=Math.min(1,Math.max(0,a.volume+d))}
+let speeds=[1,1.25,1.5,.75],i=0;function speed(){i=(i+1)%4;a.playbackRate=speeds[i];document.getElementById('sp').textContent=speeds[i]+'x'}
+function fmt(s){return Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0')}
+a.ontimeupdate=()=>{document.getElementById('time').textContent=fmt(a.currentTime)+' / '+fmt(a.duration||0);document.getElementById('bar').value=a.duration?a.currentTime/a.duration*100:0};
+function jump(v){if(a.duration)a.currentTime=a.duration*v/100}
+async function shareApp(){
+ const data={title:'Noticias con Nena — Grabadora',text:'Escucha Noticias con Nena con controles tipo grabadora. Se actualiza 8:11 am y pm, compártela e instálala:',url:location.href};
+ if(navigator.share){try{await navigator.share(data)}catch(e){}}
+ else{await navigator.clipboard.writeText(data.text+' '+data.url);alert('Enlace copiado para compartir')}
+}
+let deferred=null;
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e;document.getElementById('install').hidden=false});
+async function installApp(){
+ if(deferred){deferred.prompt();await deferred.userChoice;deferred=null;document.getElementById('install').hidden=true}
+ else alert('Para instalar: menú del navegador ⋮ → Instalar app / Agregar a pantalla principal');
+}
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw-grabadora.js');
+</script></body></html>
