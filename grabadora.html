@@ -19,7 +19,7 @@ select{width:96%;font-size:28px}
 .keys{display:flex;flex-wrap:wrap;justify-content:center}
 button{background:#f4f4f4;min-width:100px;box-shadow:0 4px 0 #555}button:active{transform:translateY(3px);box-shadow:none}
 #play{background:#e91e63;color:#fff;font-size:38px;min-width:230px}
-#share{background:#25d366;font-size:28px}#rec{background:#d50000;color:#fff;font-size:30px;border-radius:50%;width:110px;height:110px}.recording{animation:blink 1s infinite}@keyframes blink{50%{opacity:.45}}#install{background:#2196f3;color:#fff}
+#share{background:#25d366;font-size:28px}#rec{background:#d50000;color:#fff;font-size:17px;line-height:1.15;letter-spacing:.5px;padding:6px;border-radius:50%;width:110px;height:110px;min-width:110px;overflow:hidden}.recording{animation:blink 1s infinite}@keyframes blink{50%{opacity:.45}}#install{background:#2196f3;color:#fff}
 input{width:94%}a{color:#0645ad;font-size:20px}
 </style></head><body><div class="boom" id="boom">
 <h1>📻 NOTICIAS CON NENA</h1><p class="sub" id="edicion">Grabadora retro · edición más reciente</p>
@@ -97,5 +97,5 @@ async function shareRec(){
  if(navigator.canShare&&navigator.canShare({files:[file]})){try{await navigator.share({files:[file],title:'Mi mensaje de voz — Noticias con Nena',text:'Te comparto mi mensaje de voz desde la grabadora de Noticias con Nena'})}catch(e){}}
  else{const a2=document.createElement('a');a2.href=recUrl;a2.download=file.name;a2.click();alert('Mensaje descargado; compártelo desde tus archivos')}
 }
-if('serviceWorker' in navigator)navigator.serviceWorker.register('sw-grabadora.js');
+if('serviceWorker' in navigator){let recargando=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(recargando)return;recargando=true;location.reload()});navigator.serviceWorker.register('sw-grabadora.js',{updateViaCache:'none'}).then(reg=>{reg.update();setInterval(()=>reg.update(),60000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)reg.update()})})}
 </script></body></html>
