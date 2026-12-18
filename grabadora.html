@@ -19,7 +19,7 @@ select{width:96%;font-size:28px}
 .keys{display:flex;flex-wrap:wrap;justify-content:center}
 button{background:#f4f4f4;min-width:100px;box-shadow:0 4px 0 #555}button:active{transform:translateY(3px);box-shadow:none}
 #play{background:#e91e63;color:#fff;font-size:38px;min-width:230px}
-#share{background:#25d366;font-size:28px}#install{background:#2196f3;color:#fff}
+#share{background:#25d366;font-size:28px}#rec{background:#d50000;color:#fff;font-size:30px;border-radius:50%;width:110px;height:110px}.recording{animation:blink 1s infinite}@keyframes blink{50%{opacity:.45}}#install{background:#2196f3;color:#fff}
 input{width:94%}a{color:#0645ad;font-size:20px}
 </style></head><body><div class="boom" id="boom">
 <h1>📻 NOTICIAS CON NENA</h1><p class="sub" id="edicion">Grabadora retro · edición más reciente</p>
@@ -41,6 +41,10 @@ input{width:94%}a{color:#0645ad;font-size:20px}
 <audio id="a" preload="auto" controls style="width:94%"></audio>
 <p id="estado-audio" style="font-size:20px;font-weight:bold">Presiona ▶ ESCUCHAR</p>
 <p><a id="directo" href="#" target="_blank" rel="noopener">Abrir audio directo</a></p>
+<div><button id="rec" onclick="toggleRec()">●<br>GRABAR</button>
+<p id="rec-status" style="font-weight:bold">Graba tu mensaje de voz y compártelo</p>
+<audio id="rec-audio" controls style="width:94%;display:none"></audio><br>
+<button id="rec-share" onclick="shareRec()" hidden>📤 COMPARTIR MI VOZ</button></div>
 <button id="share" onclick="shareApp()">📤 COMPARTIR</button>
 <button id="install" onclick="installApp()" hidden>⬇ INSTALAR APP</button>
 <p>Se actualiza sola a las 8:11 am y 8:11 pm (Tepic). Quien la reciba puede compartirla e instalarla.</p>
@@ -72,5 +76,26 @@ function jump(v){if(a.duration)a.currentTime=a.duration*v/100}
 async function shareApp(){const d={title:'Noticias con Nena — Grabadora',text:'Escucha Noticias con Nena en la grabadora retro. Se actualiza 8:11 am y pm:',url:location.href.split('?')[0]};if(navigator.share){try{await navigator.share(d)}catch(e){}}else{await navigator.clipboard.writeText(d.text+' '+d.url);alert('Enlace copiado')}}
 let deferred=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e;document.getElementById('install').hidden=false});
 async function installApp(){if(deferred){deferred.prompt();await deferred.userChoice;deferred=null;document.getElementById('install').hidden=true}else alert('Menú ⋮ → Instalar app / Agregar a pantalla principal')}
+let mr=null,chunks=[],recBlob=null,recUrl=null;
+async function toggleRec(){
+ const btn=document.getElementById('rec'),st=document.getElementById('rec-status');
+ if(mr&&mr.state==='recording'){mr.stop();return}
+ try{
+  const stream=await navigator.mediaDevices.getUserMedia({audio:true});
+  chunks=[];mr=new MediaRecorder(stream);
+  mr.ondataavailable=e=>chunks.push(e.data);
+  mr.onstop=()=>{stream.getTracks().forEach(t=>t.stop());recBlob=new Blob(chunks,{type:mr.mimeType||'audio/webm'});recUrl=URL.createObjectURL(recBlob);
+   const ra=document.getElementById('rec-audio');ra.src=recUrl;ra.style.display='block';
+   document.getElementById('rec-share').hidden=false;btn.classList.remove('recording');btn.innerHTML='●<br>GRABAR';st.textContent='Mensaje grabado. Escúchalo y compártelo.'};
+  mr.start();btn.classList.add('recording');btn.innerHTML='■<br>ALTO';st.textContent='● Grabando… toca ALTO para terminar';
+ }catch(e){st.textContent='Permite el micrófono en tu navegador para grabar.'}
+}
+async function shareRec(){
+ if(!recBlob)return;
+ const ext=recBlob.type.includes('mp4')?'m4a':'webm';
+ const file=new File([recBlob],'mensaje-voz-noticias-con-nena.'+ext,{type:recBlob.type});
+ if(navigator.canShare&&navigator.canShare({files:[file]})){try{await navigator.share({files:[file],title:'Mi mensaje de voz — Noticias con Nena',text:'Te comparto mi mensaje de voz desde la grabadora de Noticias con Nena'})}catch(e){}}
+ else{const a2=document.createElement('a');a2.href=recUrl;a2.download=file.name;a2.click();alert('Mensaje descargado; compártelo desde tus archivos')}
+}
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw-grabadora.js');
 </script></body></html>
