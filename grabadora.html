@@ -129,4 +129,4 @@ async function shareRec(){
  else{const a2=document.createElement('a');a2.href=recUrl;a2.download=file.name;a2.click();alert('Mensaje descargado; compártelo desde tus archivos')}
 }
 if('serviceWorker' in navigator){let recargando=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(recargando)return;recargando=true;location.reload()});navigator.serviceWorker.register('sw-grabadora.js',{updateViaCache:'none'}).then(reg=>{reg.update();setInterval(()=>reg.update(),60000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)reg.update()})})}
-</script></body></html>
+</script><script src="grabadora-instalar.js"></script></body></html>
