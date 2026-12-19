@@ -1,7 +1,7 @@
-const C='grabadora-v9';
+const C='grabadora-v10';
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(['grabadora.html','grabadora-instalar.js','grabadora-version.json','manifest-grabadora.json','icon-192.png','icon-512.png'])));self.skipWaiting()});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==C).map(k=>caches.delete(k)))).then(()=>clients.claim())));
-self.addEventListener('fetch',e=>{if(!e.request.url.startsWith('http')||e.request.url.includes('index.html')||e.request.url.includes('audio-seg/'))return;e.respondWith(fetch(e.request,{cache:'no-store'}).catch(()=>caches.match(e.request)))});
+self.addEventListener('fetch',e=>{if(!e.request.url.startsWith('http')||e.request.url.includes('index.html')||e.request.url.includes('audio-seg/')||e.request.url.includes('audio-boletines/')||e.request.url.includes('boletines.json'))return;e.respondWith(fetch(e.request,{cache:'no-store'}).catch(()=>caches.match(e.request)))});
 async function revisarVersion(){
   try{
     const r=await fetch('grabadora-version.json?ts='+Date.now(),{cache:'no-store'});

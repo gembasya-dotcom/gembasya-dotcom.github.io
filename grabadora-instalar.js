@@ -174,4 +174,5 @@
   if (p.get('compartido') === '1') contar('recibida');
   contar(inst ? 'abierta-instalada' : 'abierta');
   addEventListener('appinstalled', () => contar('instalada'));
+  window.contarGrabadora = contar;
 })();

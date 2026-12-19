@@ -19,6 +19,9 @@ select{width:96%;font-size:28px}
 .keys{display:flex;flex-wrap:wrap;justify-content:center}
 button{background:#f4f4f4;min-width:100px;box-shadow:0 4px 0 #555}button:active{transform:translateY(3px);box-shadow:none}
 #play{background:#e91e63;color:#fff;font-size:38px;min-width:230px}
+#boletines-btn{background:#ff6f00;color:#fff;font-size:34px;min-width:280px;padding:20px 18px;border:4px solid #111}
+#boletines-lista{text-align:left;font-size:21px;font-weight:bold;background:#fff8e1;border:3px solid #111;border-radius:14px;padding:10px 16px;margin:8px 4px}
+#boletines-lista li{margin:8px 0}
 #share{background:#25d366;font-size:28px}#rec{background:#d50000;color:#fff;font-size:17px;line-height:1.15;letter-spacing:.5px;padding:6px;border-radius:50%;width:110px;height:110px;min-width:110px;overflow:hidden}.recording{animation:blink 1s infinite}@keyframes blink{50%{opacity:.45}}#install{background:#2196f3;color:#fff}
 input{width:94%}a{color:#0645ad;font-size:20px}
 #actualizaciones{position:fixed;inset:0;background:rgba(0,0,0,.78);display:flex;align-items:center;justify-content:center;z-index:99;padding:18px}
@@ -47,6 +50,12 @@ input{width:94%}a{color:#0645ad;font-size:20px}
 <audio id="a" preload="auto" controls style="width:94%"></audio>
 <p id="estado-audio" style="font-size:20px;font-weight:bold">Presiona ▶ ESCUCHAR</p>
 <p><a id="directo" href="#" target="_blank" rel="noopener">Abrir audio directo</a></p>
+<div id="boletines-caja">
+<button id="boletines-btn" onclick="toggleBoletines()" aria-label="Reproducir boletines">🔔 ▶ BOLETINES (<span id="boletines-num">0</span>)</button>
+<p id="boletines-estado" style="font-size:21px;font-weight:bold">Boletines desde la última edición. Se acumulan y se borran al llegar la edición nueva de las 8:11.</p>
+<ol id="boletines-lista" hidden></ol>
+<audio id="boletines-audio" preload="none" controls style="width:94%;display:none"></audio>
+</div>
 <div><button id="rec" onclick="toggleRec()">●<br>GRABAR</button>
 <p id="rec-status" style="font-weight:bold">Graba tu mensaje de voz y compártelo</p>
 <audio id="rec-audio" controls style="width:94%;display:none"></audio><br>
@@ -128,5 +137,37 @@ async function shareRec(){
  if(navigator.canShare&&navigator.canShare({files:[file]})){try{await navigator.share({files:[file],title:'Mi mensaje de voz — Noticias con Nena',text:'Te comparto mi mensaje de voz desde la grabadora de Noticias con Nena'})}catch(e){}}
  else{const a2=document.createElement('a');a2.href=recUrl;a2.download=file.name;a2.click();alert('Mensaje descargado; compártelo desde tus archivos')}
 }
+/* Boletines (orden Manuel 18 dic 2026 22:26): cola desde la última edición
+   8:11; se acumulan; al actualizar la edición la cola se borra (manifiesto
+   nuevo vacío + esta grabadora oculta cola cuya edicion_base no coincida
+   con grabadora-version.json). Play grande reproduce la cola en orden. */
+const ba=document.getElementById('boletines-audio');
+let colaBoletines=[],bolIdx=0;
+async function cargarBoletines(){
+ try{
+  const [rb,rv]=await Promise.all([fetch('boletines.json?ts='+Date.now(),{cache:'no-store'}),fetch('grabadora-version.json?ts='+Date.now(),{cache:'no-store'})]);
+  const mb=await rb.json(),mv=await rv.json();
+  colaBoletines=(mb.edicion_base===mv.version&&Array.isArray(mb.boletines))?mb.boletines:[];
+ }catch(e){colaBoletines=[]}
+ document.getElementById('boletines-num').textContent=colaBoletines.length;
+ const lista=document.getElementById('boletines-lista');
+ lista.innerHTML=colaBoletines.map(b=>'<li>'+b.hora+' · '+b.titulo+'</li>').join('');
+ lista.hidden=colaBoletines.length===0;
+ document.getElementById('boletines-estado').textContent=colaBoletines.length?('Hay '+colaBoletines.length+' boletín(es) desde la última edición. Toque BOLETINES para escucharlos en orden.'):'Sin boletines nuevos desde la última edición.';
+}
+cargarBoletines();setInterval(cargarBoletines,300000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)cargarBoletines()});
+async function bolUrl(b){if(b._url)return b._url;const r=await fetch(b.archivo);const t=await r.text();const bin=atob(t.trim());const bytes=new Uint8Array(bin.length);for(let j=0;j<bin.length;j++)bytes[j]=bin.charCodeAt(j);b._url=URL.createObjectURL(new Blob([bytes],{type:'audio/mpeg'}));return b._url}
+async function toggleBoletines(){
+ if(!colaBoletines.length){await cargarBoletines();if(!colaBoletines.length){document.getElementById('boletines-estado').textContent='Sin boletines nuevos desde la última edición.';return}}
+ if(!ba.paused){ba.pause();return}
+ a.pause();
+ if(!ba.src||bolIdx>=colaBoletines.length){bolIdx=0;ba.src=await bolUrl(colaBoletines[0])}
+ ba.style.display='block';
+ try{await ba.play();if(window.contarGrabadora)contarGrabadora('boletines-play')}catch(e){document.getElementById('boletines-estado').textContent='Toque otra vez BOLETINES para escuchar.'}
+}
+ba.addEventListener('playing',()=>{boom.classList.add('playing');document.getElementById('boletines-btn').innerHTML='🔔 ⏸ BOLETINES ('+colaBoletines.length+')';const b=colaBoletines[bolIdx];if(b)document.getElementById('boletines-estado').textContent='▶ Boletín '+(bolIdx+1)+' de '+colaBoletines.length+': '+b.titulo});
+ba.addEventListener('pause',()=>{boom.classList.remove('playing');document.getElementById('boletines-btn').innerHTML='🔔 ▶ BOLETINES ('+colaBoletines.length+')'});
+ba.addEventListener('ended',async()=>{bolIdx++;if(bolIdx<colaBoletines.length){ba.src=await bolUrl(colaBoletines[bolIdx]);try{await ba.play()}catch(e){}}else{bolIdx=0;ba.removeAttribute('src');ba.load();document.getElementById('boletines-estado').textContent='Terminaron los boletines. Quedan guardados hasta la edición nueva de las 8:11.'}});
 if('serviceWorker' in navigator){let recargando=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(recargando)return;recargando=true;location.reload()});navigator.serviceWorker.register('sw-grabadora.js',{updateViaCache:'none'}).then(reg=>{reg.update();setInterval(()=>reg.update(),60000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)reg.update()})})}
 </script><script src="grabadora-instalar.js"></script></body></html>
