@@ -147,3 +147,31 @@
   });
   addEventListener('online', revisarActualizacion);
 })();
+
+/* Contador anónimo Agencia moszar (18 dic 2026): solo tipo de evento.
+   Sin nombre, teléfono, correo, ubicación ni identificador persistente.
+   Destino: formulario propio de la agencia, sin recolección de correo. */
+(() => {
+  const ENDPOINT = 'https://docs.google.com/forms/d/e/1FAIpQLSdMuhqLz1BSJXfJekvDXXKdfQBCPvlpNNeHfP76W_Zk21ckwQ/formResponse';
+  const CAMPO = 'entry.559993514';
+  function contar(evento) {
+    try {
+      const clave = 'nena-contador-' + evento;
+      if (sessionStorage.getItem(clave)) return;
+      sessionStorage.setItem(clave, '1');
+      const datos = new URLSearchParams();
+      datos.set(CAMPO, evento);
+      datos.set('fvv', '1');
+      datos.set('draftResponse', '[]');
+      datos.set('pageHistory', '0');
+      fetch(ENDPOINT, { method: 'POST', mode: 'no-cors', keepalive: true,
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: datos.toString() }).catch(() => {});
+    } catch (_) {}
+  }
+  const p = new URLSearchParams(location.search);
+  const inst = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+  if (p.get('compartido') === '1') contar('recibida');
+  contar(inst ? 'abierta-instalada' : 'abierta');
+  addEventListener('appinstalled', () => contar('instalada'));
+})();
