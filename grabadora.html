@@ -149,15 +149,17 @@ async function enviarVozAgencia(){
  const st=document.getElementById('rec-status');
  if(!document.getElementById('voz-consentimiento').checked){st.textContent='Marque su autorización para enviar el audio a Agencia moszar.';return}
  const codigo='VOZ-'+new Date().toISOString().replace(/[-:T.Z]/g,'').slice(0,14)+'-'+Math.random().toString(36).slice(2,7).toUpperCase();
- const nombre=document.getElementById('voz-nombre').value.trim(),ciudad=document.getElementById('voz-ciudad').value.trim(),ded=document.getElementById('voz-dedicatoria').value.trim();
- try{const datos=new URLSearchParams();datos.set('entry.559993514','buzon-voz|'+codigo+'|consentimiento=si');datos.set('fvv','1');datos.set('draftResponse','[]');datos.set('pageHistory','0');fetch('https://docs.google.com/forms/d/e/1FAIpQLSdMuhqLz1BSJXfJekvDXXKdfQBCPvlpNNeHfP76W_Zk21ckwQ/formResponse',{method:'POST',mode:'no-cors',keepalive:true,headers:{'Content-Type':'application/x-www-form-urlencoded'},body:datos.toString()}).catch(()=>{})}catch(e){}
+ const limpio=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-zA-Z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,40);
+ const nombre=limpio(document.getElementById('voz-nombre').value.trim()),ciudad=limpio(document.getElementById('voz-ciudad').value.trim()),ded=limpio(document.getElementById('voz-dedicatoria').value.trim());
+ try{const datos=new URLSearchParams();datos.set('entry.559993514','buzon-voz|'+codigo+'|consentimiento=si|destino=dropbox');datos.set('fvv','1');datos.set('draftResponse','[]');datos.set('pageHistory','0');fetch('https://docs.google.com/forms/d/e/1FAIpQLSdMuhqLz1BSJXfJekvDXXKdfQBCPvlpNNeHfP76W_Zk21ckwQ/formResponse',{method:'POST',mode:'no-cors',keepalive:true,headers:{'Content-Type':'application/x-www-form-urlencoded'},body:datos.toString()}).catch(()=>{})}catch(e){}
  const ext=recBlob.type.includes('mp4')?'m4a':'webm';
- const a2=document.createElement('a');a2.href=recUrl;a2.download=codigo+'.'+ext;a2.click();
- const asunto='Buzón de voz grabadora '+codigo;
- const cuerpo='Código del audio: '+codigo+'\nNombre (opcional): '+nombre+'\nCiudad (opcional): '+ciudad+'\nDedicatoria o propuesta (opcional): '+ded+'\nConsentimiento: Sí, autorizo a Agencia moszar a escuchar mi audio y usarlo para responder y, si lo decide, publicar la imagen o video solicitado.\n\nAdjunto el archivo de audio descargado: '+codigo+'.'+ext;
- st.textContent='Aviso registrado con código '+codigo+'. Se descargó su audio y se abre el correo de Agencia moszar: adjunte ese archivo y toque Enviar.';
- setTimeout(()=>{location.href='mailto:aimoszar@gmail.com?subject='+encodeURIComponent(asunto)+'&body='+encodeURIComponent(cuerpo)},700);
+ const archivo=[codigo,nombre,ciudad,ded].filter(Boolean).join('_')+'.'+ext;
+ const buzon=window.open('https://www.dropbox.com/request/rgtcb6bpzv5chkrq96xm','_blank');
+ const a2=document.createElement('a');a2.href=recUrl;a2.download=archivo;a2.click();
+ st.innerHTML='Su audio se descargó como <b>'+archivo+'</b> y se abrió el buzón privado de Agencia moszar. En Dropbox toque <b>Añadir archivos</b>, elija ese audio recién descargado y toque <b>Enviar</b>. Sin correo y sin adjuntar a mano. Código: '+codigo;
+ if(!buzon)st.innerHTML+=' Si no se abrió, toque aquí: <a href="https://www.dropbox.com/request/rgtcb6bpzv5chkrq96xm" target="_blank" rel="noopener">abrir buzón de voz</a>.';
 }
+
 /* Boletines (orden Manuel 18 dic 2026 22:26): cola desde la última edición
    8:11; se acumulan; al actualizar la edición la cola se borra (manifiesto
    nuevo vacío + esta grabadora oculta cola cuya edicion_base no coincida
