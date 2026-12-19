@@ -30,8 +30,16 @@ input{width:94%}a{color:#0645ad;font-size:20px}
 .caja-actualizaciones h2{font-size:30px;margin:0 0 10px}.caja-actualizaciones p{font-size:21px;line-height:1.35}
 .caja-actualizaciones button{font-size:30px;min-width:140px;padding:16px 24px}
 #act-si{background:#25d366}#act-no{background:#eee}
+.acceso-directo{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}.acceso-directo button{font-size:25px;font-weight:bold;padding:18px 8px;margin:0}.acceso-directo .si{background:#25d366}.acceso-directo .escuchar{background:#e91e63;color:#fff}.acceso-directo .dedicar{background:#ff6f00;color:#fff}.acceso-directo .invitar{background:#2196f3;color:#fff}.pasos{font-size:21px;font-weight:bold;background:#fff;border:3px solid #111;border-radius:14px;padding:10px;margin:8px 0}
 </style></head><body><div class="boom" id="boom">
 <h1>📻 NOTICIAS CON NENA</h1><p class="sub" id="edicion">Grabadora retro · edición más reciente</p>
+<div class="pasos">1) Toque <b>SÍ, INSTALAR</b> · 2) Escuche · 3) Grabe la imagen que le gustaría con dedicatoria para su ser querido · 4) Invítelo y, al aceptar Sí, la grabadora se instala en su equipo.</div>
+<div class="acceso-directo">
+<button class="si" onclick="aceptarActualizaciones()">✅ SÍ, INSTALAR</button>
+<button class="escuchar" onclick="document.getElementById('play').scrollIntoView({behavior:'smooth',block:'center'});toggle()">▶ ESCUCHAR</button>
+<button class="dedicar" onclick="irADedicatoria()">🎙️ GRABAR DEDICATORIA</button>
+<button class="invitar" onclick="invitarSerQuerido()">💌 INVITAR A MI SER QUERIDO</button>
+</div>
 <select id="estado"><option selected value="seg:nayarit:18:2069">Nayarit</option><option value="seg:sonora:17:1982">Sonora</option><option value="seg:chihuahua:17:1953">Chihuahua</option><option value="seg:baja-california-sur:17:1942">Baja California Sur</option><option value="seg:baja-california:17:1993">Baja California</option><option value="seg:coahuila:17:1950">Coahuila</option><option value="seg:nuevo-leon:17:1973">Nuevo Leon</option><option value="seg:tamaulipas:17:1927">Tamaulipas</option><option value="seg:sinaloa:17:1968">Sinaloa</option><option value="seg:durango:17:1959">Durango</option><option value="seg:zacatecas:17:1953">Zacatecas</option><option value="seg:san-luis-potosi:17:1926">San Luis Potosi</option><option value="seg:jalisco:17:2005">Jalisco</option><option value="seg:colima:17:1968">Colima</option><option value="seg:michoacan:17:1973">Michoacan</option><option value="seg:guanajuato:17:2014">Guanajuato</option><option value="seg:aguascalientes:17:1999">Aguascalientes</option><option value="seg:queretaro:17:1978">Queretaro</option><option value="seg:hidalgo:17:1962">Hidalgo</option><option value="seg:estado-de-mexico:17:1967">Estado De Mexico</option><option value="seg:ciudad-de-mexico:17:2018">Ciudad De Mexico</option><option value="seg:morelos:17:2002">Morelos</option><option value="seg:puebla:18:2126">Puebla</option><option value="seg:tlaxcala:18:2104">Tlaxcala</option><option value="seg:veracruz:18:2090">Veracruz</option><option value="seg:guerrero:18:2080">Guerrero</option><option value="seg:oaxaca:18:2086">Oaxaca</option><option value="seg:chiapas:18:2113">Chiapas</option><option value="seg:tabasco:18:2106">Tabasco</option><option value="seg:campeche:18:2079">Campeche</option><option value="seg:yucatan:18:2066">Yucatan</option><option value="seg:quintana-roo:18:2110">Quintana Roo</option></select>
 <div class="speakers"><div class="spk"></div><div class="cassette">
 <div class="label">CASSETTE · <span id="cassette-name">Nayarit</span></div>
@@ -56,25 +64,26 @@ input{width:94%}a{color:#0645ad;font-size:20px}
 <ol id="boletines-lista" hidden></ol>
 <audio id="boletines-audio" preload="none" controls style="width:94%;display:none"></audio>
 </div>
-<div><button id="rec" onclick="toggleRec()">●<br>GRABAR</button>
-<p id="rec-status" style="font-weight:bold">Graba tu mensaje para Agencia moszar. Llega al buzón de la agencia; no se publica sin tu consentimiento.</p>
+<div id="dedicatoria"><button id="rec" onclick="toggleRec()">●<br>GRABAR</button>
+<p id="rec-status" style="font-weight:bold">Diga qué imagen le gustaría, desde qué ciudad y para quién es la dedicatoria. Llega al buzón de Agencia moszar; no se publica sin su consentimiento.</p>
 <audio id="rec-audio" controls style="width:94%;display:none"></audio><br>
-<div id="buzon-campos" hidden style="text-align:left;font-size:21px;font-weight:bold;background:#fff;border:3px solid #111;border-radius:14px;padding:12px;margin:8px 4px">
+<div id="buzon-campos" style="text-align:left;font-size:21px;font-weight:bold;background:#fff;border:3px solid #111;border-radius:14px;padding:12px;margin:8px 4px">
 <label>Nombre (opcional)<br><input id="voz-nombre" maxlength="60" autocomplete="name"></label><br>
 <label>Ciudad (opcional)<br><input id="voz-ciudad" maxlength="60"></label><br>
-<label>Dedicatoria o imagen/video que propone (opcional)<br><input id="voz-dedicatoria" maxlength="180"></label><br>
+<label>Imagen o video que le gustaría (opcional)<br><input id="voz-imagen" maxlength="180" placeholder="Ejemplo: el cerro de mi ciudad al amanecer"></label><br>
+<label>Dedicatoria para su ser querido: nombre (opcional)<br><input id="voz-dedicatoria" maxlength="180" placeholder="Ejemplo: para mi mamá María"></label><br>
 <label><input id="voz-consentimiento" type="checkbox" style="width:28px;height:28px"> Autorizo a Agencia moszar a escuchar mi audio y usarlo para responder y, si lo decide, publicar la imagen o video solicitado. No incluya datos sensibles.</label>
 </div>
 <button id="rec-send" onclick="enviarVozAgencia()" hidden style="background:#0b8043;color:#fff;font-size:30px">📩 ENVIAR A AGENCIA MOSZAR</button><br>
 <button id="rec-share" onclick="shareRec()" hidden>📤 COMPARTIR MI VOZ</button></div>
-<button id="share" onclick="shareApp()">📤 COMPARTIR</button>
+<button id="share" onclick="invitarSerQuerido()">💌 INVITAR E INSTALAR</button>
 <button id="install" onclick="installApp()" hidden>⬇ INSTALAR APP</button>
 <p>Se actualiza sola a las 8:11 am y 8:11 pm (Tepic). Quien la reciba puede compartirla e instalarla.</p>
 <div id="install-help" hidden style="background:#fff3cd;color:#111;border:4px solid #111;border-radius:16px;padding:16px;font-size:22px;font-weight:bold">✅ Sí aceptado. Para terminar de instalarla: toque el menú <b>⋮</b> de arriba a la derecha → <b>Instalar app</b> o <b>Agregar a pantalla principal</b>. Si no aparece, abra este enlace en Chrome. Ya puede escuchar el programa.<br><button onclick="document.getElementById('install-help').hidden=true" style="font-size:24px;padding:14px 28px;border-radius:14px">ENTENDIDO, ESCUCHAR</button></div>
 </div>
 <div id="actualizaciones" hidden role="dialog" aria-modal="true" aria-labelledby="act-titulo"><div class="caja-actualizaciones">
-<h2 id="act-titulo">¿Quiere recibir actualizaciones diarias del programa?</h2>
-<p>Al aceptar <b>Sí</b>, la grabadora se instala en su equipo y recibe sola la edición nueva a las <b>8:11 am y 8:11 pm</b> (hora de Tepic).</p>
+<h2 id="act-titulo">¿Quiere instalar la grabadora y recibir actualizaciones diarias?</h2>
+<p>Al tocar <b>SÍ</b> se abre la instalación oficial en su equipo. Después puede escuchar, grabar la imagen que le gustaría con dedicatoria para su ser querido e invitarlo a instalarla. Recibe sola la edición nueva a las <b>8:11 am y 8:11 pm</b> (hora de Tepic).</p>
 <button id="act-si" onclick="aceptarActualizaciones()">SÍ</button>
 <button id="act-no" onclick="rechazarActualizaciones()">NO</button>
 <p id="act-aviso" style="font-weight:bold"></p>
@@ -103,6 +112,15 @@ function fmt(s){if(!isFinite(s))s=0;return Math.floor(s/60)+':'+String(Math.floo
 function actualizar(){const cur=segName?segIdx*120+a.currentTime:a.currentTime,dur=segName?segTotal:(a.duration||0);const p=dur?cur/dur*100:0;document.getElementById('time').textContent=fmt(cur)+' / '+fmt(dur);document.getElementById('bar').value=p;document.getElementById('tapefill').style.width=p+'%'}
 a.ontimeupdate=actualizar;
 async function jump(v){if(segName){let t=segTotal*v/100,i=Math.min(segN-1,Math.floor(t/120)),was=!a.paused;if(i!==segIdx)await cargarSegmento(i,false);a.currentTime=t-i*120;if(was)await a.play()}else if(a.duration)a.currentTime=a.duration*v/100}
+function irADedicatoria(){document.getElementById('buzon-campos').hidden=false;document.getElementById('dedicatoria').scrollIntoView({behavior:'smooth',block:'center'});document.getElementById('rec-status').textContent='Toque el botón rojo GRABAR y diga qué imagen le gustaría y para quién es la dedicatoria.'}
+async function invitarSerQuerido(){
+ const para=(document.getElementById('voz-dedicatoria')?.value||'').trim();
+ const url=new URL('grabadora.html?instalar=1&compartido=1&dedicatoria=1&invitado=1',location.href).href;
+ const texto=(para?('Te dedico una imagen y te invito a escuchar Noticias con Nena, '+para+'. '):'Te invito a escuchar Noticias con Nena. ')+'Abre este acceso directo y toca SÍ para instalar la grabadora en tu equipo. Podrás escuchar y mandar tu mensaje con la imagen que te gustaría y su dedicatoria:';
+ const datos={title:'Noticias con Nena — Grabadora',text:texto,url};
+ if(navigator.share){try{await navigator.share(datos);if(window.contarGrabadora)contarGrabadora('invitar-ser-querido')}catch(e){}}
+ else{await navigator.clipboard.writeText(texto+' '+url);alert('Invitación copiada. Péguela en WhatsApp o donde quiera enviarla.')}
+}
 async function shareApp(){const d={title:'Noticias con Nena — Grabadora',text:'Escucha Noticias con Nena en la grabadora retro. Se actualiza 8:11 am y pm:',url:location.href.split('?')[0]};if(navigator.share){try{await navigator.share(d)}catch(e){}}else{await navigator.clipboard.writeText(d.text+' '+d.url);alert('Enlace copiado')}}
 let deferred=null;
 const instalada=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
@@ -150,10 +168,10 @@ async function enviarVozAgencia(){
  if(!document.getElementById('voz-consentimiento').checked){st.textContent='Marque su autorización para enviar el audio a Agencia moszar.';return}
  const codigo='VOZ-'+new Date().toISOString().replace(/[-:T.Z]/g,'').slice(0,14)+'-'+Math.random().toString(36).slice(2,7).toUpperCase();
  const limpio=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-zA-Z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,40);
- const nombre=limpio(document.getElementById('voz-nombre').value.trim()),ciudad=limpio(document.getElementById('voz-ciudad').value.trim()),ded=limpio(document.getElementById('voz-dedicatoria').value.trim());
+ const nombre=limpio(document.getElementById('voz-nombre').value.trim()),ciudad=limpio(document.getElementById('voz-ciudad').value.trim()),imagen=limpio(document.getElementById('voz-imagen').value.trim()),ded=limpio(document.getElementById('voz-dedicatoria').value.trim());
  try{const datos=new URLSearchParams();datos.set('entry.559993514','buzon-voz|'+codigo+'|consentimiento=si|destino=dropbox');datos.set('fvv','1');datos.set('draftResponse','[]');datos.set('pageHistory','0');fetch('https://docs.google.com/forms/d/e/1FAIpQLSdMuhqLz1BSJXfJekvDXXKdfQBCPvlpNNeHfP76W_Zk21ckwQ/formResponse',{method:'POST',mode:'no-cors',keepalive:true,headers:{'Content-Type':'application/x-www-form-urlencoded'},body:datos.toString()}).catch(()=>{})}catch(e){}
  const ext=recBlob.type.includes('mp4')?'m4a':'webm';
- const archivo=[codigo,nombre,ciudad,ded].filter(Boolean).join('_')+'.'+ext;
+ const archivo=[codigo,nombre,ciudad,imagen,ded].filter(Boolean).join('_')+'.'+ext;
  const buzon=window.open('https://www.dropbox.com/request/rgtcb6bpzv5chkrq96xm','_blank');
  const a2=document.createElement('a');a2.href=recUrl;a2.download=archivo;a2.click();
  st.innerHTML='Su audio se descargó como <b>'+archivo+'</b> y se abrió el buzón privado de Agencia moszar. En Dropbox toque <b>Añadir archivos</b>, elija ese audio recién descargado y toque <b>Enviar</b>. Sin correo y sin adjuntar a mano. Código: '+codigo;

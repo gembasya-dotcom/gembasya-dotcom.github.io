@@ -20,7 +20,7 @@
     if (!caja) return;
     const titulo = document.getElementById('act-titulo');
     if (compartido && titulo) {
-      titulo.textContent = '¿Quiere instalar Noticias con Nena y recibir actualizaciones diarias?';
+      titulo.textContent = params.get('dedicatoria') === '1' ? 'Le dedicaron una imagen. ¿Quiere instalar la grabadora?' : '¿Quiere instalar Noticias con Nena y recibir actualizaciones diarias?';
     }
     caja.hidden = false;
   }
@@ -78,10 +78,10 @@
   };
 
   window.shareApp = async function () {
-    const url = new URL('grabadora.html?instalar=1&compartido=1', location.href).href;
+    const url = new URL('grabadora.html?instalar=1&compartido=1&dedicatoria=1&invitado=1', location.href).href;
     const datos = {
       title: 'Noticias con Nena — Grabadora',
-      text: 'Te comparto Noticias con Nena. Ábrela y toca SÍ para instalarla en tu equipo y recibir las actualizaciones diarias 8:11 am y 8:11 pm (Tepic):',
+      text: 'Te invito a escuchar Noticias con Nena. Abre este acceso directo y toca SÍ para instalar la grabadora en tu equipo. Podrás escuchar y mandar tu mensaje con la imagen que te gustaría y su dedicatoria:',
       url
     };
     if (navigator.share) {
@@ -108,7 +108,7 @@
         icon: 'icon-192.png',
         badge: 'icon-192.png',
         tag: 'nena-' + version,
-        data: { url: 'grabadora.html?instalar=1&compartido=1' }
+        data: { url: 'grabadora.html?instalar=1&compartido=1&dedicatoria=1&invitado=1' }
       })).catch(() => {});
     }
     const audio = document.getElementById('a');
