@@ -30,15 +30,15 @@ input{width:94%}a{color:#0645ad;font-size:20px}
 .caja-actualizaciones h2{font-size:30px;margin:0 0 10px}.caja-actualizaciones p{font-size:21px;line-height:1.35}
 .caja-actualizaciones button{font-size:30px;min-width:140px;padding:16px 24px}
 #act-si{background:#25d366}#act-no{background:#eee}
-.acceso-directo{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}.acceso-directo button{font-size:25px;font-weight:bold;padding:18px 8px;margin:0}.acceso-directo .si{background:#25d366}.acceso-directo .escuchar{background:#e91e63;color:#fff}.acceso-directo .dedicar{background:#ff6f00;color:#fff}.acceso-directo .invitar{background:#2196f3;color:#fff}.pasos{font-size:21px;font-weight:bold;background:#fff;border:3px solid #111;border-radius:14px;padding:10px;margin:8px 0}
+.guion-familiar{text-align:left;font-size:21px;font-weight:bold;background:#e8f5e9;border:3px solid #111;border-radius:14px;padding:12px;margin:8px 4px}.guion-familiar li{margin:8px 0}.apostol-codigo{font-family:monospace;background:#111;color:#7CFC00;border-radius:8px;padding:6px;display:inline-block}.acceso-directo{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}.acceso-directo button{font-size:25px;font-weight:bold;padding:18px 8px;margin:0}.acceso-directo .si{background:#25d366}.acceso-directo .escuchar{background:#e91e63;color:#fff}.acceso-directo .dedicar{background:#ff6f00;color:#fff}.acceso-directo .invitar{background:#2196f3;color:#fff}.pasos{font-size:21px;font-weight:bold;background:#fff;border:3px solid #111;border-radius:14px;padding:10px;margin:8px 0}
 </style></head><body><div class="boom" id="boom">
 <h1>📻 NOTICIAS CON NENA</h1><p class="sub" id="edicion">Grabadora retro · edición más reciente</p>
-<div class="pasos">Esta es la grabadora de <b id="estado-nombre">Nayarit</b>. 1) Toque <b>SÍ, INSTALAR</b> en su teléfono o computadora · 2) Escuche su estado · 3) Mande un mensaje pidiendo cómo se ve su pueblo o municipio, con dedicatoria y saludo para su mamá, papá, tía o ser querido · 4) Invítelo: al aceptar Sí, la grabadora de este estado se instala en su equipo y podrá compartirla. Así crece la familia.</div>
+<div class="pasos">Esta es la grabadora de <b id="estado-nombre">Nayarit</b>. 1) Toque <b>SÍ, INSTALAR</b> en su teléfono o computadora · 2) Escuche su estado · 3) Pida su imagen personalizada: desde su ciudad o pueblo hacia los puntos que quiera ver, con dedicatoria y saludo · 4) Mándela a su mamá, papá, tía o ser querido, enséñele a tocar SÍ, escuchar, grabar y compartir. Cada persona que enseña a otra se vuelve apóstol de AImoszar y crece la audiencia efectiva, aunque no dé me gusta ni siga en redes.</div>
 <div class="acceso-directo">
 <button class="si" onclick="aceptarActualizaciones()">✅ SÍ, INSTALAR</button>
 <button class="escuchar" onclick="document.getElementById('play').scrollIntoView({behavior:'smooth',block:'center'});toggle()">▶ ESCUCHAR</button>
-<button class="dedicar" onclick="irADedicatoria()">🎙️ GRABAR DEDICATORIA</button>
-<button class="invitar" onclick="invitarSerQuerido()">💌 INVITAR A MI SER QUERIDO</button>
+<button class="dedicar" onclick="irADedicatoria()">🎙️ PEDIR MI IMAGEN</button>
+<button class="invitar" onclick="invitarSerQuerido()">💌 INVITAR COMO APÓSTOL</button>
 </div>
 <select id="estado"><option selected value="seg:nayarit:18:2069">Nayarit</option><option value="seg:sonora:17:1982">Sonora</option><option value="seg:chihuahua:17:1953">Chihuahua</option><option value="seg:baja-california-sur:17:1942">Baja California Sur</option><option value="seg:baja-california:17:1993">Baja California</option><option value="seg:coahuila:17:1950">Coahuila</option><option value="seg:nuevo-leon:17:1973">Nuevo Leon</option><option value="seg:tamaulipas:17:1927">Tamaulipas</option><option value="seg:sinaloa:17:1968">Sinaloa</option><option value="seg:durango:17:1959">Durango</option><option value="seg:zacatecas:17:1953">Zacatecas</option><option value="seg:san-luis-potosi:17:1926">San Luis Potosi</option><option value="seg:jalisco:17:2005">Jalisco</option><option value="seg:colima:17:1968">Colima</option><option value="seg:michoacan:17:1973">Michoacan</option><option value="seg:guanajuato:17:2014">Guanajuato</option><option value="seg:aguascalientes:17:1999">Aguascalientes</option><option value="seg:queretaro:17:1978">Queretaro</option><option value="seg:hidalgo:17:1962">Hidalgo</option><option value="seg:estado-de-mexico:17:1967">Estado De Mexico</option><option value="seg:ciudad-de-mexico:17:2018">Ciudad De Mexico</option><option value="seg:morelos:17:2002">Morelos</option><option value="seg:puebla:18:2126">Puebla</option><option value="seg:tlaxcala:18:2104">Tlaxcala</option><option value="seg:veracruz:18:2090">Veracruz</option><option value="seg:guerrero:18:2080">Guerrero</option><option value="seg:oaxaca:18:2086">Oaxaca</option><option value="seg:chiapas:18:2113">Chiapas</option><option value="seg:tabasco:18:2106">Tabasco</option><option value="seg:campeche:18:2079">Campeche</option><option value="seg:yucatan:18:2066">Yucatan</option><option value="seg:quintana-roo:18:2110">Quintana Roo</option></select>
 <div class="speakers"><div class="spk"></div><div class="cassette">
@@ -69,12 +69,20 @@ input{width:94%}a{color:#0645ad;font-size:20px}
 <audio id="rec-audio" controls style="width:94%;display:none"></audio><br>
 <div id="buzon-campos" style="text-align:left;font-size:21px;font-weight:bold;background:#fff;border:3px solid #111;border-radius:14px;padding:12px;margin:8px 4px">
 <label>Nombre (opcional)<br><input id="voz-nombre" maxlength="60" autocomplete="name"></label><br>
-<label>Su pueblo, municipio, ciudad o colonia (opcional)<br><input id="voz-ciudad" maxlength="80" placeholder="Ejemplo: mi pueblo, municipio o colonia"></label><br>
-<label>¿Cómo se ve su pueblo o municipio? Imagen o video que le gustaría (opcional)<br><input id="voz-imagen" maxlength="180" placeholder="Ejemplo: la plaza y el cerro de mi pueblo al amanecer"></label><br>
+<label>Ciudad, pueblo, municipio o colonia DESDE donde quiere ver (origen)<br><input id="voz-ciudad" maxlength="80" placeholder="Ejemplo: Córdoba, Veracruz"></label><br>
+<label>Puntos de referencia que quiere ver (destino)<br><input id="voz-puntos" maxlength="220" placeholder="Ejemplo: puerto de Veracruz, Pico de Orizaba y Cofre de Perote"></label><br>
+<label>Imagen personalizada que solicita (opcional)<br><input id="voz-imagen" maxlength="220" placeholder="Ejemplo: desde Córdoba hacia Veracruz, el Pico de Orizaba y el Cofre de Perote"></label><br>
 <label>Dedicatoria para su mamá, papá, tía o ser querido (opcional)<br><input id="voz-dedicatoria" maxlength="180" placeholder="Ejemplo: para mi mamá María"></label><br>
 <label>¿A quién saludamos? Nombre, pueblo, municipio o colonia (opcional)<br><input id="voz-saludo" maxlength="180" placeholder="Ejemplo: saludos a María, en su pueblo o colonia"></label><br>
 <label><input id="voz-consentimiento" type="checkbox" style="width:28px;height:28px"> Autorizo a Agencia moszar a escuchar mi audio y usarlo para responder y, si lo decide, publicar la imagen o video solicitado y mencionar el saludo que pedí. No incluya datos sensibles.</label>
+<p>Su código de apóstol de AImoszar: <span class="apostol-codigo" id="apostol-codigo">se genera al invitar</span></p>
 </div>
+<div class="guion-familiar"><b>Guion para explicar a su mamá, papá, tía o ser querido:</b><ol>
+<li>“Te mando la grabadora de nuestro estado. Toca el enlace y luego <b>SÍ, INSTALAR</b>.”</li>
+<li>“Toca <b>ESCUCHAR</b>: ahí suena Noticias con Nena de nuestro estado a las 8:11.”</li>
+<li>“Si quieres ver cómo se ve tu pueblo, toca <b>PEDIR MI IMAGEN</b>, di desde qué ciudad y qué cerros, volcanes, puerto o lugares quieres ver.”</li>
+<li>“Te van a saludar por tu nombre, pueblo, municipio o colonia. Luego tú se la enseñas a otra persona y también eres apóstol de AImoszar.”</li></ol></div>
+<button id="solicitud-send" onclick="enviarSolicitudImagen()" style="background:#6a1b9a;color:#fff;font-size:28px">🖼️ ENVIAR SOLICITUD DE IMAGEN</button><br>
 <button id="rec-send" onclick="enviarVozAgencia()" hidden style="background:#0b8043;color:#fff;font-size:30px">📩 ENVIAR A AGENCIA MOSZAR</button><br>
 <button id="rec-share" onclick="shareRec()" hidden>📤 COMPARTIR MI VOZ</button></div>
 <button id="share" onclick="invitarSerQuerido()">💌 INVITAR E INSTALAR</button>
@@ -94,9 +102,10 @@ const a=document.getElementById('a'),sel=document.getElementById('estado'),play=
 const NOMBRES_ESTADO={'aguascalientes':'Aguascalientes','baja-california':'Baja California','baja-california-sur':'Baja California Sur','campeche':'Campeche','coahuila':'Coahuila','colima':'Colima','chiapas':'Chiapas','chihuahua':'Chihuahua','ciudad-de-mexico':'Ciudad de México','durango':'Durango','guanajuato':'Guanajuato','guerrero':'Guerrero','hidalgo':'Hidalgo','jalisco':'Jalisco','estado-de-mexico':'Estado de México','michoacan':'Michoacán','morelos':'Morelos','nayarit':'Nayarit','nuevo-leon':'Nuevo León','oaxaca':'Oaxaca','puebla':'Puebla','queretaro':'Querétaro','quintana-roo':'Quintana Roo','san-luis-potosi':'San Luis Potosí','sinaloa':'Sinaloa','sonora':'Sonora','tabasco':'Tabasco','tamaulipas':'Tamaulipas','tlaxcala':'Tlaxcala','veracruz':'Veracruz','yucatan':'Yucatán','zacatecas':'Zacatecas'};
 function slugEstado(){const m=sel.value.match(/^seg:([^:]+):/);return m?m[1]:'nayarit'}
 function nombreEstado(){return NOMBRES_ESTADO[slugEstado()]||sel.options[sel.selectedIndex].text}
-function enlaceEstado(){return new URL('grabadora.html?estado='+slugEstado()+'&instalar=1&compartido=1&dedicatoria=1&invitado=1',location.href).href}
+function codigoApostol(){let c=localStorage.getItem('nena-apostol-codigo');if(!c){c='APO-'+slugEstado().toUpperCase().slice(0,12)+'-'+Math.random().toString(36).slice(2,8).toUpperCase();localStorage.setItem('nena-apostol-codigo',c)}const el=document.getElementById('apostol-codigo');if(el)el.textContent=c;return c}
+function enlaceEstado(){const q=new URLSearchParams({estado:slugEstado(),instalar:'1',compartido:'1',dedicatoria:'1',invitado:'1',apostol:codigoApostol()});const ciudad=(document.getElementById('voz-ciudad')?.value||'').trim();if(ciudad)q.set('ciudad',ciudad);const puntos=(document.getElementById('voz-puntos')?.value||'').trim();if(puntos)q.set('puntos',puntos);return new URL('grabadora.html?'+q.toString(),location.href).href}
 function pintarEstado(){const n=nombreEstado();document.title='Noticias con Nena — Grabadora de '+n;document.getElementById('edicion').textContent='Grabadora retro de '+n+' · edición más reciente';document.getElementById('estado-nombre').textContent=n;document.getElementById('cassette-name').textContent=n}
-(function elegirEstado(){const q=new URLSearchParams(location.search);const pedido=q.get('estado')||localStorage.getItem('nena-estado-grabadora')||'nayarit';const op=[...sel.options].find(o=>o.value.startsWith('seg:'+pedido+':'));if(op){sel.value=op.value;localStorage.setItem('nena-estado-grabadora',pedido);q.set('estado',pedido);history.replaceState(null,'',location.pathname+'?'+q.toString())}pintarEstado()})();
+(function elegirEstado(){const q=new URLSearchParams(location.search);const pedido=q.get('estado')||localStorage.getItem('nena-estado-grabadora')||'nayarit';const op=[...sel.options].find(o=>o.value.startsWith('seg:'+pedido+':'));if(op){sel.value=op.value;localStorage.setItem('nena-estado-grabadora',pedido);q.set('estado',pedido);history.replaceState(null,'',location.pathname+'?'+q.toString())}pintarEstado();const pre={'ciudad':'voz-ciudad','puntos':'voz-puntos','imagen':'voz-imagen','dedicatoria':'voz-dedicatoria','saludo':'voz-saludo','nombre':'voz-nombre'};Object.entries(pre).forEach(([k,id])=>{const v=q.get(k);const el=document.getElementById(id);if(v&&el)el.value=v.slice(0,220)});const ap=q.get('apostol');if(ap&&!localStorage.getItem('nena-apostol-origen'))localStorage.setItem('nena-apostol-origen',ap.slice(0,40))})();
 let segName=null,segN=0,segIdx=0,segTotal=0,segCache={};
 async function segUrl(i){if(segCache[i])return segCache[i];const r=await fetch('audio-seg/'+segName+'-'+String(i).padStart(2,'0')+'.txt');if(!r.ok)throw new Error('segmento '+r.status);const t=await r.text();const bin=atob(t.trim());const bytes=new Uint8Array(bin.length);for(let j=0;j<bin.length;j++)bytes[j]=bin.charCodeAt(j);segCache[i]=URL.createObjectURL(new Blob([bytes],{type:'audio/mpeg'}));return segCache[i]}
 async function cargarSegmento(i,playIt){segIdx=i;a.src=await segUrl(i);document.getElementById('directo').href=a.src;a.load();if(playIt)await a.play();if(i+1<segN)segUrl(i+1)}
@@ -123,11 +132,13 @@ function irADedicatoria(){document.getElementById('buzon-campos').hidden=false;d
 async function invitarSerQuerido(){
  const para=(document.getElementById('voz-dedicatoria')?.value||'').trim();
  const saludo=(document.getElementById('voz-saludo')?.value||'').trim();
+ const ciudad=(document.getElementById('voz-ciudad')?.value||'').trim();
+ const puntos=(document.getElementById('voz-puntos')?.value||'').trim();
  const url=enlaceEstado();
- const texto=(para?('Te mando esta dedicatoria y te invito a escuchar Noticias con Nena de '+nombreEstado()+', '+para+'. '):'Te invito a escuchar Noticias con Nena de '+nombreEstado()+'. ')+(saludo?('Te van a saludar mencionando '+saludo+'. '):'Te pueden saludar mencionando tu nombre, pueblo, municipio o colonia. ')+'Abre este acceso directo y toca SÍ para instalar la grabadora de '+nombreEstado()+' en tu teléfono o computadora. Podrás escuchar, mandar tu mensaje pidiendo cómo se ve tu pueblo o municipio y compartirla con tu familia:';
- const datos={title:'Noticias con Nena — Grabadora',text:texto,url};
- if(navigator.share){try{await navigator.share(datos);if(window.contarGrabadora)contarGrabadora('invitar-ser-querido:'+slugEstado())}catch(e){}}
- else{await navigator.clipboard.writeText(texto+' '+url);alert('Invitación copiada. Péguela en WhatsApp o donde quiera enviarla.')}
+ const texto=(para?('Te mando esta dedicatoria, '+para+'. '):'')+'Te invito a escuchar Noticias con Nena de '+nombreEstado()+(ciudad?(' desde '+ciudad):'')+'. Toca el enlace y luego SÍ, INSTALAR; después ESCUCHAR. '+(puntos?('Pedí una imagen personalizada hacia '+puntos+'. '):'Puedes pedir tu imagen personalizada desde tu ciudad hacia los cerros, volcanes, puerto o lugares que quieras ver. ')+(saludo?('Te van a saludar mencionando '+saludo+'. '):'Te pueden saludar por tu nombre, pueblo, municipio o colonia. ')+'Yo te enseño: toca PEDIR MI IMAGEN, di tu ciudad y los puntos que quieres ver, y luego compártela con tu familia. Así cada quien se vuelve apóstol de AImoszar. Mi código de apóstol: '+codigoApostol()+'. Enlace de '+nombreEstado()+(ciudad?(' / '+ciudad):'')+':';
+ const datos={title:'Noticias con Nena — Grabadora de '+nombreEstado(),text:texto,url};
+ if(navigator.share){try{await navigator.share(datos);if(window.contarGrabadora)contarGrabadora('apostol-invitar:'+slugEstado())}catch(e){}}
+ else{await navigator.clipboard.writeText(texto+' '+url);alert('Invitación de apóstol copiada. Péguela en WhatsApp o donde quiera enviarla.')}
 }
 async function shareApp(){const d={title:'Noticias con Nena — Grabadora de '+nombreEstado(),text:'Escucha Noticias con Nena de '+nombreEstado()+' en la grabadora retro. Toca SÍ para instalarla, manda tu mensaje y saludo para tu familia. Se actualiza 8:11 am y pm:',url:enlaceEstado()};if(navigator.share){try{await navigator.share(d)}catch(e){}}else{await navigator.clipboard.writeText(d.text+' '+d.url);alert('Enlace copiado')}}
 let deferred=null;
@@ -170,16 +181,27 @@ async function shareRec(){
  if(navigator.canShare&&navigator.canShare({files:[file]})){try{await navigator.share({files:[file],title:'Mi mensaje de voz — Noticias con Nena',text:'Te comparto mi mensaje de voz desde la grabadora de Noticias con Nena'})}catch(e){}}
  else{const a2=document.createElement('a');a2.href=recUrl;a2.download=file.name;a2.click();alert('Mensaje descargado; compártelo desde tus archivos')}
 }
+function datosSolicitud(){const g=id=>(document.getElementById(id)?.value||'').trim();return{nombre:g('voz-nombre'),ciudad:g('voz-ciudad'),puntos:g('voz-puntos'),imagen:g('voz-imagen'),dedicatoria:g('voz-dedicatoria'),saludo:g('voz-saludo'),apostol:codigoApostol(),apostol_origen:localStorage.getItem('nena-apostol-origen')||''}}
+function registrarSolicitud(tipo,codigo){const d=datosSolicitud();const payload=tipo+'|'+codigo+'|estado='+slugEstado()+'|ciudad_origen='+d.ciudad+'|puntos_destino='+d.puntos+'|imagen='+d.imagen+'|dedicatoria='+d.dedicatoria+'|saludo='+d.saludo+'|nombre='+d.nombre+'|apostol='+d.apostol+'|apostol_origen='+d.apostol_origen+'|consentimiento=si';try{const datos=new URLSearchParams();datos.set('entry.559993514',payload.slice(0,1800));datos.set('fvv','1');datos.set('draftResponse','[]');datos.set('pageHistory','0');fetch('https://docs.google.com/forms/d/e/1FAIpQLSdMuhqLz1BSJXfJekvDXXKdfQBCPvlpNNeHfP76W_Zk21ckwQ/formResponse',{method:'POST',mode:'no-cors',keepalive:true,headers:{'Content-Type':'application/x-www-form-urlencoded'},body:datos.toString()}).catch(()=>{})}catch(e){}return payload}
+async function enviarSolicitudImagen(){
+ const st=document.getElementById('rec-status');const d=datosSolicitud();
+ if(!document.getElementById('voz-consentimiento').checked){st.textContent='Marque su autorización para registrar su solicitud de imagen y saludo.';return}
+ if(!d.ciudad||!d.puntos){st.textContent='Escriba su ciudad de origen y los puntos que quiere ver. Ejemplo: Córdoba hacia puerto de Veracruz, Pico de Orizaba y Cofre de Perote.';return}
+ const codigo='IMG-'+new Date().toISOString().replace(/[-:T.Z]/g,'').slice(0,14)+'-'+Math.random().toString(36).slice(2,7).toUpperCase();
+ registrarSolicitud('solicitud-imagen',codigo);
+ if(window.contarGrabadora)contarGrabadora('solicitud-imagen:'+slugEstado());
+ st.innerHTML='✅ Solicitud registrada con código <b>'+codigo+'</b>: desde <b>'+d.ciudad+'</b> hacia <b>'+d.puntos+'</b>'+(d.dedicatoria?(', dedicatoria '+d.dedicatoria):'')+(d.saludo?('. Saludo: '+d.saludo):'')+'. Ahora toque <b>INVITAR COMO APÓSTOL</b> y mándesela a su mamá, papá, tía o ser querido enseñándole a tocar SÍ, ESCUCHAR y PEDIR MI IMAGEN.';
+}
 async function enviarVozAgencia(){
  if(!recBlob)return;
  const st=document.getElementById('rec-status');
  if(!document.getElementById('voz-consentimiento').checked){st.textContent='Marque su autorización para enviar el audio a Agencia moszar.';return}
  const codigo='VOZ-'+new Date().toISOString().replace(/[-:T.Z]/g,'').slice(0,14)+'-'+Math.random().toString(36).slice(2,7).toUpperCase();
  const limpio=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-zA-Z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,40);
- const nombre=limpio(document.getElementById('voz-nombre').value.trim()),ciudad=limpio(document.getElementById('voz-ciudad').value.trim()),imagen=limpio(document.getElementById('voz-imagen').value.trim()),ded=limpio(document.getElementById('voz-dedicatoria').value.trim()),saludo=limpio(document.getElementById('voz-saludo').value.trim());
- try{const datos=new URLSearchParams();datos.set('entry.559993514','buzon-voz|'+codigo+'|estado='+slugEstado()+'|consentimiento=si|destino=dropbox');datos.set('fvv','1');datos.set('draftResponse','[]');datos.set('pageHistory','0');fetch('https://docs.google.com/forms/d/e/1FAIpQLSdMuhqLz1BSJXfJekvDXXKdfQBCPvlpNNeHfP76W_Zk21ckwQ/formResponse',{method:'POST',mode:'no-cors',keepalive:true,headers:{'Content-Type':'application/x-www-form-urlencoded'},body:datos.toString()}).catch(()=>{})}catch(e){}
+ const nombre=limpio(document.getElementById('voz-nombre').value.trim()),ciudad=limpio(document.getElementById('voz-ciudad').value.trim()),puntos=limpio(document.getElementById('voz-puntos').value.trim()),imagen=limpio(document.getElementById('voz-imagen').value.trim()),ded=limpio(document.getElementById('voz-dedicatoria').value.trim()),saludo=limpio(document.getElementById('voz-saludo').value.trim());
+ registrarSolicitud('buzon-voz',codigo);
  const ext=recBlob.type.includes('mp4')?'m4a':'webm';
- const archivo=[codigo,slugEstado(),nombre,ciudad,imagen,ded,saludo].filter(Boolean).join('_')+'.'+ext;
+ const archivo=[codigo,slugEstado(),ciudad,puntos,imagen,ded,saludo,codigoApostol()].filter(Boolean).join('_')+'.'+ext;
  const buzon=window.open('https://www.dropbox.com/request/rgtcb6bpzv5chkrq96xm','_blank');
  const a2=document.createElement('a');a2.href=recUrl;a2.download=archivo;a2.click();
  st.innerHTML='Su audio se descargó como <b>'+archivo+'</b> y se abrió el buzón privado de Agencia moszar. En Dropbox toque <b>Añadir archivos</b>, elija ese audio recién descargado y toque <b>Enviar</b>. Sin correo y sin adjuntar a mano. Código: '+codigo;
@@ -204,7 +226,7 @@ async function cargarBoletines(){
  lista.hidden=colaBoletines.length===0;
  document.getElementById('boletines-estado').textContent=colaBoletines.length?('Hay '+colaBoletines.length+' boletín(es) desde la última edición. Toque BOLETINES para escucharlos en orden.'):'Sin boletines nuevos desde la última edición.';
 }
-cargarBoletines();setInterval(cargarBoletines,300000);
+codigoApostol();cargarBoletines();setInterval(cargarBoletines,300000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)cargarBoletines()});
 async function bolUrl(b){if(b._url)return b._url;const r=await fetch(b.archivo);const t=await r.text();const bin=atob(t.trim());const bytes=new Uint8Array(bin.length);for(let j=0;j<bin.length;j++)bytes[j]=bin.charCodeAt(j);b._url=URL.createObjectURL(new Blob([bytes],{type:'audio/mpeg'}));return b._url}
 async function toggleBoletines(){
