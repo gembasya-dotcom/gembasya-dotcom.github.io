@@ -2,6 +2,18 @@
   'use strict';
   const params = new URLSearchParams(location.search);
   const compartido = params.get('instalar') === '1' || params.get('compartido') === '1';
+  function estadoActual() {
+    const sel = document.getElementById('estado');
+    const m = sel && sel.value.match(/^seg:([^:]+):/);
+    return m ? m[1] : (params.get('estado') || localStorage.getItem('nena-estado-grabadora') || 'nayarit');
+  }
+  function nombreActual() {
+    const el = document.getElementById('estado-nombre');
+    return el ? el.textContent : 'tu estado';
+  }
+  function enlaceActual() {
+    return new URL('grabadora.html?estado=' + estadoActual() + '&instalar=1&compartido=1&dedicatoria=1&invitado=1', location.href).href;
+  }
   const instalada = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
   let promptInstalacion = null;
 
@@ -20,7 +32,7 @@
     if (!caja) return;
     const titulo = document.getElementById('act-titulo');
     if (compartido && titulo) {
-      titulo.textContent = params.get('dedicatoria') === '1' ? 'Le dedicaron una imagen. ¿Quiere instalar la grabadora?' : '¿Quiere instalar Noticias con Nena y recibir actualizaciones diarias?';
+      titulo.textContent = params.get('dedicatoria') === '1' ? 'Le dedicaron una imagen de ' + nombreActual() + '. ¿Quiere instalar su grabadora?' : '¿Quiere instalar Noticias con Nena de ' + nombreActual() + ' y recibir actualizaciones diarias?';
     }
     caja.hidden = false;
   }
@@ -78,10 +90,10 @@
   };
 
   window.shareApp = async function () {
-    const url = new URL('grabadora.html?instalar=1&compartido=1&dedicatoria=1&invitado=1', location.href).href;
+    const url = enlaceActual();
     const datos = {
-      title: 'Noticias con Nena — Grabadora',
-      text: 'Te invito a escuchar Noticias con Nena. Abre este acceso directo y toca SÍ para instalar la grabadora en tu equipo. Podrás escuchar y mandar tu mensaje con la imagen que te gustaría y su dedicatoria:',
+      title: 'Noticias con Nena — Grabadora de ' + nombreActual(),
+      text: 'Te invito a escuchar Noticias con Nena de ' + nombreActual() + '. Abre este acceso directo y toca SÍ para instalar la grabadora en tu teléfono o computadora. Podrás escuchar, mandar tu mensaje pidiendo cómo se ve tu pueblo o municipio, pedir un saludo con tu nombre y compartirla con tu familia:',
       url
     };
     if (navigator.share) {
@@ -108,7 +120,7 @@
         icon: 'icon-192.png',
         badge: 'icon-192.png',
         tag: 'nena-' + version,
-        data: { url: 'grabadora.html?instalar=1&compartido=1&dedicatoria=1&invitado=1' }
+        data: { url: 'grabadora.html?estado=' + estadoActual() + '&instalar=1&compartido=1&dedicatoria=1&invitado=1' }
       })).catch(() => {});
     }
     const audio = document.getElementById('a');
@@ -171,8 +183,11 @@
   }
   const p = new URLSearchParams(location.search);
   const inst = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
-  if (p.get('compartido') === '1') contar('recibida');
-  contar(inst ? 'abierta-instalada' : 'abierta');
-  addEventListener('appinstalled', () => contar('instalada'));
+  const sel = document.getElementById('estado');
+  const m = sel && sel.value.match(/^seg:([^:]+):/);
+  const estado = m ? m[1] : (p.get('estado') || localStorage.getItem('nena-estado-grabadora') || 'nayarit');
+  if (p.get('compartido') === '1') contar('recibida:' + estado);
+  contar((inst ? 'abierta-instalada:' : 'abierta:') + estado);
+  addEventListener('appinstalled', () => contar('instalada:' + estado));
   window.contarGrabadora = contar;
 })();

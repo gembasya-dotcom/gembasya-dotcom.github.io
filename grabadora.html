@@ -33,7 +33,7 @@ input{width:94%}a{color:#0645ad;font-size:20px}
 .acceso-directo{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}.acceso-directo button{font-size:25px;font-weight:bold;padding:18px 8px;margin:0}.acceso-directo .si{background:#25d366}.acceso-directo .escuchar{background:#e91e63;color:#fff}.acceso-directo .dedicar{background:#ff6f00;color:#fff}.acceso-directo .invitar{background:#2196f3;color:#fff}.pasos{font-size:21px;font-weight:bold;background:#fff;border:3px solid #111;border-radius:14px;padding:10px;margin:8px 0}
 </style></head><body><div class="boom" id="boom">
 <h1>📻 NOTICIAS CON NENA</h1><p class="sub" id="edicion">Grabadora retro · edición más reciente</p>
-<div class="pasos">1) Toque <b>SÍ, INSTALAR</b> · 2) Escuche · 3) Grabe la imagen que le gustaría con dedicatoria para su ser querido · 4) Invítelo y, al aceptar Sí, la grabadora se instala en su equipo.</div>
+<div class="pasos">Esta es la grabadora de <b id="estado-nombre">Nayarit</b>. 1) Toque <b>SÍ, INSTALAR</b> en su teléfono o computadora · 2) Escuche su estado · 3) Mande un mensaje pidiendo cómo se ve su pueblo o municipio, con dedicatoria y saludo para su mamá, papá, tía o ser querido · 4) Invítelo: al aceptar Sí, la grabadora de este estado se instala en su equipo y podrá compartirla. Así crece la familia.</div>
 <div class="acceso-directo">
 <button class="si" onclick="aceptarActualizaciones()">✅ SÍ, INSTALAR</button>
 <button class="escuchar" onclick="document.getElementById('play').scrollIntoView({behavior:'smooth',block:'center'});toggle()">▶ ESCUCHAR</button>
@@ -65,14 +65,15 @@ input{width:94%}a{color:#0645ad;font-size:20px}
 <audio id="boletines-audio" preload="none" controls style="width:94%;display:none"></audio>
 </div>
 <div id="dedicatoria"><button id="rec" onclick="toggleRec()">●<br>GRABAR</button>
-<p id="rec-status" style="font-weight:bold">Diga qué imagen le gustaría, desde qué ciudad y para quién es la dedicatoria. Llega al buzón de Agencia moszar; no se publica sin su consentimiento.</p>
+<p id="rec-status" style="font-weight:bold">Diga cómo se ve su pueblo o municipio, qué imagen le gustaría y a quién quiere saludar por su nombre, pueblo, municipio o colonia. Llega al buzón de Agencia moszar; no se publica sin su consentimiento.</p>
 <audio id="rec-audio" controls style="width:94%;display:none"></audio><br>
 <div id="buzon-campos" style="text-align:left;font-size:21px;font-weight:bold;background:#fff;border:3px solid #111;border-radius:14px;padding:12px;margin:8px 4px">
 <label>Nombre (opcional)<br><input id="voz-nombre" maxlength="60" autocomplete="name"></label><br>
-<label>Ciudad (opcional)<br><input id="voz-ciudad" maxlength="60"></label><br>
-<label>Imagen o video que le gustaría (opcional)<br><input id="voz-imagen" maxlength="180" placeholder="Ejemplo: el cerro de mi ciudad al amanecer"></label><br>
-<label>Dedicatoria para su ser querido: nombre (opcional)<br><input id="voz-dedicatoria" maxlength="180" placeholder="Ejemplo: para mi mamá María"></label><br>
-<label><input id="voz-consentimiento" type="checkbox" style="width:28px;height:28px"> Autorizo a Agencia moszar a escuchar mi audio y usarlo para responder y, si lo decide, publicar la imagen o video solicitado. No incluya datos sensibles.</label>
+<label>Su pueblo, municipio, ciudad o colonia (opcional)<br><input id="voz-ciudad" maxlength="80" placeholder="Ejemplo: mi pueblo, municipio o colonia"></label><br>
+<label>¿Cómo se ve su pueblo o municipio? Imagen o video que le gustaría (opcional)<br><input id="voz-imagen" maxlength="180" placeholder="Ejemplo: la plaza y el cerro de mi pueblo al amanecer"></label><br>
+<label>Dedicatoria para su mamá, papá, tía o ser querido (opcional)<br><input id="voz-dedicatoria" maxlength="180" placeholder="Ejemplo: para mi mamá María"></label><br>
+<label>¿A quién saludamos? Nombre, pueblo, municipio o colonia (opcional)<br><input id="voz-saludo" maxlength="180" placeholder="Ejemplo: saludos a María, en su pueblo o colonia"></label><br>
+<label><input id="voz-consentimiento" type="checkbox" style="width:28px;height:28px"> Autorizo a Agencia moszar a escuchar mi audio y usarlo para responder y, si lo decide, publicar la imagen o video solicitado y mencionar el saludo que pedí. No incluya datos sensibles.</label>
 </div>
 <button id="rec-send" onclick="enviarVozAgencia()" hidden style="background:#0b8043;color:#fff;font-size:30px">📩 ENVIAR A AGENCIA MOSZAR</button><br>
 <button id="rec-share" onclick="shareRec()" hidden>📤 COMPARTIR MI VOZ</button></div>
@@ -90,14 +91,20 @@ input{width:94%}a{color:#0645ad;font-size:20px}
 </div></div>
 <script>
 const a=document.getElementById('a'),sel=document.getElementById('estado'),play=document.getElementById('play'),boom=document.getElementById('boom');
+const NOMBRES_ESTADO={'aguascalientes':'Aguascalientes','baja-california':'Baja California','baja-california-sur':'Baja California Sur','campeche':'Campeche','coahuila':'Coahuila','colima':'Colima','chiapas':'Chiapas','chihuahua':'Chihuahua','ciudad-de-mexico':'Ciudad de México','durango':'Durango','guanajuato':'Guanajuato','guerrero':'Guerrero','hidalgo':'Hidalgo','jalisco':'Jalisco','estado-de-mexico':'Estado de México','michoacan':'Michoacán','morelos':'Morelos','nayarit':'Nayarit','nuevo-leon':'Nuevo León','oaxaca':'Oaxaca','puebla':'Puebla','queretaro':'Querétaro','quintana-roo':'Quintana Roo','san-luis-potosi':'San Luis Potosí','sinaloa':'Sinaloa','sonora':'Sonora','tabasco':'Tabasco','tamaulipas':'Tamaulipas','tlaxcala':'Tlaxcala','veracruz':'Veracruz','yucatan':'Yucatán','zacatecas':'Zacatecas'};
+function slugEstado(){const m=sel.value.match(/^seg:([^:]+):/);return m?m[1]:'nayarit'}
+function nombreEstado(){return NOMBRES_ESTADO[slugEstado()]||sel.options[sel.selectedIndex].text}
+function enlaceEstado(){return new URL('grabadora.html?estado='+slugEstado()+'&instalar=1&compartido=1&dedicatoria=1&invitado=1',location.href).href}
+function pintarEstado(){const n=nombreEstado();document.title='Noticias con Nena — Grabadora de '+n;document.getElementById('edicion').textContent='Grabadora retro de '+n+' · edición más reciente';document.getElementById('estado-nombre').textContent=n;document.getElementById('cassette-name').textContent=n}
+(function elegirEstado(){const q=new URLSearchParams(location.search);const pedido=q.get('estado')||localStorage.getItem('nena-estado-grabadora')||'nayarit';const op=[...sel.options].find(o=>o.value.startsWith('seg:'+pedido+':'));if(op){sel.value=op.value;localStorage.setItem('nena-estado-grabadora',pedido);q.set('estado',pedido);history.replaceState(null,'',location.pathname+'?'+q.toString())}pintarEstado()})();
 let segName=null,segN=0,segIdx=0,segTotal=0,segCache={};
 async function segUrl(i){if(segCache[i])return segCache[i];const r=await fetch('audio-seg/'+segName+'-'+String(i).padStart(2,'0')+'.txt');if(!r.ok)throw new Error('segmento '+r.status);const t=await r.text();const bin=atob(t.trim());const bytes=new Uint8Array(bin.length);for(let j=0;j<bin.length;j++)bytes[j]=bin.charCodeAt(j);segCache[i]=URL.createObjectURL(new Blob([bytes],{type:'audio/mpeg'}));return segCache[i]}
 async function cargarSegmento(i,playIt){segIdx=i;a.src=await segUrl(i);document.getElementById('directo').href=a.src;a.load();if(playIt)await a.play();if(i+1<segN)segUrl(i+1)}
-async function cargarAudio(){a.pause();boom.classList.remove('playing');play.textContent='▶ ESCUCHAR';document.getElementById('cassette-name').textContent=sel.options[sel.selectedIndex].text;document.getElementById('time').textContent='0:00 / 0:00';document.getElementById('bar').value=0;document.getElementById('tapefill').style.width='0%';document.getElementById('estado-audio').textContent='Cargando '+sel.options[sel.selectedIndex].text+'…';
+async function cargarAudio(){a.pause();boom.classList.remove('playing');play.textContent='▶ ESCUCHAR';document.getElementById('cassette-name').textContent=nombreEstado();document.getElementById('time').textContent='0:00 / 0:00';document.getElementById('bar').value=0;document.getElementById('tapefill').style.width='0%';document.getElementById('estado-audio').textContent='Cargando '+sel.options[sel.selectedIndex].text+'…';
  if(sel.value.startsWith('seg:')){const[,name,n,total]=sel.value.split(':');segName=name;segN=+n;segTotal=+total;segCache={};document.getElementById('estado-audio').textContent='Cargando cassette…';await cargarSegmento(0,false);
  }else{segName=null;segN=0;segTotal=0;a.src=sel.value;document.getElementById('directo').href=sel.value;a.load()}}
 cargarAudio();
-sel.onchange=()=>{cargarAudio();play.textContent='▶ ESCUCHAR';boom.classList.remove('playing')};
+sel.onchange=()=>{localStorage.setItem('nena-estado-grabadora',slugEstado());const q=new URLSearchParams(location.search);q.set('estado',slugEstado());history.replaceState(null,'',location.pathname+'?'+q.toString());pintarEstado();cargarAudio();play.textContent='▶ ESCUCHAR';boom.classList.remove('playing')};
 a.addEventListener('loadedmetadata',()=>{document.getElementById('estado-audio').textContent='Listo: '+sel.options[sel.selectedIndex].text+' · '+fmt(segName?segTotal:a.duration);actualizar()});
 a.addEventListener('ended',async()=>{if(segName&&segIdx+1<segN){await cargarSegmento(segIdx+1,true)}});
 a.addEventListener('playing',()=>{boom.classList.add('playing');play.textContent='⏸ PAUSA';document.getElementById('estado-audio').textContent='▶ Sonando: '+sel.options[sel.selectedIndex].text});
@@ -115,13 +122,14 @@ async function jump(v){if(segName){let t=segTotal*v/100,i=Math.min(segN-1,Math.f
 function irADedicatoria(){document.getElementById('buzon-campos').hidden=false;document.getElementById('dedicatoria').scrollIntoView({behavior:'smooth',block:'center'});document.getElementById('rec-status').textContent='Toque el botón rojo GRABAR y diga qué imagen le gustaría y para quién es la dedicatoria.'}
 async function invitarSerQuerido(){
  const para=(document.getElementById('voz-dedicatoria')?.value||'').trim();
- const url=new URL('grabadora.html?instalar=1&compartido=1&dedicatoria=1&invitado=1',location.href).href;
- const texto=(para?('Te dedico una imagen y te invito a escuchar Noticias con Nena, '+para+'. '):'Te invito a escuchar Noticias con Nena. ')+'Abre este acceso directo y toca SÍ para instalar la grabadora en tu equipo. Podrás escuchar y mandar tu mensaje con la imagen que te gustaría y su dedicatoria:';
+ const saludo=(document.getElementById('voz-saludo')?.value||'').trim();
+ const url=enlaceEstado();
+ const texto=(para?('Te mando esta dedicatoria y te invito a escuchar Noticias con Nena de '+nombreEstado()+', '+para+'. '):'Te invito a escuchar Noticias con Nena de '+nombreEstado()+'. ')+(saludo?('Te van a saludar mencionando '+saludo+'. '):'Te pueden saludar mencionando tu nombre, pueblo, municipio o colonia. ')+'Abre este acceso directo y toca SÍ para instalar la grabadora de '+nombreEstado()+' en tu teléfono o computadora. Podrás escuchar, mandar tu mensaje pidiendo cómo se ve tu pueblo o municipio y compartirla con tu familia:';
  const datos={title:'Noticias con Nena — Grabadora',text:texto,url};
- if(navigator.share){try{await navigator.share(datos);if(window.contarGrabadora)contarGrabadora('invitar-ser-querido')}catch(e){}}
+ if(navigator.share){try{await navigator.share(datos);if(window.contarGrabadora)contarGrabadora('invitar-ser-querido:'+slugEstado())}catch(e){}}
  else{await navigator.clipboard.writeText(texto+' '+url);alert('Invitación copiada. Péguela en WhatsApp o donde quiera enviarla.')}
 }
-async function shareApp(){const d={title:'Noticias con Nena — Grabadora',text:'Escucha Noticias con Nena en la grabadora retro. Se actualiza 8:11 am y pm:',url:location.href.split('?')[0]};if(navigator.share){try{await navigator.share(d)}catch(e){}}else{await navigator.clipboard.writeText(d.text+' '+d.url);alert('Enlace copiado')}}
+async function shareApp(){const d={title:'Noticias con Nena — Grabadora de '+nombreEstado(),text:'Escucha Noticias con Nena de '+nombreEstado()+' en la grabadora retro. Toca SÍ para instalarla, manda tu mensaje y saludo para tu familia. Se actualiza 8:11 am y pm:',url:enlaceEstado()};if(navigator.share){try{await navigator.share(d)}catch(e){}}else{await navigator.clipboard.writeText(d.text+' '+d.url);alert('Enlace copiado')}}
 let deferred=null;
 const instalada=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
 function mostrarPreguntaActualizaciones(){if(!instalada&&!localStorage.getItem('nena-actualizaciones'))document.getElementById('actualizaciones').hidden=false}
@@ -168,10 +176,10 @@ async function enviarVozAgencia(){
  if(!document.getElementById('voz-consentimiento').checked){st.textContent='Marque su autorización para enviar el audio a Agencia moszar.';return}
  const codigo='VOZ-'+new Date().toISOString().replace(/[-:T.Z]/g,'').slice(0,14)+'-'+Math.random().toString(36).slice(2,7).toUpperCase();
  const limpio=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-zA-Z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,40);
- const nombre=limpio(document.getElementById('voz-nombre').value.trim()),ciudad=limpio(document.getElementById('voz-ciudad').value.trim()),imagen=limpio(document.getElementById('voz-imagen').value.trim()),ded=limpio(document.getElementById('voz-dedicatoria').value.trim());
- try{const datos=new URLSearchParams();datos.set('entry.559993514','buzon-voz|'+codigo+'|consentimiento=si|destino=dropbox');datos.set('fvv','1');datos.set('draftResponse','[]');datos.set('pageHistory','0');fetch('https://docs.google.com/forms/d/e/1FAIpQLSdMuhqLz1BSJXfJekvDXXKdfQBCPvlpNNeHfP76W_Zk21ckwQ/formResponse',{method:'POST',mode:'no-cors',keepalive:true,headers:{'Content-Type':'application/x-www-form-urlencoded'},body:datos.toString()}).catch(()=>{})}catch(e){}
+ const nombre=limpio(document.getElementById('voz-nombre').value.trim()),ciudad=limpio(document.getElementById('voz-ciudad').value.trim()),imagen=limpio(document.getElementById('voz-imagen').value.trim()),ded=limpio(document.getElementById('voz-dedicatoria').value.trim()),saludo=limpio(document.getElementById('voz-saludo').value.trim());
+ try{const datos=new URLSearchParams();datos.set('entry.559993514','buzon-voz|'+codigo+'|estado='+slugEstado()+'|consentimiento=si|destino=dropbox');datos.set('fvv','1');datos.set('draftResponse','[]');datos.set('pageHistory','0');fetch('https://docs.google.com/forms/d/e/1FAIpQLSdMuhqLz1BSJXfJekvDXXKdfQBCPvlpNNeHfP76W_Zk21ckwQ/formResponse',{method:'POST',mode:'no-cors',keepalive:true,headers:{'Content-Type':'application/x-www-form-urlencoded'},body:datos.toString()}).catch(()=>{})}catch(e){}
  const ext=recBlob.type.includes('mp4')?'m4a':'webm';
- const archivo=[codigo,nombre,ciudad,imagen,ded].filter(Boolean).join('_')+'.'+ext;
+ const archivo=[codigo,slugEstado(),nombre,ciudad,imagen,ded,saludo].filter(Boolean).join('_')+'.'+ext;
  const buzon=window.open('https://www.dropbox.com/request/rgtcb6bpzv5chkrq96xm','_blank');
  const a2=document.createElement('a');a2.href=recUrl;a2.download=archivo;a2.click();
  st.innerHTML='Su audio se descargó como <b>'+archivo+'</b> y se abrió el buzón privado de Agencia moszar. En Dropbox toque <b>Añadir archivos</b>, elija ese audio recién descargado y toque <b>Enviar</b>. Sin correo y sin adjuntar a mano. Código: '+codigo;
@@ -205,7 +213,7 @@ async function toggleBoletines(){
  a.pause();
  if(!ba.src||bolIdx>=colaBoletines.length){bolIdx=0;ba.src=await bolUrl(colaBoletines[0])}
  ba.style.display='block';
- try{await ba.play();if(window.contarGrabadora)contarGrabadora('boletines-play')}catch(e){document.getElementById('boletines-estado').textContent='Toque otra vez BOLETINES para escuchar.'}
+ try{await ba.play();if(window.contarGrabadora)contarGrabadora('boletines-play:'+slugEstado())}catch(e){document.getElementById('boletines-estado').textContent='Toque otra vez BOLETINES para escuchar.'}
 }
 ba.addEventListener('playing',()=>{boom.classList.add('playing');document.getElementById('boletines-btn').innerHTML='🔔 ⏸ BOLETINES ('+colaBoletines.length+')';const b=colaBoletines[bolIdx];if(b)document.getElementById('boletines-estado').textContent='▶ Boletín '+(bolIdx+1)+' de '+colaBoletines.length+': '+b.titulo});
 ba.addEventListener('pause',()=>{boom.classList.remove('playing');document.getElementById('boletines-btn').innerHTML='🔔 ▶ BOLETINES ('+colaBoletines.length+')'});
