@@ -57,8 +57,15 @@ input{width:94%}a{color:#0645ad;font-size:20px}
 <audio id="boletines-audio" preload="none" controls style="width:94%;display:none"></audio>
 </div>
 <div><button id="rec" onclick="toggleRec()">●<br>GRABAR</button>
-<p id="rec-status" style="font-weight:bold">Graba tu mensaje de voz y compártelo</p>
+<p id="rec-status" style="font-weight:bold">Graba tu mensaje para Agencia moszar. Llega al buzón de la agencia; no se publica sin tu consentimiento.</p>
 <audio id="rec-audio" controls style="width:94%;display:none"></audio><br>
+<div id="buzon-campos" hidden style="text-align:left;font-size:21px;font-weight:bold;background:#fff;border:3px solid #111;border-radius:14px;padding:12px;margin:8px 4px">
+<label>Nombre (opcional)<br><input id="voz-nombre" maxlength="60" autocomplete="name"></label><br>
+<label>Ciudad (opcional)<br><input id="voz-ciudad" maxlength="60"></label><br>
+<label>Dedicatoria o imagen/video que propone (opcional)<br><input id="voz-dedicatoria" maxlength="180"></label><br>
+<label><input id="voz-consentimiento" type="checkbox" style="width:28px;height:28px"> Autorizo a Agencia moszar a escuchar mi audio y usarlo para responder y, si lo decide, publicar la imagen o video solicitado. No incluya datos sensibles.</label>
+</div>
+<button id="rec-send" onclick="enviarVozAgencia()" hidden style="background:#0b8043;color:#fff;font-size:30px">📩 ENVIAR A AGENCIA MOSZAR</button><br>
 <button id="rec-share" onclick="shareRec()" hidden>📤 COMPARTIR MI VOZ</button></div>
 <button id="share" onclick="shareApp()">📤 COMPARTIR</button>
 <button id="install" onclick="installApp()" hidden>⬇ INSTALAR APP</button>
@@ -126,7 +133,7 @@ async function toggleRec(){
   mr.ondataavailable=e=>chunks.push(e.data);
   mr.onstop=()=>{stream.getTracks().forEach(t=>t.stop());recBlob=new Blob(chunks,{type:mr.mimeType||'audio/webm'});recUrl=URL.createObjectURL(recBlob);
    const ra=document.getElementById('rec-audio');ra.src=recUrl;ra.style.display='block';
-   document.getElementById('rec-share').hidden=false;btn.classList.remove('recording');btn.innerHTML='●<br>GRABAR';st.textContent='Mensaje grabado. Escúchalo y compártelo.'};
+   document.getElementById('rec-share').hidden=false;document.getElementById('rec-send').hidden=false;document.getElementById('buzon-campos').hidden=false;btn.classList.remove('recording');btn.innerHTML='●<br>GRABAR';st.textContent='Mensaje grabado. Escúchalo, llene solo lo que quiera y toque ENVIAR A AGENCIA MOSZAR.'};
   mr.start();btn.classList.add('recording');btn.innerHTML='■<br>ALTO';st.textContent='● Grabando… toca ALTO para terminar';
  }catch(e){st.textContent='Permite el micrófono en tu navegador para grabar.'}
 }
@@ -136,6 +143,20 @@ async function shareRec(){
  const file=new File([recBlob],'mensaje-voz-noticias-con-nena.'+ext,{type:recBlob.type});
  if(navigator.canShare&&navigator.canShare({files:[file]})){try{await navigator.share({files:[file],title:'Mi mensaje de voz — Noticias con Nena',text:'Te comparto mi mensaje de voz desde la grabadora de Noticias con Nena'})}catch(e){}}
  else{const a2=document.createElement('a');a2.href=recUrl;a2.download=file.name;a2.click();alert('Mensaje descargado; compártelo desde tus archivos')}
+}
+async function enviarVozAgencia(){
+ if(!recBlob)return;
+ const st=document.getElementById('rec-status');
+ if(!document.getElementById('voz-consentimiento').checked){st.textContent='Marque su autorización para enviar el audio a Agencia moszar.';return}
+ const codigo='VOZ-'+new Date().toISOString().replace(/[-:T.Z]/g,'').slice(0,14)+'-'+Math.random().toString(36).slice(2,7).toUpperCase();
+ const nombre=document.getElementById('voz-nombre').value.trim(),ciudad=document.getElementById('voz-ciudad').value.trim(),ded=document.getElementById('voz-dedicatoria').value.trim();
+ try{const datos=new URLSearchParams();datos.set('entry.559993514','buzon-voz|'+codigo+'|consentimiento=si');datos.set('fvv','1');datos.set('draftResponse','[]');datos.set('pageHistory','0');fetch('https://docs.google.com/forms/d/e/1FAIpQLSdMuhqLz1BSJXfJekvDXXKdfQBCPvlpNNeHfP76W_Zk21ckwQ/formResponse',{method:'POST',mode:'no-cors',keepalive:true,headers:{'Content-Type':'application/x-www-form-urlencoded'},body:datos.toString()}).catch(()=>{})}catch(e){}
+ const ext=recBlob.type.includes('mp4')?'m4a':'webm';
+ const a2=document.createElement('a');a2.href=recUrl;a2.download=codigo+'.'+ext;a2.click();
+ const asunto='Buzón de voz grabadora '+codigo;
+ const cuerpo='Código del audio: '+codigo+'\nNombre (opcional): '+nombre+'\nCiudad (opcional): '+ciudad+'\nDedicatoria o propuesta (opcional): '+ded+'\nConsentimiento: Sí, autorizo a Agencia moszar a escuchar mi audio y usarlo para responder y, si lo decide, publicar la imagen o video solicitado.\n\nAdjunto el archivo de audio descargado: '+codigo+'.'+ext;
+ st.textContent='Aviso registrado con código '+codigo+'. Se descargó su audio y se abre el correo de Agencia moszar: adjunte ese archivo y toque Enviar.';
+ setTimeout(()=>{location.href='mailto:aimoszar@gmail.com?subject='+encodeURIComponent(asunto)+'&body='+encodeURIComponent(cuerpo)},700);
 }
 /* Boletines (orden Manuel 18 dic 2026 22:26): cola desde la última edición
    8:11; se acumulan; al actualizar la edición la cola se borra (manifiesto
