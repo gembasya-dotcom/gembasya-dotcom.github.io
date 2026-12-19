@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Escucha Diaria AImoszar — medios, redes y reputación</title>
+<style>body{font-family:system-ui,Arial;margin:0;background:#f4f6f8;color:#14202b}header{background:#0b2a4a;color:#fff;padding:22px}main{max-width:980px;margin:auto;padding:16px}.card{background:#fff;border-radius:14px;padding:18px;margin:14px 0;box-shadow:0 2px 8px #0002}select,input,textarea{width:100%;padding:12px;margin:6px 0;border:1px solid #bbb;border-radius:10px;font-size:16px}.btn{display:block;background:#0b6e4f;color:#fff;text-align:center;padding:14px;border-radius:12px;text-decoration:none;font-weight:700;border:0;width:100%;font-size:17px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}.sem{font-size:42px}.warn{background:#fff3cd;padding:12px;border-radius:10px}table{width:100%;border-collapse:collapse}td,th{border-bottom:1px solid #ddd;padding:8px;text-align:left}@media print{.noprint{display:none}}</style></head><body>
+<header><h1>👂 Escucha Diaria AImoszar</h1><p>Cada mañana en tu celular: qué dicen de ti, de tu dependencia o de tu tema en prensa y redes, qué cambió y qué atender primero hoy. Con fuentes, réplica y SIN DATO nunca como cero.</p></header><main>
+<section class="card"><h2>1. ¿A quién o qué escuchamos?</h2>
+<label>Estado (lista desplegable)</label><select id="estado"><option>Todo México</option></select>
+<label>Persona, dependencia, empresa o tema</label><input id="tema" placeholder="Ej. nombre, fiscalía, ayuntamiento, marca">
+<label>Comparar contra</label><input id="comp" placeholder="Persona o tema de comparación (opcional)">
+<button class="btn" onclick="resumen()">GENERAR MI ESCUCHA DE HOY</button><p id="salida"></p></section>
+<section class="card"><h2>2. Semáforo del día</h2><div class="grid">
+<div><div class="sem">🟢</div><b>Verde</b><p>Sin alertas relevantes; conversación estable.</p></div>
+<div><div class="sem">🟡</div><b>Amarillo</b><p>Tema creciendo o mención negativa con alcance; atender hoy.</p></div>
+<div><div class="sem">🔴</div><b>Rojo</b><p>Pico de menciones, crisis o rumor fuerte; alerta inmediata y réplica.</p></div></div>
+<p class="warn">El semáforo se calcula con volumen, velocidad de crecimiento, alcance, sentimiento y credibilidad de la fuente. La fórmula y cada nota quedan visibles: nada de caja negra.</p></section>
+<section class="card"><h2>3. Tu reporte de cada mañana</h2><table>
+<tr><th>Qué recibes</th><th>Para qué sirve</th></tr>
+<tr><td>📰 Notas y alertas en prensa, radio, TV y portales</td><td>Saber quién publicó, cuándo y con qué alcance.</td></tr>
+<tr><td>📱 Actividad propia en Facebook, Instagram, X, TikTok, YouTube y Threads</td><td>Comparar tu ritmo contra el de otros, día por día.</td></tr>
+<tr><td>💬 Menciones y sentimiento</td><td>Qué dicen de ti y con qué tono, con enlace a cada mención.</td></tr>
+<tr><td>🔎 Búsquedas asociadas a tu nombre</td><td>Qué busca la gente junto a tu nombre.</td></tr>
+<tr><td>📈 Picos y temas</td><td>Detectar la crisis cuando empieza, no cuando explotó.</td></tr>
+<tr><td>✅ Qué atender primero hoy</td><td>Una lista corta, ordenada por riesgo y oportunidad.</td></tr>
+<tr><td>🎙️ Resumen en voz en la grabadora</td><td>Escucharlo en el coche, sin leer pantallas.</td></tr>
+<tr><td>🖨️ Reporte imprimible</td><td>Para reunión, con fuentes y fecha. Sin validez oficial.</td></tr></table></section>
+<section class="card"><h2>4. Lo que nos hace diferentes</h2><ul>
+<li><b>Verificación:</b> cada alerta separa LO QUE SÍ ES VERDAD de LO QUE NO ESTÁ PROBADO; rumor etiquetado, nunca disfrazado.</li>
+<li><b>Réplica:</b> antes de difundir, se busca la versión de la persona o dependencia, 48 horas a la par y abierta permanente.</li>
+<li><b>Red propia:</b> 32 ediciones estatales y grabadora para que la respuesta también se escuche.</li>
+<li><b>Por estado y municipio:</b> no solo nacional; tu territorio, tus medios locales.</li>
+<li><b>Alertas por WhatsApp y voz</b>, no solo un tablero que nadie abre.</li></ul></section>
+<section class="card noprint"><h2>5. Quiero mi escucha</h2>
+<input id="nombre" placeholder="Tu nombre"><input id="tel" placeholder="WhatsApp">
+<textarea id="msg" placeholder="¿A quién o qué quieres escuchar y en qué estado?"></textarea>
+<a class="btn" id="wa" href="https://wa.me/528132091419?text=Quiero%20mi%20Escucha%20Diaria%20AImoszar" target="_blank" rel="noopener">💬 PEDIR POR WHATSAPP</a>
+<p>Precio a cotización escrita según personas, temas y territorio. Sin compromiso editorial: la escucha no compra cobertura.</p></section>
+<section class="card"><h2>Ejemplo</h2><p>Ejemplo ficticio rotulado: «Persona A, Nayarit — 🟡 Amarillo: 6 notas, 2 alertas, menciones +40% contra ayer, tema principal: obra pública. Atender primero: responder la nota de mayor alcance y publicar avance con foto.» Los datos reales se cargan solo de fuentes verificadas; donde no hay dato dice SIN DATO.</p>
+<p><button class="btn noprint" onclick="window.print()">🖨️ IMPRIMIR / GUARDAR PDF</button></p></section>
+<footer><p>Agencia moszar · Escucha Diaria · Reporte informativo sin validez oficial · Crédito: análisis inspirado en publicación pública de DataPolls México compartida por colaboración de nuestro seguidor, quien pidió omitir su nombre.</p></footer>
+</main><script>
+const estados=["Aguascalientes","Baja California","Baja California Sur","Campeche","Chiapas","Chihuahua","Ciudad de México","Coahuila","Colima","Durango","Estado de México","Guanajuato","Guerrero","Hidalgo","Jalisco","Michoacán","Morelos","Nayarit","Nuevo León","Oaxaca","Puebla","Querétaro","Quintana Roo","San Luis Potosí","Sinaloa","Sonora","Tabasco","Tamaulipas","Tlaxcala","Veracruz","Yucatán","Zacatecas"];
+const s=document.getElementById('estado');estados.forEach(e=>{let o=document.createElement('option');o.textContent=e;s.appendChild(o)});
+function resumen(){const t=document.getElementById('tema').value||'tu tema';document.getElementById('salida').innerHTML='<b>Escucha configurada:</b> '+t+' · '+s.value+'. Al activarse, cada mañana recibirás semáforo, notas, menciones, búsquedas asociadas y qué atender primero, por WhatsApp y voz en grabadora.'}
+</script></body></html>
