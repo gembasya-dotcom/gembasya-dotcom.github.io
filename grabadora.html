@@ -38,7 +38,7 @@ input{width:94%}a{color:#0645ad;font-size:20px}
 <button class="si" onclick="aceptarActualizaciones()">✅ SÍ, INSTALAR</button>
 <button class="escuchar" onclick="document.getElementById('play').scrollIntoView({behavior:'smooth',block:'center'});toggle()">▶ ESCUCHAR</button>
 <button class="dedicar" onclick="irADedicatoria()">🎙️ PEDIR MI IMAGEN</button>
-<button class="invitar" onclick="invitarSerQuerido()">💌 INVITAR COMO APÓSTOL</button>
+<button class="invitar" onclick="invitarSerQuerido()">💌 INVITAR</button>
 </div>
 <select id="estado"><option selected value="seg:nayarit:15:1735">Nayarit</option><option value="seg:sonora:16:1840">Sonora</option><option value="seg:chihuahua:16:1893">Chihuahua</option><option value="seg:baja-california-sur:16:1829">Baja California Sur</option><option value="seg:baja-california:16:1850">Baja California</option><option value="seg:coahuila:16:1871">Coahuila</option><option value="seg:nuevo-leon:16:1855">Nuevo Leon</option><option value="seg:tamaulipas:16:1866">Tamaulipas</option><option value="seg:sinaloa:16:1886">Sinaloa</option><option value="seg:durango:16:1814">Durango</option><option value="seg:zacatecas:16:1816">Zacatecas</option><option value="seg:san-luis-potosi:16:1879">San Luis Potosi</option><option value="seg:jalisco:15:1682">Jalisco</option><option value="seg:colima:15:1691">Colima</option><option value="seg:michoacan:15:1701">Michoacan</option><option value="seg:guanajuato:15:1688">Guanajuato</option><option value="seg:aguascalientes:15:1693">Aguascalientes</option><option value="seg:queretaro:15:1714">Queretaro</option><option value="seg:hidalgo:15:1696">Hidalgo</option><option value="seg:estado-de-mexico:15:1698">Estado De Mexico</option><option value="seg:ciudad-de-mexico:15:1702">Ciudad De Mexico</option><option value="seg:morelos:14:1671">Morelos</option><option value="seg:puebla:16:1900">Puebla</option><option value="seg:tlaxcala:16:1865">Tlaxcala</option><option value="seg:veracruz:15:1796">Veracruz</option><option value="seg:guerrero:16:1813">Guerrero</option><option value="seg:oaxaca:16:1822">Oaxaca</option><option value="seg:chiapas:16:1845">Chiapas</option><option value="seg:tabasco:16:1852">Tabasco</option><option value="seg:campeche:16:1855">Campeche</option><option value="seg:yucatan:16:1870">Yucatan</option><option value="seg:quintana-roo:16:1818">Quintana Roo</option></select>
 <div class="speakers"><div class="spk"></div><div class="cassette">
@@ -191,7 +191,7 @@ async function enviarSolicitudImagen(){
  const codigo='IMG-'+new Date().toISOString().replace(/[-:T.Z]/g,'').slice(0,14)+'-'+Math.random().toString(36).slice(2,7).toUpperCase();
  registrarSolicitud('solicitud-imagen',codigo);
  if(window.contarGrabadora)contarGrabadora('solicitud-imagen:'+slugEstado());
- st.innerHTML='✅ Solicitud registrada con código <b>'+codigo+'</b>: desde <b>'+d.ciudad+'</b> hacia <b>'+d.puntos+'</b>'+(d.dedicatoria?(', dedicatoria '+d.dedicatoria):'')+(d.saludo?('. Saludo: '+d.saludo):'')+'. Ahora toque <b>INVITAR COMO APÓSTOL</b> y mándesela a su mamá, papá, tía o ser querido enseñándole a tocar SÍ, ESCUCHAR y PEDIR MI IMAGEN.';
+ st.innerHTML='✅ Solicitud registrada con código <b>'+codigo+'</b>: desde <b>'+d.ciudad+'</b> hacia <b>'+d.puntos+'</b>'+(d.dedicatoria?(', dedicatoria '+d.dedicatoria):'')+(d.saludo?('. Saludo: '+d.saludo):'')+'. Ahora toque <b>INVITAR</b> y mándesela a su mamá, papá, tía o ser querido enseñándole a tocar SÍ, ESCUCHAR y PEDIR MI IMAGEN.';
 }
 async function enviarVozAgencia(){
  if(!recBlob)return;
