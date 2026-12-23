@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T23:31:26-07:00",
+  "actualizado": "2026-12-23T03:28:34-07:00",
   "boletines": [
     {
       "id": "eeuu-lancha-caribe-2-muertos-2026-12-22",
@@ -9,16 +9,6 @@
       "duracion_seg": 91,
       "etiqueta": "Dato confirmado por fuentes de alta credibilidad",
       "ruta": "internacional"
-    },
-    {
-      "id": "ucrania-kiev-donetsk-actualizacion-2026-12-22",
-      "titulo": "Actualización Ucrania: Kiev 1 muerto y Donetsk 6 muertos",
-      "hora": "21:20",
-      "archivo": "audio-boletines/2026-12-22-ucrania-kiev-donetsk-actualizacion.txt",
-      "duracion_seg": 101,
-      "etiqueta": "Dato confirmado por fuentes de alta credibilidad",
-      "ruta": "Ucrania + internacional",
-      "pais": "ucrania"
     },
     {
       "id": "acapulco-el-picoso-detenido-2026-12-22",
@@ -88,6 +78,64 @@
       "etiqueta": "Dato confirmado por fuentes de alta credibilidad",
       "ruta": "CDMX + nacional",
       "estado": "ciudad-de-mexico"
+    },
+    {
+      "id": "bolivia-riadas-6-muertos-35-mineros-2026-12-23",
+      "titulo": "Bolivia, riadas: 6 muertos y 35 mineros atrapados",
+      "hora": "03:20",
+      "archivo": "audio-boletines/2026-12-23-bolivia-riadas-6-muertos-35-mineros.txt",
+      "duracion_seg": 82,
+      "etiqueta": "Dato confirmado por fuentes de alta credibilidad",
+      "ruta": "Bolivia + internacional",
+      "pais": "bolivia"
+    },
+    {
+      "id": "coyuca-benitez-seis-cuerpos-2026-12-23",
+      "titulo": "Coyuca de Benítez, Guerrero: seis cuerpos hallados",
+      "hora": "03:20",
+      "archivo": "audio-boletines/2026-12-23-coyuca-benitez-seis-cuerpos.txt",
+      "duracion_seg": 77,
+      "etiqueta": "Dato confirmado por fuentes de alta credibilidad",
+      "ruta": "Guerrero + nacional",
+      "estado": "guerrero"
+    },
+    {
+      "id": "gaza-actualizacion-2-muertos-2026-12-23",
+      "titulo": "Actualización Gaza: 2 muertos según EFE, 3 según AP",
+      "hora": "03:20",
+      "archivo": "audio-boletines/2026-12-23-gaza-actualizacion-2-muertos.txt",
+      "duracion_seg": 80,
+      "etiqueta": "Dato confirmado por fuentes de alta credibilidad",
+      "ruta": "Palestina / Medio Oriente + internacional"
+    },
+    {
+      "id": "oaxaca-ramiro-dominguez-ubisort-2026-12-23",
+      "titulo": "Oaxaca: asesinan a Ramiro Domínguez García, líder triqui de la Ubisort",
+      "hora": "03:20",
+      "archivo": "audio-boletines/2026-12-23-oaxaca-ramiro-dominguez-ubisort.txt",
+      "duracion_seg": 75,
+      "etiqueta": "Dato confirmado por fuentes de alta credibilidad",
+      "ruta": "Oaxaca + nacional",
+      "estado": "oaxaca"
+    },
+    {
+      "id": "pakistan-afganistan-paktika-2026-12-23",
+      "titulo": "Pakistán bombardea Paktika, Afganistán: saldo disputado",
+      "hora": "03:20",
+      "archivo": "audio-boletines/2026-12-23-pakistan-afganistan-paktika.txt",
+      "duracion_seg": 74,
+      "etiqueta": "Dato confirmado por fuentes de alta credibilidad",
+      "ruta": "Afganistán / Pakistán + internacional"
+    },
+    {
+      "id": "ucrania-actualizacion-zaporiyia-7-kiev-2-2026-12-23",
+      "titulo": "Actualización Ucrania: Zaporiyia 7 muertos y Kiev 2 muertos",
+      "hora": "03:20",
+      "archivo": "audio-boletines/2026-12-23-ucrania-actualizacion-zaporiyia-7-kiev-2.txt",
+      "duracion_seg": 73,
+      "etiqueta": "Dato confirmado por fuentes de alta credibilidad",
+      "ruta": "Ucrania + internacional",
+      "pais": "ucrania"
     }
   ],
   "edicion_base": "2026-12-22-noche-32-estados",
