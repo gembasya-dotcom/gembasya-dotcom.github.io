@@ -59,6 +59,12 @@ input{width:94%}a{color:#0645ad;font-size:20px}
 <input id="bar" type="range" value="0" min="0" max="100" onchange="jump(this.value)">
 <audio id="a" preload="auto" controls style="width:94%"></audio>
 <p id="estado-audio" style="font-size:20px;font-weight:bold">Presiona ▶ ESCUCHAR</p>
+<div id="actualizacion-demanda" hidden style="background:#fff3cd;color:#111;border:4px solid #111;border-radius:16px;padding:16px;margin:10px 4px;font-size:22px;font-weight:bold">
+<p id="demanda-texto" style="margin:4px"></p>
+<p id="demanda-conteo" style="font-family:monospace;font-size:40px;margin:6px"></p>
+<button id="demanda-btn" onclick="solicitarActualizacion()" style="background:#0b8043;color:#fff;font-size:28px">🔄 ACTUALIZAR AHORA</button>
+<p style="font-size:18px;margin:6px">Las grabadoras poco usadas no se actualizan a diario: se actualizan cuando usted la pide, montando el programa del día que ya existe. El conteo es una estimación honesta según el trabajo pendiente; si tarda más, aquí se lo diremos, sin fingir que ya quedó.</p>
+</div>
 <p><a id="directo" href="#" target="_blank" rel="noopener">Abrir audio directo</a></p>
 <div id="boletines-caja">
 <button id="boletines-btn" onclick="toggleBoletines()" aria-label="Reproducir boletines">🔔 ▶ BOLETINES (<span id="boletines-num">0</span>)</button>
@@ -89,12 +95,12 @@ input{width:94%}a{color:#0645ad;font-size:20px}
 <button id="rec-share" onclick="shareRec()" hidden>📤 COMPARTIR MI VOZ</button></div>
 <button id="share" onclick="invitarSerQuerido()">💌 INVITAR</button>
 <button id="install" onclick="installApp()" hidden>⬇ INSTALAR APP</button>
-<p>Se actualiza sola a las 8:11 am y 8:11 pm (Tepic). Quien la reciba puede compartirla e instalarla.</p>
+<p>La edición del día sale a las 8:11 am y 8:11 pm (Tepic). Las grabadoras más escuchadas se actualizan primero; las poco usadas se actualizan cuando usted la pide, con conteo estimado. Quien la reciba puede compartirla e instalarla.</p>
 <div id="install-help" hidden style="background:#fff3cd;color:#111;border:4px solid #111;border-radius:16px;padding:16px;font-size:22px;font-weight:bold">✅ Sí aceptado. Para terminar de instalarla: en Android toque el menú <b>⋮</b> de arriba a la derecha → <b>Instalar app</b> o <b>Agregar a pantalla principal</b>; en iPhone toque <b>Compartir</b> → <b>Añadir a pantalla de inicio</b>. Si no aparece, abra este enlace en Chrome (Android) o Safari (iPhone). Ya puede escuchar el programa.<br><button onclick="document.getElementById('install-help').hidden=true" style="font-size:24px;padding:14px 28px;border-radius:14px">ENTENDIDO, ESCUCHAR</button></div>
 </div>
 <div id="actualizaciones" hidden role="dialog" aria-modal="true" aria-labelledby="act-titulo"><div class="caja-actualizaciones">
 <h2 id="act-titulo">¿Quiere instalar la grabadora y recibir actualizaciones diarias?</h2>
-<p>Al tocar <b>SÍ</b> se abre la instalación oficial en su equipo. Después puede escuchar, grabar la imagen que le gustaría con dedicatoria para su ser querido e invitarlo a instalarla. Recibe sola la edición nueva a las <b>8:11 am y 8:11 pm</b> (hora de Tepic).</p>
+<p>Al tocar <b>SÍ</b> se abre la instalación oficial en su equipo. Después puede escuchar, grabar la imagen que le gustaría con dedicatoria para su ser querido e invitarlo a instalarla. La edición nueva sale a las <b>8:11 am y 8:11 pm</b> (hora de Tepic); si su grabadora es de las poco usadas, se actualiza al pedirla, con conteo estimado.</p>
 <button id="act-si" onclick="aceptarActualizaciones()">SÍ</button>
 <button id="act-no" onclick="rechazarActualizaciones()">NO</button>
 <p id="act-aviso" style="font-weight:bold"></p>
@@ -244,4 +250,68 @@ ba.addEventListener('playing',()=>{boom.classList.add('playing');document.getEle
 ba.addEventListener('pause',()=>{boom.classList.remove('playing');document.getElementById('boletines-btn').innerHTML='🔔 ▶ BOLETINES ('+colaBoletines.length+')'});
 ba.addEventListener('ended',async()=>{bolIdx++;if(bolIdx<colaBoletines.length){ba.src=await bolUrl(colaBoletines[bolIdx]);try{await ba.play()}catch(e){}}else{bolIdx=0;ba.removeAttribute('src');ba.load();document.getElementById('boletines-estado').textContent='Terminaron los boletines. Quedan guardados hasta la edición nueva de las 8:11.'}});
 if('serviceWorker' in navigator){let recargando=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(recargando)return;recargando=true;location.reload()});navigator.serviceWorker.register('sw-grabadora.js',{updateViaCache:'none'}).then(reg=>{reg.update();setInterval(()=>reg.update(),60000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)reg.update()})})}
+
+/* Grabadora bajo demanda con conteo honesto (Manuel, 22 dic 2026 18:49):
+   no consultada = no se actualiza. Al pedirla, si la fecha mostrada no es
+   la edición vigente, se muestra su fecha real y un conteo estimado
+   1/3/5 min según trabajo pendiente (segmentos listos=1, segmentar+publicar
+   desde el programa del día ya existente=3, cola/publicación cargada=5).
+   Nunca se finge: si el conteo llega a cero y no está, se dice que sigue
+   en proceso con el tiempo transcurrido y se sigue revisando el manifiesto. */
+let demanda={vigente:null,estados:{},timer:null,deadline:0,inicio:0,slug:null};
+async function cargarDemanda(){
+ try{
+  const [rv,re]=await Promise.all([fetch('grabadora-version.json?ts='+Date.now(),{cache:'no-store'}),fetch('grabadora-estados.json?ts='+Date.now(),{cache:'no-store'})]);
+  demanda.vigente=await rv.json(); const me=await re.json(); demanda.estados=me.estados||{};
+ }catch(e){demanda.vigente=null;demanda.estados={}}
+ pintarDemanda();
+}
+function estadoDemanda(){return demanda.estados[slugEstado()]||null}
+function desactualizada(){const e=estadoDemanda(),v=demanda.vigente;if(!e||!v)return false;return e.fecha!==v.fecha||e.edicion!==v.edicion}
+function pintarDemanda(){
+ const caja=document.getElementById('actualizacion-demanda');if(!caja)return;
+ if(demanda.timer)return; /* conteo en curso: no pisar */
+ const e=estadoDemanda();
+ if(desactualizada()){
+  caja.hidden=false;
+  document.getElementById('demanda-btn').hidden=false;
+  document.getElementById('demanda-conteo').textContent='';
+  document.getElementById('demanda-texto').textContent='Esta grabadora de '+nombreEstado()+' es del '+e.fecha+' ('+e.edicion+'). La edición vigente es del '+(demanda.vigente?demanda.vigente.fecha:'')+' ('+(demanda.vigente?demanda.vigente.edicion:'')+'). Como casi no se consulta, no se había actualizado. Toque ACTUALIZAR AHORA y se monta desde el programa del día que ya existe.';
+ }else caja.hidden=true;
+}
+function fmtConteo(ms){const s=Math.max(0,Math.ceil(ms/1000));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')}
+async function solicitarActualizacion(){
+ const slug=slugEstado(),e=estadoDemanda()||{};
+ const etaMin=(e.eta_min===1||e.eta_min===3||e.eta_min===5)?e.eta_min:3;
+ demanda.slug=slug;demanda.inicio=Date.now();demanda.deadline=Date.now()+etaMin*60000;
+ document.getElementById('demanda-btn').hidden=true;
+ if(window.contarGrabadora)contarGrabadora('solicitud-actualizacion:'+slug);
+ const tick=async()=>{
+  const falta=demanda.deadline-Date.now(),pasado=Date.now()-demanda.inicio;
+  const txt=document.getElementById('demanda-texto'),con=document.getElementById('demanda-conteo');
+  if(falta>0){txt.textContent='Actualizando la grabadora de '+nombreEstado()+' desde el programa del día… tiempo estimado:';con.textContent=fmtConteo(falta)}
+  else{txt.textContent='Sigue actualizándose (van '+fmtConteo(pasado)+'). La estimación era '+etaMin+' min y tardó más: no se lo ocultamos. Puede seguir escuchando la edición anterior o esperar aquí; en cuanto esté, esta pantalla se actualiza sola.';con.textContent='+'+fmtConteo(pasado-etaMin*60000)}
+  if(Math.floor(pasado/20000)!==demanda._ultimoCheck){demanda._ultimoCheck=Math.floor(pasado/20000);
+   const antes=estadoDemanda();
+   await cargarDemandaSinPintar();
+   const ahora=estadoDemanda();
+   if(ahora&&demanda.vigente&&ahora.fecha===demanda.vigente.fecha&&ahora.edicion===demanda.vigente.edicion){
+    clearInterval(demanda.timer);demanda.timer=null;
+    document.getElementById('demanda-conteo').textContent='✅';
+    document.getElementById('demanda-texto').textContent='Grabadora de '+nombreEstado()+' actualizada al '+ahora.fecha+' ('+ahora.edicion+') en '+fmtConteo(Date.now()-demanda.inicio)+'. Recargando para escucharla…';
+    setTimeout(()=>location.reload(),1500);return;
+   }
+  }
+ };
+ demanda._ultimoCheck=-1;tick();demanda.timer=setInterval(tick,1000);
+}
+async function cargarDemandaSinPintar(){
+ try{
+  const [rv,re]=await Promise.all([fetch('grabadora-version.json?ts='+Date.now(),{cache:'no-store'}),fetch('grabadora-estados.json?ts='+Date.now(),{cache:'no-store'})]);
+  demanda.vigente=await rv.json();const me=await re.json();demanda.estados=me.estados||{};
+ }catch(e){}
+}
+const _onchangeDemanda=sel.onchange;
+sel.onchange=()=>{if(_onchangeDemanda)_onchangeDemanda();pintarDemanda()};
+cargarDemanda();
 </script><script src="grabadora-instalar.js"></script><p style="text-align:center"><a href="destinos-inversion.html" style="font-weight:800">🌍 Destinos e Inversión — videos de turismo, inversión y negocios</a></p></body></html>
