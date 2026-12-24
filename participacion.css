@@ -1,0 +1,21 @@
+/* Agencia moszar — participación voz/texto, 24 dic 2026 */
+#am-participa-btns{position:fixed;right:12px;bottom:12px;z-index:99998;display:flex;gap:8px;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+#am-participa-btns button{background:#0b5cad;color:#fff;border:2px solid #fff;border-radius:999px;padding:12px 16px;font-size:16px;font-weight:800;box-shadow:0 4px 16px rgba(0,0,0,.35);cursor:pointer;min-height:48px}
+#am-participa-btns button:focus-visible,#am-participa-panel :focus-visible{outline:3px solid #ffb300;outline-offset:2px}
+#am-participa-panel{position:fixed;inset:auto 12px 76px 12px;max-width:560px;margin:auto;z-index:99999;background:#fff;color:#111;border-radius:16px;box-shadow:0 12px 40px rgba(0,0,0,.4);padding:18px;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-height:calc(100dvh - 100px);overflow:auto}
+#am-participa-panel[hidden]{display:none}
+#am-participa-panel h2{margin:0 40px 8px 0;font-size:22px}
+#am-participa-panel label{display:block;font-weight:700;margin:12px 0 6px}
+#am-participa-panel select,#am-participa-panel textarea,#am-participa-panel input[type=text]{width:100%;box-sizing:border-box;font-size:16px;padding:11px;border:1px solid #888;border-radius:10px}
+#am-participa-panel textarea{min-height:110px}
+.am-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.am-row button,.am-row a{flex:1 1 140px;text-align:center;background:#0b5cad;color:#fff;border:0;border-radius:10px;padding:12px;font-size:16px;font-weight:800;text-decoration:none;cursor:pointer;min-height:48px;box-sizing:border-box}
+.am-row .am-sec{background:#444}.am-row .am-wa{background:#128c4a}.am-row button:disabled{opacity:.5;cursor:not-allowed}
+#am-cerrar{position:absolute;top:8px;right:8px;background:none;border:0;font-size:28px;cursor:pointer;min-width:44px;min-height:44px}
+.am-nota{font-size:14px;line-height:1.45;background:#eef5ff;border-radius:10px;padding:10px}
+.am-consent{display:flex!important;gap:10px;align-items:flex-start;font-weight:600!important}
+.am-consent input{width:22px;height:22px;flex:0 0 auto;margin-top:2px}
+#am-estado{font-weight:700;min-height:24px}
+#am-audio{width:100%;margin-top:10px}
+@media(max-width:560px){#am-participa-btns{left:12px;right:12px}#am-participa-btns button{flex:1}}
+@media(prefers-color-scheme:dark){#am-participa-panel{background:#171717;color:#f5f5f5}.am-nota{background:#243447}}
