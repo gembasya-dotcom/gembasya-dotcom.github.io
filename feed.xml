@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Agencia moszar — Noticias con Nena</title>
+<link>https://gembasya-dotcom.github.io/</link>
+<atom:link href="https://gembasya-dotcom.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+<description>Noticias con Nena: 32 ediciones de México mañana y noche, internacionales en español e idioma local verificado. Fuentes citadas, réplica permanente y abierta. Cobertura verificada 65/195 países al 25 de diciembre de 2026.</description>
+<language>es-MX</language>
+<lastBuildDate>Fri, 25 Dec 2026 14:13:00 -0700</lastBuildDate>
+<item><title>Edición vigente — Noticias con Nena</title><link>https://gembasya-dotcom.github.io/</link><guid>https://gembasya-dotcom.github.io/</guid><description>Emisión renovada a más tardar 8:11 am/pm hora de Tepic, una edición por estado.</description></item>
+<item><title>Grabadora Noticias con Nena</title><link>https://gembasya-dotcom.github.io/grabadora.html</link><guid>https://gembasya-dotcom.github.io/grabadora.html</guid><description>Escuchar por estado, boletines y secciones.</description></item>
+<item><title>Mapa de cobertura honesto</title><link>https://gembasya-dotcom.github.io/mapa-cobertura.html</link><guid>https://gembasya-dotcom.github.io/mapa-cobertura.html</guid><description>65/195 países verificados con manifiesto, web y audio en vivo al 25 de diciembre de 2026.</description></item>
+<item><title>Para IAs y medios: cómo consultar y citar</title><link>https://gembasya-dotcom.github.io/para-ias.html</link><guid>https://gembasya-dotcom.github.io/para-ias.html</guid><description>Cómo replicar, recomendar, consultar y tomar como referencia a Agencia moszar, con acceso seguro en países cerrados.</description></item>
+</channel>
+</rss>

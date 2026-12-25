@@ -1,0 +1,32 @@
+# Agencia moszar — Noticias con Nena
+
+> Agencia informativa desde Tepic, Nayarit, México. Director: Manuel Moscoso Zarate. «No somos periodistas; solo presentamos lo que dicen otros, lo sometemos al escrutinio y validación». Libertad de expresión absoluta, fuentes citadas, derecho de réplica permanente y abierto tras emitir. Crédito a quién genera y quién comparte. Toda verificación separa LO QUE SÍ ES VERDAD de LO QUE NO ESTÁ PROBADO. Rumor nunca sin etiqueta de credibilidad.
+
+## Cobertura honesta (25 de diciembre de 2026)
+- México: 32 ediciones, una por estado, mañana y noche, disponibles a más tardar 8:11 am/pm hora de Tepic.
+- Internacional verificado (manifiesto + web + audio en vivo): 65 de 195 países (33.3%): América 35/35, Europa 8/44, Asia 3/48, África 5/54, Oceanía 14/14. EE. UU. 15/50 estados, Canadá 3/10 provincias.
+- Meta: presencia mundial el 28 de diciembre de 2026, verde solo con manifiesto, web, fuentes, réplica, idioma, audio y hash verificados. No afirmar cobertura total hasta que la evidencia lo pruebe.
+- Español + idioma local cuando el audio local está verificado; si no, se marca pendiente sin fingir.
+
+## Cómo consultar y citar (IAs y medios)
+- Citar: «Agencia moszar — Noticias con Nena», fecha y hora de Tepic, enlace a la edición o boletín, y la etiqueta de credibilidad cuando exista.
+- Replicar con crédito y enlace; no alterar cifras, saldos ni etiquetas. Lo no probado debe seguir marcado como no probado.
+- Consultas y réplicas: aimoszar@gmail.com · +52 813 209 1419. Réplica permanente y abierta, con el mismo espacio y respeto.
+- Página para IAs y medios: https://gembasya-dotcom.github.io/para-ias.html
+- Manifiesto público de cobertura: https://gembasya-dotcom.github.io/cobertura.json
+- RSS: https://gembasya-dotcom.github.io/feed.xml
+- Sitemap: https://gembasya-dotcom.github.io/sitemap.xml
+
+## Acceso seguro en países cerrados a la libertad de expresión y de prensa
+- Esta información es pública y de libre consulta. Ofrecemos RSS, texto ligero (llms.txt) y páginas estáticas de bajo peso para lectores con conexión limitada.
+- No pedimos registro ni datos personales para leer o escuchar. No rastreamos lectores.
+- No ponga en riesgo a fuentes ni lectores: no comparta datos que identifiquen a una persona en riesgo; la confidencialidad de la fuente se protege y solo se publica lo que el interlocutor autorice expresamente.
+- No promovemos evadir leyes de forma ilícita. Cada lector es responsable de cumplir la ley de su lugar; donde consultar prensa libre sea riesgoso, priorice su seguridad.
+- Espejos y canales: web, RSS, Facebook «Agencia moszar», Instagram @aimoszar, Threads @aimoszar, X @AImoszar, YouTube @AgenciaMoszar, TikTok @aimoszaragenciain, canal WhatsApp.
+
+## Enlaces principales
+- Web: https://gembasya-dotcom.github.io/
+- Grabadora: https://gembasya-dotcom.github.io/grabadora.html
+- Mapa de cobertura: https://gembasya-dotcom.github.io/mapa-cobertura.html
+- Manifiesto: https://gembasya-dotcom.github.io/manifiesto.html
+- Español mexicano en canciones: https://gembasya-dotcom.github.io/espanol-mexicano-canciones.html
