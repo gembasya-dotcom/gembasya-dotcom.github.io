@@ -10,18 +10,14 @@
 <p>Una experiencia cultural y de riqueza literaria a través de canciones populares, para quienes estudian el español de México. Primero con el corazón, después con la gramática. <strong>Sección fija de los viernes</strong>, desde Tepic, Nayarit, para México y el mundo.</p>
 <p lang="en"><em>Learn Mexican Spanish through its songs: one representative song per state, legitimate versions linked, glossary and exercises A2–C1. New episode every Friday.</em></p>
 <nav><a href="#episodio-01">Episodio 01</a><a href="#calendario">Calendario</a><a href="#niveles">Por nivel</a><a href="#estados">Por estado</a><a href="#temas">Por tema</a><a href="#derechos">Derechos</a></nav>
-<p><strong>Presentación de la sección (Nena y Alex, 28 s):</strong></p>
-<p><strong>Duración: 0:28</strong></p><audio id="au-presentacion" controls preload="metadata" src="https://muse.ai/files/995663493641320/1892495108572712/x1wta8s7o8e5qs74w6jcbiga/presentacion-27s.mp3" style="width:100%"></audio><p><button style="font-size:1.4em;padding:.8em 1.2em;width:100%" onclick="document.getElementById('au-presentacion').play()">▶ ESCUCHAR PRESENTACIÓN (0:28)</button></p>
+<p><strong>Presentación incluida en el episodio final.</strong></p>
 </header>
 
 <section id="episodio-01"><h2>Episodio 01 — Amor de lejos: la palabra que no se dice</h2>
 <p><strong>Viernes 25 de diciembre de 2026 · Nivel B2–C1 · Salvador Flores Rivera, Chava Flores.</strong> Refrán, pausa alburesca, eufemismo e implicatura: «amor de lejos es de pen…sarse». El oyente completa la palabra fuerte en su cabeza; el cantante la desvía con ingenio.</p>
 <p><strong>Escuchar como va al aire (Nena y Alex, 6:16):</strong> fragmento breve de la canción antes de los comentarios, la canción de fondo durante el análisis y otro fragmento después. No es la canción completa. Crédito: compositor Salvador Flores Rivera, Chava Flores; intérprete Rubén Schwartzman, <em>Lo Mejor de Chava Flores Vol. II</em> (Fonarte Latino, vía Deezer).</p>
-<p><strong>Duración: 6:16</strong></p><audio id="au-episodio-01" controls preload="metadata" src="https://muse.ai/files/995663493641320/1982405389388339/kqnnmulgh8mrdzyxnqgb6xkn/final-v2-aire-espanol-canciones-ep1-amor-de-lejos.mp3" style="width:100%"></audio><p><button style="font-size:1.4em;padding:.8em 1.2em;width:100%" onclick="document.getElementById('au-episodio-01').play()">▶ ESCUCHAR EPISODIO 01 COMO VA AL AIRE (6:16)</button></p>
-<h3>Canción antes, durante y después</h3>
-<p><strong>Fragmento 1/3 — antes:</strong> Duración 0:07 · <span id="estado-frag-1">Cargando…</span></p><audio id="frag-1" controls preload="metadata" style="width:100%"></audio><p><button style="font-size:1.3em;padding:.7em;width:100%" onclick="reproducirFragmento(1,0,7,this)">▶ Fragmento 1/3 antes (0:07)</button></p>
-<p><strong>Fragmento 2/3 — durante:</strong> Duración 0:07 · <span id="estado-frag-2">Cargando…</span></p><audio id="frag-2" controls preload="metadata" style="width:100%"></audio><p><button style="font-size:1.3em;padding:.7em;width:100%" onclick="reproducirFragmento(2,11,18,this)">▶ Fragmento 2/3 durante (0:07)</button></p>
-<p><strong>Fragmento 3/3 — después:</strong> Duración 0:07 · <span id="estado-frag-3">Cargando…</span></p><audio id="frag-3" controls preload="metadata" style="width:100%"></audio><p><button style="font-size:1.3em;padding:.7em;width:100%" onclick="reproducirFragmento(3,22,29,this)">▶ Fragmento 3/3 después (0:07)</button></p>
+<p><strong>Duración: 6:16</strong> · <span id="estado-episodio-01">Cargando audio desde este sitio…</span></p><audio id="au-episodio-01" controls preload="metadata" style="width:100%"></audio><p><button id="btn-episodio-01" style="font-size:1.4em;padding:.8em 1.2em;width:100%" onclick="reproducirFinal(this)">▶ ESCUCHAR EPISODIO 01 COMO VA AL AIRE (6:16)</button></p>
+<h3>Canción antes, durante y después</h3><p>En la grabación final se escucha un fragmento antes de los comentarios, la canción de fondo durante el análisis y otro fragmento después.</p>
 <h3>Lo que sí es verdad / Lo que no está probado</h3>
 <p><strong>Lo que sí es verdad:</strong> el refrán desconfía del amor a distancia; «cuerno», en el habla popular mexicana, alude a la infidelidad; la pausa hace que el oyente complete el doble sentido. Una tesis de la UNAM ubica la canción entre las de 1969, etapa en que el lenguaje popular y el albur se vuelven elemento principal en Chava Flores.</p>
 <p><strong>Lo que no está probado:</strong> que la distancia cause infidelidad. Es un dicho histórico y burlón, no una verdad sobre las parejas a distancia. La canción trae frases duras de época contra la mujer: se escucha como documento cultural, no como modelo de trato para hoy.</p>
@@ -72,37 +68,36 @@
 <p>Enlazamos a canales oficiales, sellos, plataformas con licencia e instituciones. No descargamos ni reemitimos audio ajeno ni letras completas; fragmentos breves solo para comentario y enseñanza. Crédito a autores e intérpretes en cada ficha. Derecho de réplica permanente y abierto: aimoszar@gmail.com · +52 813 209 1419.</p></section>
 <footer><p>Agencia moszar · Noticias con Nena · <a href="https://gembasya-dotcom.github.io/">Inicio</a> · Actualizado: 25 de diciembre de 2026, Tepic, Nayarit.</p></footer>
 <script>
-const _fragPreview={};const _fragRangos={1:[0,7],2:[11,18],3:[22,29]};
-function prepararFragmento(n,preview){const a=document.getElementById('frag-'+n);const est=document.getElementById('estado-frag-'+n);const [ini,fin]=_fragRangos[n];a.src=preview+'#t='+ini+','+fin;a.preload='metadata';a.load();a.onloadedmetadata=function(){try{a.currentTime=ini;}catch(e){} if(est)est.textContent='Fragmento listo (0:07). Pulsa ▶ para escuchar.';};a.ontimeupdate=function(){if(a.currentTime>=fin){a.pause();try{a.currentTime=ini;}catch(e){}}};a.onerror=function(){if(est)est.textContent='No cargó; pulsa el botón grande para reintentar.';};}
-function cargarFragmentos(){const cb='dzcb_frag_'+Date.now();window[cb]=function(d){if(d&&d.preview){[1,2,3].forEach(function(n){_fragPreview[n]=d.preview;prepararFragmento(n,d.preview);});}};const sc=document.createElement('script');sc.src='https://api.deezer.com/track/64018277?output=jsonp&callback='+cb;sc.onerror=function(){[1,2,3].forEach(function(n){const e=document.getElementById('estado-frag-'+n);if(e)e.textContent='No cargó; pulsa el botón grande para reintentar.';});};document.body.appendChild(sc);}
-function reproducirFragmento(n,ini,fin,btn){const a=document.getElementById('frag-'+n);if(!a.src){cargarFragmentos();btn.textContent='Cargando fragmento '+n+'… pulsa de nuevo';return;}try{a.currentTime=ini;}catch(e){} const pr=a.play();if(pr&&pr.catch)pr.catch(function(){cargarFragmentos();});btn.textContent='▶ Escuchar fragmento '+n+' (0:07)';}
-document.addEventListener('DOMContentLoaded',cargarFragmentos);
-const _cargados={};
-async function cargarAudio(nombre,n,id,estadoId,btn){
- if(_cargados[id])return document.getElementById(id);
- const est=document.getElementById(estadoId);
- try{
-  let b='';
-  for(let i=0;i<n;i++){ if(est)est.textContent='Cargando audio… '+(i+1)+' de '+n;
-   const r=await fetch('audio-b64/espanol-mexicano-canciones/'+nombre+'-'+String(i).padStart(2,'0')+'.txt?v=3');
-   if(!r.ok)throw new Error(r.status); b+=(await r.text()).replace(/\s/g,''); }
-  const bin=atob(b); const bytes=new Uint8Array(bin.length);
-  for(let i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
-  const a=document.getElementById(id);
-  a.src=URL.createObjectURL(new Blob([bytes],{type:'audio/mpeg'}));
-  a.load();
-  await new Promise(res=>{a.onloadedmetadata=res;a.onerror=res;setTimeout(res,4000);});
-  _cargados[id]=true;
-  if(est)est.textContent='Audio listo. Pulsa ▶ para escuchar.';
-  return a;
- }catch(e){ if(est)est.textContent='No cargó. Revisa tu conexión y pulsa el botón verde para reintentar.'; throw e; }
+const _finalChunks=5;
+let _finalListo=false,_finalCargando=null;
+async function cargarFinal(){
+ if(_finalListo)return document.getElementById('au-episodio-01');
+ if(_finalCargando)return _finalCargando;
+ _finalCargando=(async()=>{
+  const est=document.getElementById('estado-episodio-01');
+  const a=document.getElementById('au-episodio-01');
+  try{
+   let b='';
+   for(let i=0;i<_finalChunks;i++){ if(est)est.textContent='Cargando audio… '+(i+1)+' de '+_finalChunks;
+    const r=await fetch('audio-b64/espanol-mexicano-canciones/final-v2-'+String(i).padStart(2,'0')+'.txt?v=final-v2-20261225');
+    if(!r.ok)throw new Error(r.status); b+=(await r.text()).replace(/\s/g,''); }
+   const bin=atob(b); const bytes=new Uint8Array(bin.length);
+   for(let i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+   a.src=URL.createObjectURL(new Blob([bytes],{type:'audio/mpeg'}));
+   a.preload='metadata'; a.load();
+   await new Promise(res=>{a.onloadedmetadata=res;a.onerror=res;setTimeout(res,8000);});
+   if(est)est.textContent='Audio listo (6:16). Pulsa ▶ para escuchar.';
+   _finalListo=true; return a;
+  }catch(e){ if(est)est.textContent='No cargó. Revisa tu conexión y pulsa el botón grande para reintentar.'; _finalCargando=null; throw e; }
+ })();
+ return _finalCargando;
 }
-async function reproducir(nombre,n,id,estadoId,btn){
- btn.disabled=true; const t=btn.textContent; btn.textContent='Cargando…';
- try{ const a=await cargarAudio(nombre,n,id,estadoId,btn); await a.play(); btn.textContent=t; }
- catch(e){ btn.textContent='Reintentar ▶'; }
+async function reproducirFinal(btn){
+ const t=btn.textContent; btn.disabled=true; btn.textContent='Cargando…';
+ try{ const a=await cargarFinal(); await a.play(); btn.textContent=t; }
+ catch(e){ btn.textContent='Reintentar ▶ ESCUCHAR EPISODIO 01 (6:16)'; }
  btn.disabled=false;
 }
-
+document.addEventListener('DOMContentLoaded',()=>{cargarFinal().catch(()=>{});});
 </script>
 </body></html>
