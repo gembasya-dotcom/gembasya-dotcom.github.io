@@ -47,7 +47,7 @@ input{width:94%}a{color:#0645ad;font-size:20px}
 <div class="label">CASSETTE · <span id="cassette-name">Nayarit</span></div>
 <div class="window"><div class="reel"></div><div style="font-size:28px">▶</div><div class="reel"></div></div>
 <div class="tape"><div id="tapefill"></div></div>
-<div class="counter"><span id="time">0:00 / 0:00</span></div>
+<div class="counter"><span id="time">0:00 / 41:17</span></div>
 </div><div class="spk"></div></div>
 <div class="keys">
 <button onclick="seek(-60)">⏪ 1 min</button><button onclick="seek(-15)">◀ 15 s</button>
@@ -58,7 +58,7 @@ input{width:94%}a{color:#0645ad;font-size:20px}
 </div>
 <input id="bar" type="range" value="0" min="0" max="100" onchange="jump(this.value)">
 <audio id="a" preload="auto" controls style="width:94%"></audio>
-<p id="estado-audio" style="font-size:20px;font-weight:bold">Presiona ▶ ESCUCHAR</p>
+<p id="estado-audio" style="font-size:20px;font-weight:bold">Cargando automáticamente… duración 41:17. Toque el botón grande ▶ ESCUCHAR EN ESPAÑOL</p>
 <div id="actualizacion-demanda" hidden style="background:#fff3cd;color:#111;border:4px solid #111;border-radius:16px;padding:16px;margin:10px 4px;font-size:22px;font-weight:bold">
 <p id="demanda-texto" style="margin:4px"></p>
 <p id="demanda-conteo" style="font-family:monospace;font-size:40px;margin:6px"></p>
@@ -70,11 +70,11 @@ input{width:94%}a{color:#0645ad;font-size:20px}
 <button id="boletines-btn" onclick="toggleBoletines()" aria-label="Reproducir boletines">🔔 ▶ BOLETINES (<span id="boletines-num">0</span>)</button>
 <p id="boletines-estado" style="font-size:21px;font-weight:bold">Boletines desde la última edición. Se acumulan y se borran al llegar la edición nueva de las 8:11.</p>
 <ol id="boletines-lista" hidden></ol>
-<audio id="boletines-audio" preload="none" controls style="width:94%;display:none"></audio>
+<p id="boletines-duracion" style="font-size:20px;font-weight:bold">Duración boletines: se carga automáticamente al haber boletines</p><audio id="boletines-audio" preload="metadata" controls style="width:94%"></audio>
 </div>
 <div id="dedicatoria"><button id="rec" onclick="toggleRec()">●<br>GRABAR</button>
 <p id="rec-status" style="font-weight:bold">Diga cómo se ve su pueblo o municipio, qué imagen le gustaría y a quién quiere saludar por su nombre, pueblo, municipio o colonia. Llega al buzón de Agencia moszar; no se publica sin su consentimiento.</p>
-<audio id="rec-audio" controls style="width:94%;display:none"></audio><br>
+<audio id="rec-audio" preload="metadata" controls style="width:94%;display:none"></audio><br>
 <div id="buzon-campos" style="text-align:left;font-size:21px;font-weight:bold;background:#fff;border:3px solid #111;border-radius:14px;padding:12px;margin:8px 4px">
 <label>Nombre (opcional)<br><input id="voz-nombre" maxlength="60" autocomplete="name"></label><br>
 <label>Ciudad, pueblo, municipio o colonia DESDE donde quiere ver (origen)<br><input id="voz-ciudad" maxlength="80" placeholder="Ejemplo: Córdoba, Veracruz"></label><br>
@@ -117,8 +117,8 @@ function pintarEstado(){const n=nombreEstado();document.title='Noticias con Nena
 let segName=null,segFp='',segN=0,segIdx=0,segTotal=0,segCache={};
 async function segUrl(i){if(segCache[i])return segCache[i];let r;try{r=await fetch('audio-seg/'+segName+'/'+(segFp?segFp+'-':'')+String(i).padStart(2,'0')+'.txt');if(!r.ok)throw new Error('segmento '+r.status)}catch(e){await new Promise(s=>setTimeout(s,1200));r=await fetch('audio-seg/'+segName+'/'+(segFp?segFp+'-':'')+String(i).padStart(2,'0')+'.txt');if(!r.ok)throw new Error('segmento '+r.status)}const t=await r.text();const bin=atob(t.trim());const bytes=new Uint8Array(bin.length);for(let j=0;j<bin.length;j++)bytes[j]=bin.charCodeAt(j);segCache[i]=URL.createObjectURL(new Blob([bytes],{type:'audio/mpeg'}));return segCache[i]}
 async function cargarSegmento(i,playIt){segIdx=i;a.src=await segUrl(i);document.getElementById('directo').href=a.src;a.load();if(playIt)await a.play();if(i+1<segN)segUrl(i+1)}
-async function cargarAudio(){a.pause();boom.classList.remove('playing');play.textContent='▶ ESCUCHAR';document.getElementById('cassette-name').textContent=nombreEstado();document.getElementById('time').textContent='0:00 / 0:00';document.getElementById('bar').value=0;document.getElementById('tapefill').style.width='0%';document.getElementById('estado-audio').textContent='Cargando '+sel.options[sel.selectedIndex].text+'…';
- if(sel.value.startsWith('seg:')){const[,name,n,total,fp]=sel.value.split(':');segName=name;segFp=fp||'';segN=+n;segTotal=+total;segCache={};document.getElementById('estado-audio').textContent='Cargando cassette…';try{await cargarSegmento(0,false)}catch(e){document.getElementById('estado-audio').textContent='No cargó el audio de '+nombreEstado()+'; revise su internet y toque ESCUCHAR otra vez.'}
+async function cargarAudio(){a.pause();boom.classList.remove('playing');play.textContent='▶ ESCUCHAR';document.getElementById('cassette-name').textContent=nombreEstado();const _m=sel.value.match(/^seg:[^:]+:\d+:(\d+):/);document.getElementById('time').textContent='0:00 / '+(_m?fmt(+_m[1]):'0:00');document.getElementById('bar').value=0;document.getElementById('tapefill').style.width='0%';document.getElementById('estado-audio').textContent='Cargando '+sel.options[sel.selectedIndex].text+'…';
+ if(sel.value.startsWith('seg:')){const[,name,n,total,fp]=sel.value.split(':');segName=name;segFp=fp||'';segN=+n;segTotal=+total;segCache={};document.getElementById('estado-audio').textContent='Cargando automáticamente… duración '+fmt(segTotal)+'. Toque el botón grande ▶ ESCUCHAR EN ESPAÑOL';try{await cargarSegmento(0,false)}catch(e){document.getElementById('estado-audio').textContent='No cargó el audio de '+nombreEstado()+'; revise su internet y toque ESCUCHAR otra vez.'}
  }else{segName=null;segN=0;segTotal=0;a.src=sel.value;document.getElementById('directo').href=sel.value;a.load()}}
 cargarAudio();
 sel.onchange=()=>{localStorage.setItem('nena-estado-grabadora',slugEstado());const q=new URLSearchParams(location.search);q.set('estado',slugEstado());history.replaceState(null,'',location.pathname+'?'+q.toString());pintarEstado();cargarAudio();play.textContent='▶ ESCUCHAR';boom.classList.remove('playing')};
@@ -233,8 +233,12 @@ async function cargarBoletines(){
  const lista=document.getElementById('boletines-lista');
  lista.innerHTML=colaBoletines.map(b=>'<li>'+b.hora+' · '+b.titulo+'</li>').join('');
  lista.hidden=colaBoletines.length===0;
- document.getElementById('boletines-estado').textContent=colaBoletines.length?('Hay '+colaBoletines.length+' boletín(es) desde la última edición. Toque BOLETINES para escucharlos en orden.'):'Sin boletines nuevos desde la última edición.';
+ document.getElementById('boletines-estado').textContent=colaBoletines.length?('Hay '+colaBoletines.length+' boletín(es) desde la última edición. Toque el botón grande BOLETINES para escucharlos en orden.'):'Sin boletines nuevos desde la última edición.';
+ const bd=document.getElementById('boletines-duracion');
+ if(colaBoletines.length){try{if(!ba.src){bolIdx=0;ba.src=await bolUrl(colaBoletines[0]);ba.load()}bd.textContent='Duración primer boletín: cargando automáticamente…'}catch(e){bd.textContent='Duración boletines: toque el botón grande BOLETINES'}}
+ else bd.textContent='Duración boletines: sin boletines nuevos desde la última edición';
 }
+ba.addEventListener('loadedmetadata',()=>{const bd=document.getElementById('boletines-duracion');if(bd&&isFinite(ba.duration))bd.textContent='Duración boletín '+(bolIdx+1)+' de '+colaBoletines.length+': '+fmt(ba.duration)+' · toque el botón grande BOLETINES'});
 codigoApostol();cargarBoletines();setInterval(cargarBoletines,300000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)cargarBoletines()});
 async function bolUrl(b){if(b._url)return b._url;const r=await fetch(b.archivo);const t=await r.text();const bin=atob(t.trim());const bytes=new Uint8Array(bin.length);for(let j=0;j<bin.length;j++)bytes[j]=bin.charCodeAt(j);b._url=URL.createObjectURL(new Blob([bytes],{type:'audio/mpeg'}));return b._url}
@@ -243,7 +247,6 @@ async function toggleBoletines(){
  if(!ba.paused){ba.pause();return}
  a.pause();
  if(!ba.src||bolIdx>=colaBoletines.length){bolIdx=0;ba.src=await bolUrl(colaBoletines[0])}
- ba.style.display='block';
  try{await ba.play();if(window.contarGrabadora)contarGrabadora('boletines-play:'+slugEstado())}catch(e){document.getElementById('boletines-estado').textContent='Toque otra vez BOLETINES para escuchar.'}
 }
 ba.addEventListener('playing',()=>{boom.classList.add('playing');document.getElementById('boletines-btn').innerHTML='🔔 ⏸ BOLETINES ('+colaBoletines.length+')';const b=colaBoletines[bolIdx];if(b)document.getElementById('boletines-estado').textContent='▶ Boletín '+(bolIdx+1)+' de '+colaBoletines.length+': '+b.titulo});
