@@ -16,11 +16,13 @@
 
 <section id="episodio-01"><h2>Episodio 01 — Amor de lejos: la palabra que no se dice</h2>
 <p><strong>Viernes 25 de diciembre de 2026 · Nivel B2–C1 · Salvador Flores Rivera, Chava Flores.</strong> Refrán, pausa alburesca, eufemismo e implicatura: «amor de lejos es de pen…sarse». El oyente completa la palabra fuerte en su cabeza; el cantante la desvía con ingenio.</p>
+<div class="card"><p><strong>Fragmento breve de referencia 1/3 — antes del análisis (7 s de la vista previa oficial de Deezer; no es la canción completa):</strong> «Amor de lejos», compositor Salvador Flores Rivera, Chava Flores; intérprete Rubén Schwartzman, <em>Lo Mejor de Chava Flores Vol. II</em> (Fonarte Latino, vía Deezer).</p><audio id="frag-1" controls preload="none"></audio><p><button onclick="cargarFragmento(1,0,7,this)">Escuchar fragmento 1</button></p></div>
 <p><strong>Escuchar nuestro análisis (Nena y Alex, 4:16):</strong></p>
 <audio id="au-episodio-01" controls preload="none"></audio><p><button onclick="cargarAudio('episodio-01',7,'au-episodio-01',this)">Cargar episodio 01</button> <a href="https://muse.ai/files/995663493641320/1028166399918968/7jusxry79evpzetm87858mmy/episodio-01-amor-de-lejos-2026-12-25.mp3">Descarga directa (enlace Muse, caduca 27 dic 2026)</a></p>
 <h3>Lo que sí es verdad / Lo que no está probado</h3>
 <p><strong>Lo que sí es verdad:</strong> el refrán desconfía del amor a distancia; «cuerno», en el habla popular mexicana, alude a la infidelidad; la pausa hace que el oyente complete el doble sentido. Una tesis de la UNAM ubica la canción entre las de 1969, etapa en que el lenguaje popular y el albur se vuelven elemento principal en Chava Flores.</p>
 <p><strong>Lo que no está probado:</strong> que la distancia cause infidelidad. Es un dicho histórico y burlón, no una verdad sobre las parejas a distancia. La canción trae frases duras de época contra la mujer: se escucha como documento cultural, no como modelo de trato para hoy.</p>
+<div class="card"><p><strong>Fragmento breve de referencia 2/3 — durante el análisis (7 s de la vista previa oficial de Deezer; no es la canción completa):</strong> «Amor de lejos», compositor Salvador Flores Rivera, Chava Flores; intérprete Rubén Schwartzman, <em>Lo Mejor de Chava Flores Vol. II</em> (Fonarte Latino, vía Deezer).</p><audio id="frag-2" controls preload="none"></audio><p><button onclick="cargarFragmento(2,11,18,this)">Escuchar fragmento 2</button></p></div>
 <h3>Glosario del episodio</h3>
 <ul>
 <li><strong>Albur:</strong> arte popular de decir una cosa insinuando otra.</li>
@@ -34,6 +36,7 @@
 <p>No enlazamos la versión en voz de Chava Flores hasta confirmar un canal oficial del titular.</p>
 <h3>Ejercicio</h3>
 <p><strong>B2:</strong> escucha una versión enlazada y marca cada pausa donde esperabas otra palabra. <strong>C1:</strong> explica por escrito qué entiende el oyente, qué dice realmente el cantante y por qué esa diferencia produce humor. Pregunta final: en tiempos de videollamada y migración, ¿el amor de lejos es de pensarse, o de cuidarse?</p>
+<div class="card"><p><strong>Fragmento breve de referencia 3/3 — después del análisis (7 s de la vista previa oficial de Deezer; no es la canción completa):</strong> «Amor de lejos», compositor Salvador Flores Rivera, Chava Flores; intérprete Rubén Schwartzman, <em>Lo Mejor de Chava Flores Vol. II</em> (Fonarte Latino, vía Deezer).</p><audio id="frag-3" controls preload="none"></audio><p><button onclick="cargarFragmento(3,22,29,this)">Escuchar fragmento 3</button></p></div>
 </section>
 
 <section id="calendario"><h2>Calendario de los viernes — Temporada 1</h2>
@@ -68,6 +71,7 @@
 <p>Enlazamos a canales oficiales, sellos, plataformas con licencia e instituciones. No descargamos ni reemitimos audio ajeno ni letras completas; fragmentos breves solo para comentario y enseñanza. Crédito a autores e intérpretes en cada ficha. Derecho de réplica permanente y abierto: aimoszar@gmail.com · +52 813 209 1419.</p></section>
 <footer><p>Agencia moszar · Noticias con Nena · <a href="https://gembasya-dotcom.github.io/">Inicio</a> · Actualizado: 25 de diciembre de 2026, Tepic, Nayarit.</p></footer>
 <script>
+function cargarFragmento(n,inicio,fin,btn){btn.disabled=true;btn.textContent='Cargando fragmento…';const cb='dzcb'+n+'_'+Date.now();window[cb]=function(d){try{const a=document.getElementById('frag-'+n);a.src=d.preview;a.currentTime=inicio;a.ontimeupdate=function(){if(a.currentTime>=fin){a.pause();a.ontimeupdate=null;}};a.play();btn.textContent='Fragmento '+n+' listo';}catch(e){btn.disabled=false;btn.textContent='Reintentar fragmento';}};const sc=document.createElement('script');sc.src='https://api.deezer.com/track/64018277?output=jsonp&callback='+cb;sc.onerror=function(){btn.disabled=false;btn.textContent='Reintentar fragmento';};document.body.appendChild(sc);}
 async function cargarAudio(nombre,n,id,btn){btn.disabled=true;btn.textContent='Cargando…';try{let b='';for(let i=0;i<n;i++){const r=await fetch('audio-b64/espanol-mexicano-canciones/'+nombre+'-'+String(i).padStart(2,'0')+'.txt');if(!r.ok)throw new Error(r.status);b+=(await r.text()).trim();}const bin=atob(b);const bytes=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);const a=document.getElementById(id);a.src=URL.createObjectURL(new Blob([bytes],{type:'audio/mpeg'}));btn.textContent='Listo: pulsa reproducir';a.play();}catch(e){btn.disabled=false;btn.textContent='Reintentar carga';}}
 </script>
 </body></html>
