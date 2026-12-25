@@ -6045,7 +6045,7 @@
           if (pTxt) pTxt.textContent = 'Escuchar en ' + langNom;
           var paisSel = (typeof pPais !== 'undefined' && pPais) ? pPais.value : 'mx';
           var localNom = (typeof IDIOMA_LOCAL !== 'undefined' && IDIOMA_LOCAL[paisSel]) ? IDIOMA_LOCAL[paisSel] : '';
-          var aviso = (langSel==='es' && localNom && localNom!=='Español') ? ' · Idioma local ('+localNom+') en preparación: por ahora se escucha en español.' : (langSel!=='es' ? ' · Idioma local.' : '');
+          var aviso = (langSel==='es' && localNom && localNom!=='Español') ? ' · Idioma local ('+localNom+') pendiente: por ahora se escucha en español.' : (langSel!=='es' ? ' · Idioma local.' : '');
           if (pNow) pNow.innerHTML = 'Edición de <b>' + info.name + '</b>' + (info.fecha ? ' · ' + info.fecha : '') + ' · ' + info.dur + aviso;
         }
         var pPais = document.getElementById('player-pais'),
@@ -6058,12 +6058,24 @@
           }
         }
         REGIONES.mx = MX_OPCIONES;
-        var NOMBRES_IDIOMA = {es:'Español', en:'English', fr:'Français', zh:'中文', hi:'हिन्दी'};
+        var NOMBRES_IDIOMA = {es:'Español', en:'English', fr:'Français', zh:'中文', hi:'हिन्दी', ar:'العربية', de:'Deutsch', pt:'Português', it:'Italiano', ja:'日本語', ko:'한국어', he:'עברית', ru:'Русский', uk:'Українська', tr:'Türkçe', nl:'Nederlands', mg:'Malagasy'};
+        var CODIGO_IDIOMA_LOCAL = {mx:'es',us:'en',ca:'en',gt:'es',sv:'es',hn:'es',ni:'es',cu:'es',jm:'en',do:'es',pa:'es',pe:'es',ag:'en',ar:'es',bb:'en',bo:'es',br:'pt',bs:'en',bz:'en',cl:'es',cn:'zh',co:'es',cr:'es',de:'de',dm:'en',ec:'es',eg:'ar',es:'es',fr:'fr',gb:'en',gd:'en',gy:'en',ht:'fr',il:'he',in:'hi',it:'it',jp:'ja',kn:'en',kr:'ko',kw:'ar',lc:'en',mg:'fr',mz:'pt',ng:'en',pt:'pt',py:'es',qa:'ar',ru:'ru',sa:'ar',sr:'nl',tr:'tr',tt:'en',ua:'uk',uy:'es',vc:'en',ve:'es',za:'en',au:'en',fj:'en',fm:'en',ki:'en',mh:'en',nr:'en',nz:'en',pg:'en',pw:'en',sb:'en',to:'en',tv:'en',vu:'en',ws:'en'};
         var IDIOMA_LOCAL = {mx:'Español',us:'English',ca:'English / Français',gt:'Español',sv:'Español',hn:'Español',ni:'Español',cu:'Español',jm:'English',do:'Español',pa:'Español',pe:'Español',ag:'English',ar:'Español',bb:'English',bo:'Español',br:'Português',bs:'English',bz:'English',cl:'Español',cn:'中文',co:'Español',cr:'Español',de:'Deutsch',dm:'English',ec:'Español',eg:'العربية',es:'Español',fr:'Français',gb:'English',gd:'English',gy:'English',ht:'Français / Kreyòl',il:'עברית',in:'हिन्दी',it:'Italiano',jp:'日本語',kn:'English',kr:'한국어',kw:'العربية',lc:'English',mg:'Malagasy / Français',mz:'Português',ng:'English',pt:'Português',py:'Español',qa:'العربية',ru:'Русский',sa:'العربية',sr:'Nederlands',tr:'Türkçe',tt:'English',ua:'Українська',uy:'Español',vc:'English',ve:'Español',za:'English',au:'English',fj:'English / Fijian',fm:'English',ki:'English / Kiribati',mh:'English / Marshallese',nr:'English / Nauruan',nz:'English',pg:'English / Tok Pisin',pw:'English / Palauan',sb:'English / Pijin',to:'English / Tongan',tv:'English / Tuvaluan',vu:'English / Bislama',ws:'English / Samoan'};
         function idiomasDe(pais, region){
           if (pais === 'mx') return [['es','Español']];
           var out=[['es','Español']];
-          ['en','fr','zh','hi'].forEach(function(l){ if (INTL[region+'-'+l]) out.push([l,NOMBRES_IDIOMA[l]+' · idioma local']); });
+          var esperado = CODIGO_IDIOMA_LOCAL[pais] || '';
+          if (region === 'quebec') esperado = 'fr';
+          var vistos = {};
+          for (var k in INTL){
+            var m = k.match(new RegExp('^' + region.replace(/[.*+?^${}()|[\]\\]/g,'\\$&') + '-([a-z]{2})$'));
+            if (!m || m[1] === 'es' || vistos[m[1]] || !INTL[k].url) continue;
+            vistos[m[1]] = true;
+            out.push([m[1], (NOMBRES_IDIOMA[m[1]] || m[1]) + (m[1] === esperado ? ' · idioma local' : ' · disponible')]);
+          }
+          if (esperado && esperado !== 'es' && !vistos[esperado]){
+            out.push([esperado + '-pendiente', (IDIOMA_LOCAL[pais] || NOMBRES_IDIOMA[esperado] || esperado) + ' · idioma local pendiente', true]);
+          }
           return out;
         }
         function rebuildRegiones(keepRegion){
@@ -6089,11 +6101,13 @@
           for (var i = 0; i < lista.length; i++){
             var o = document.createElement('option');
             o.value = lista[i][0]; o.textContent = lista[i][1];
+            if (lista[i][2]) o.disabled = true;
             pIdioma.appendChild(o);
           }
           var ok = false;
-          for (var j = 0; j < lista.length; j++){ if (lista[j][0] === anterior) ok = true; }
-          var local = lista.length>1 ? lista[lista.length-1][0] : 'es';
+          for (var j = 0; j < lista.length; j++){ if (lista[j][0] === anterior && !lista[j][2]) ok = true; }
+          var local = 'es';
+          for (var j2 = 1; j2 < lista.length; j2++){ if (!lista[j2][2]){ local = lista[j2][0]; break; } }
           pIdioma.value = ok ? anterior : local;
           if (pIdiomaWrap) pIdiomaWrap.style.display = '';
         }
