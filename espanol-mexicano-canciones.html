@@ -16,7 +16,7 @@
 <section id="episodio-01"><h2>Episodio 01 — Amor de lejos: la palabra que no se dice</h2>
 <p><strong>Viernes 25 de diciembre de 2026 · Nivel B2–C1 · Salvador Flores Rivera, Chava Flores.</strong> Refrán, pausa alburesca, eufemismo e implicatura: «amor de lejos es de pen…sarse». El oyente completa la palabra fuerte en su cabeza; el cantante la desvía con ingenio.</p>
 <p><strong>Escuchar como va al aire (Nena y Alex, 6:16):</strong> fragmento breve de la canción antes de los comentarios, la canción de fondo durante el análisis y otro fragmento después. No es la canción completa. Crédito: compositor Salvador Flores Rivera, Chava Flores; intérprete Rubén Schwartzman, <em>Lo Mejor de Chava Flores Vol. II</em> (Fonarte Latino, vía Deezer).</p>
-<p><strong>Duración: 6:16</strong> · <span id="estado-episodio-01">Cargando audio desde este sitio…</span></p><audio id="au-episodio-01" controls preload="metadata" style="width:100%"></audio><p><button id="btn-episodio-01" style="font-size:1.4em;padding:.8em 1.2em;width:100%" onclick="reproducirFinal(this)">▶ ESCUCHAR EPISODIO 01 COMO VA AL AIRE (6:16)</button></p>
+<p><strong>Duración: 6:16</strong> · <span id="estado-episodio-01">Pulsa el botón grande: el audio carga en segundos y el reproductor mostrará 6:16.</span></p><audio id="au-episodio-01" controls preload="none" style="width:100%;display:none"></audio><p><button id="btn-episodio-01" style="font-size:1.4em;padding:.8em 1.2em;width:100%" onclick="reproducirFinal(this)">▶ ESCUCHAR EPISODIO 01 COMO VA AL AIRE (6:16)</button></p>
 <h3>Canción antes, durante y después</h3><p>En la grabación final se escucha un fragmento antes de los comentarios, la canción de fondo durante el análisis y otro fragmento después.</p>
 <h3>Lo que sí es verdad / Lo que no está probado</h3>
 <p><strong>Lo que sí es verdad:</strong> el refrán desconfía del amor a distancia; «cuerno», en el habla popular mexicana, alude a la infidelidad; la pausa hace que el oyente complete el doble sentido. Una tesis de la UNAM ubica la canción entre las de 1969, etapa en que el lenguaje popular y el albur se vuelven elemento principal en Chava Flores.</p>
@@ -66,7 +66,7 @@
 
 <section id="derechos"><h2>Derechos y créditos</h2>
 <p>Enlazamos a canales oficiales, sellos, plataformas con licencia e instituciones. No descargamos ni reemitimos audio ajeno ni letras completas; fragmentos breves solo para comentario y enseñanza. Crédito a autores e intérpretes en cada ficha. Derecho de réplica permanente y abierto: aimoszar@gmail.com · +52 813 209 1419.</p></section>
-<footer><p>Agencia moszar · Noticias con Nena · <a href="https://gembasya-dotcom.github.io/">Inicio</a> · Actualizado: 25 de diciembre de 2026, Tepic, Nayarit.</p></footer>
+<footer><p>Agencia moszar · Noticias con Nena · <a href="https://gembasya-dotcom.github.io/">Inicio</a> · Actualizado: 26 de diciembre de 2026, Tepic, Nayarit.</p></footer>
 <script>
 const _finalChunks=5;
 let _finalListo=false,_finalCargando=null;
@@ -77,16 +77,18 @@ async function cargarFinal(){
   const est=document.getElementById('estado-episodio-01');
   const a=document.getElementById('au-episodio-01');
   try{
-   let b='';
-   for(let i=0;i<_finalChunks;i++){ if(est)est.textContent='Cargando audio… '+(i+1)+' de '+_finalChunks;
+   let hechas=0;
+   const partes=await Promise.all(Array.from({length:_finalChunks},async(_,i)=>{
     const r=await fetch('audio-b64/espanol-mexicano-canciones/final-v2-'+String(i).padStart(2,'0')+'.txt?v=final-v2-20261225');
-    if(!r.ok)throw new Error(r.status); b+=(await r.text()).replace(/\s/g,''); }
+    if(!r.ok)throw new Error(r.status); const t=await r.text(); hechas++;
+    if(est)est.textContent='Cargando audio… '+hechas+' de '+_finalChunks; return t.replace(/\s/g,'');}));
+   const b=partes.join('');
    const bin=atob(b); const bytes=new Uint8Array(bin.length);
    for(let i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
    a.src=URL.createObjectURL(new Blob([bytes],{type:'audio/mpeg'}));
    a.preload='metadata'; a.load();
    await new Promise(res=>{a.onloadedmetadata=res;a.onerror=res;setTimeout(res,8000);});
-   if(est)est.textContent='Audio listo (6:16). Pulsa ▶ para escuchar.';
+   a.style.display='block'; if(est)est.textContent='Audio listo: duración real '+Math.floor(a.duration/60)+':'+String(Math.round(a.duration%60)).padStart(2,'0')+'.';
    _finalListo=true; return a;
   }catch(e){ if(est)est.textContent='No cargó. Revisa tu conexión y pulsa el botón grande para reintentar.'; _finalCargando=null; throw e; }
  })();
@@ -98,6 +100,6 @@ async function reproducirFinal(btn){
  catch(e){ btn.textContent='Reintentar ▶ ESCUCHAR EPISODIO 01 (6:16)'; }
  btn.disabled=false;
 }
-document.addEventListener('DOMContentLoaded',()=>{cargarFinal().catch(()=>{});});
+/* Sin precarga: el reproductor vacío marcaba 0:00; carga al pulsar el botón grande. */
 </script>
 </body></html>
