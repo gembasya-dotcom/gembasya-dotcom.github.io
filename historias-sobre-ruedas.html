@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Historias sobre ruedas — Agencia moszar</title>
+<meta name="description" content="Sección fija de Agencia moszar, cada sábado 12:11 hora de Tepic: una persona, una máquina y una decisión que cambió cómo se mueve la gente.">
+<style>
+body{font-family:Georgia,serif;margin:0;background:#f7f3ea;color:#1c2a22;line-height:1.6}
+header{background:#123524;color:#fff;padding:2rem 1rem;text-align:center}
+header h1{margin:0;font-size:2.2rem} header p{color:#f2c14e;margin:.4rem 0 0}
+main{max-width:760px;margin:0 auto;padding:1.2rem}
+article{background:#fff;border-radius:12px;padding:1.4rem;margin:1.2rem 0;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+audio,video{width:100%;margin:.6rem 0}
+video{max-width:360px;display:block;margin:.6rem auto}
+h2{margin-top:0}.meta{color:#5a6b60;font-size:.95rem}
+a{color:#14532d} footer{text-align:center;padding:2rem 1rem;color:#5a6b60}
+</style>
+</head>
+<body>
+<header>
+<h1>Historias sobre ruedas</h1>
+<p>Una persona, una máquina y una decisión · Sábado 12:11, hora de Tepic · Agencia moszar</p>
+</header>
+<main>
+<article id="episodio-01">
+<h2>Episodio 1 — El hombre al que no le gustaban las motos: Corradino D'Ascanio y la Vespa</h2>
+<p class="meta">Estreno: sábado 26 de diciembre de 2026, 12:11 Tepic · Audio completo 5:22 con Nena y Alex · Reel propio 1:07</p>
+<p>La motoneta más famosa del mundo la diseñó un ingeniero de aviones al que no le gustaban las motocicletas. En la Italia de posguerra, Enrico Piaggio encargó a Corradino D'Ascanio un vehículo barato y ligero; él quitó el túnel central, cubrió el motor, puso los cambios en el manillar y montó la rueda delantera como tren de aterrizaje de avión. El 23 de abril de 1946 se registró la patente de la Vespa —avispa en italiano, por su cintura estrecha, según el relato de la casa—. Primer año: 2,484 unidades; en 70 años, más de 18 millones, según el Grupo Piaggio en 2016. Este 2026 cumple 80 años.</p>
+<audio id="ep01" controls preload="none"></audio>
+<p class="meta" id="ep01-estado">Cargando audio del episodio…</p>
+<script>
+(async()=>{try{let b='';for(let i=0;i<5;i++){const r=await fetch('audio-b64/historias-sobre-ruedas/ep01-'+String(i).padStart(2,'0')+'.txt?v=20261226');if(!r.ok)throw new Error(r.status);b+=await r.text();}
+const bin=atob(b.trim());const bytes=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+document.getElementById('ep01').src=URL.createObjectURL(new Blob([bytes],{type:'audio/mpeg'}));
+document.getElementById('ep01-estado').textContent='Audio listo: episodio completo 5:22. Reel propio en nuestras redes.';}
+catch(e){document.getElementById('ep01-estado').textContent='El audio se está publicando; vuelva en unos minutos.';}})();
+</script>
+<h3>Lo que sí es verdad / lo que no está probado</h3>
+<p><strong>Sí es verdad:</strong> el encargo a D'Ascanio, sus soluciones de ingeniero aeronáutico, la patente del 23 de abril de 1946 y las cifras de producción del fabricante (2,484 en 1946; un millón en junio de 1956).</p>
+<p><strong>No está probado:</strong> que D'Ascanio «odiara» las motos; lo documentado es que no le gustaban y las encontraba incómodas y sucias. La frase de la avispa es relato de la casa Piaggio. Y no fue obra de un solo hombre: Enrico Piaggio, Renzo Spolti, Mario D'Este y la fábrica de Pontedera también cuentan.</p>
+<p><strong>Pregunta de la semana:</strong> ¿qué invento nació porque alguien se hartó de lo incómodo? Cuéntenos en nuestras redes.</p>
+<h3>Créditos y fuentes</h3>
+<ul>
+<li>Idea compartida por un seguidor que pidió omitir su nombre. Gracias.</li>
+<li>Video semilla de RioRacer, enlazado sin descargar ni reemitir: <a href="https://youtube.com/shorts/1gkZSkeDzzA">«El hombre que odiaba las motos y cambió la historia»</a>.</li>
+<li><a href="https://vespa.co.id/en/heritage/timeline">Línea de tiempo oficial de Vespa</a></li>
+<li><a href="https://www.piaggiogroup.com/sites/default/files/documents/piaggio_group_profile_at_03-2016_eng.pdf">Perfil del Grupo Piaggio, marzo de 2016</a></li>
+<li><a href="https://www.visitpontedera.com/en/storia-vespa-piaggio-pontedera.php">Visit Pontedera: historia Vespa/Piaggio y Museo Piaggio</a></li>
+<li><a href="https://www.hemmings.com/stories/75-years-on-two-wheels-celebrating-vespas-diamond-anniversary/">Hemmings: 75 años de Vespa</a></li>
+</ul>
+<p>Guion, voces e imagen propios de Agencia moszar. Marcas mencionadas solo con fines informativos. Réplica abierta a Piaggio, a su museo y a RioRacer.</p>
+</article>
+<article>
+<h2>Temporada 1 — Inventores que movieron al mundo</h2>
+<ol>
+<li>Vespa — Corradino D'Ascanio (26 dic 2026)</li>
+<li>Skyline GT-R — Shinichiro Sakurai</li>
+<li>Vocho — Ivan Hirst</li>
+<li>Harley-Davidson</li>
+<li>Honda vs Kawasaki</li>
+<li>El motor de México — Volvo / Ómnibus de México</li>
+<li>Ford Modelo T</li>
+<li>Honda Super Cub</li>
+<li>Jeep</li>
+<li>Mini</li>
+<li>Citroën 2CV</li>
+<li>Lambretta</li>
+<li>Tren bala Shinkansen</li>
+<li>Bicicleta de seguridad</li>
+</ol>
+</article>
+</main>
+<footer>Agencia moszar · <a href="https://gembasya-dotcom.github.io/">Noticias con Nena</a> · aimoszar@gmail.com</footer>
+</body>
+</html>
