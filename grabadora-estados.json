@@ -1,0 +1,300 @@
+{
+ "version_vigente": {
+  "actualiza": "8:11 am y 8:11 pm America/Mazatlan",
+  "edicion": "noche",
+  "fecha": "2026-12-26",
+  "version": "2026-12-26-noche-32-estados"
+ },
+ "generado": "2026-12-26T20:35:09-07:00",
+ "regla": "Grabadora no consultada no se actualiza; al pedirla se muestra fecha real y conteo 1/3/5 min, montada desde el programa del día existente.",
+ "estados": {
+  "baja-california": {
+   "fecha": "2026-12-26",
+   "edicion": "noche",
+   "segmentos": 16,
+   "duracion_s": 1859,
+   "huella": "57c69966f886",
+   "eta_min": 1,
+   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+  },
+  "baja-california-sur": {
+   "fecha": "2026-12-26",
+   "edicion": "noche",
+   "segmentos": 16,
+   "duracion_s": 1850,
+   "huella": "5346f633447d",
+   "eta_min": 1,
+   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+  },
+  "sonora": {
+   "fecha": "2026-12-26",
+   "edicion": "noche",
+   "segmentos": 16,
+   "duracion_s": 1855,
+   "huella": "dc09106f962b",
+   "eta_min": 1,
+   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+  },
+  "chihuahua": {
+   "fecha": "2026-12-26",
+   "edicion": "noche",
+   "segmentos": 16,
+   "duracion_s": 1851,
+   "huella": "7080fcb6f0b5",
+   "eta_min": 1,
+   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+  },
+  "coahuila": {
+   "fecha": "2026-12-26",
+   "edicion": "noche",
+   "segmentos": 16,
+   "duracion_s": 1867,
+   "huella": "0a7f65fc1586",
+   "eta_min": 1,
+   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+  },
+  "nuevo-leon": {
+   "fecha": "2026-12-26",
+   "edicion": "noche",
+   "segmentos": 16,
+   "duracion_s": 1854,
+   "huella": "ca896b382da9",
+   "eta_min": 1,
+   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+  },
+  "tamaulipas": {
+   "fecha": "2026-12-26",
+   "edicion": "noche",
+   "segmentos": 16,
+   "duracion_s": 1840,
+   "huella": "e1f5e4c8333a",
+   "eta_min": 1,
+   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+  },
+  "sinaloa": {
+   "fecha": "2026-12-26",
+   "edicion": "noche",
+   "segmentos": 16,
+   "duracion_s": 1903,
+   "huella": "df01bf05e0e4",
+   "eta_min": 1,
+   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+  },
+  "durango": {
+   "fecha": "2026-12-26",
+   "edicion": "noche",
+   "segmentos": 16,
+   "duracion_s": 1850,
+   "huella": "432e63cfa451",
+   "eta_min": 1,
+   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+  },
+  "zacatecas": {
+   "fecha": "2026-12-26",
+   "edicion": "noche",
+   "segmentos": 16,
+   "duracion_s": 1852,
+   "huella": "c1e4badf2c32",
+   "eta_min": 1,
+   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+  },
+  "san-luis-potosi": {
+   "fecha": "2026-12-26",
+   "edicion": "noche",
+   "segmentos": 16,
+   "duracion_s": 1848,
+   "huella": "c95257c65a3c",
+   "eta_min": 1,
+   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+  },
+  "nayarit": {
+   "fecha": "2026-12-26",
+   "edicion": "noche",
+   "segmentos": 18,
+   "duracion_s": 2042,
+   "huella": "7c8e2a61c433",
+   "eta_min": 1,
+   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+  },
+  "jalisco": {
+   "fecha": "2026-12-26",
+   "edicion": "noche",
+   "segmentos": 17,
+   "duracion_s": 1950,
+   "huella": "e78720914cc2",
+   "eta_min": 1,
+   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+  },
+  "colima": {
+   "fecha": "2026-12-26",
+   "edicion": "noche",
+   "segmentos": 16,
+   "duracion_s": 1897,
+   "huella": "b6ceaa6e01fc",
+   "eta_min": 1,
+   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+  },
+  "michoacan": {
+   "fecha": "2026-12-26",
+   "edicion": "noche",
+   "segmentos": 17,
+   "duracion_s": 1921,
+   "huella": "7ccdd8eb893c",
+   "eta_min": 1,
+   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+  },
+  "guanajuato": {
+   "fecha": "2026-12-26",
+   "edicion": "noche",
+   "segmentos": 16,
+   "duracion_s": 1908,
+   "huella": "6151f07577d6",
+   "eta_min": 1,
+   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+  },
+  "aguascalientes": {
+   "fecha": "2026-12-26",
+   "edicion": "noche",
+   "segmentos": 17,
+   "duracion_s": 1924,
+   "huella": "db5869734db2",
+   "eta_min": 1,
+   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+  },
+  "queretaro": {
+   "fecha": "2026-12-26",
+   "edicion": "noche",
+   "segmentos": 16,
+   "duracion_s": 1918,
+   "huella": "937ccc37857b",
+   "eta_min": 1,
+   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+  },
+  "hidalgo": {
+   "fecha": "2026-12-26",
+   "edicion": "noche",
+   "segmentos": 16,
+   "duracion_s": 1911,
+   "huella": "8b885356b32c",
+   "eta_min": 1,
+   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+  },
+  "estado-de-mexico": {
+   "fecha": "2026-12-26",
+   "edicion": "noche",
+   "segmentos": 17,
+   "duracion_s": 1924,
+   "huella": "1496c33f8004",
+   "eta_min": 1,
+   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+  },
+  "ciudad-de-mexico": {
+   "fecha": "2026-12-26",
+   "edicion": "noche",
+   "segmentos": 17,
+   "duracion_s": 1930,
+   "huella": "413bef6f9688",
+   "eta_min": 1,
+   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+  },
+  "morelos": {
+   "fecha": "2026-12-26",
+   "edicion": "noche",
+   "segmentos": 16,
+   "duracion_s": 1906,
+   "huella": "99bb234c4605",
+   "eta_min": 1,
+   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+  },
+  "puebla": {
+   "fecha": "2026-12-26",
+   "edicion": "noche",
+   "segmentos": 17,
+   "duracion_s": 1960,
+   "huella": "ad42b1bebf68",
+   "eta_min": 1,
+   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+  },
+  "tlaxcala": {
+   "fecha": "2026-12-26",
+   "edicion": "noche",
+   "segmentos": 16,
+   "duracion_s": 1909,
+   "huella": "be03e305b049",
+   "eta_min": 1,
+   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+  },
+  "veracruz": {
+   "fecha": "2026-12-26",
+   "edicion": "noche",
+   "segmentos": 17,
+   "duracion_s": 1924,
+   "huella": "4a3dfc2930bb",
+   "eta_min": 1,
+   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+  },
+  "guerrero": {
+   "fecha": "2026-12-26",
+   "edicion": "noche",
+   "segmentos": 16,
+   "duracion_s": 1905,
+   "huella": "3a64b1978659",
+   "eta_min": 1,
+   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+  },
+  "oaxaca": {
+   "fecha": "2026-12-26",
+   "edicion": "noche",
+   "segmentos": 16,
+   "duracion_s": 1889,
+   "huella": "233b5aafc31f",
+   "eta_min": 1,
+   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+  },
+  "chiapas": {
+   "fecha": "2026-12-26",
+   "edicion": "noche",
+   "segmentos": 16,
+   "duracion_s": 1869,
+   "huella": "eccc853cb7c8",
+   "eta_min": 1,
+   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+  },
+  "tabasco": {
+   "fecha": "2026-12-26",
+   "edicion": "noche",
+   "segmentos": 16,
+   "duracion_s": 1873,
+   "huella": "3cc77d04319b",
+   "eta_min": 1,
+   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+  },
+  "campeche": {
+   "fecha": "2026-12-26",
+   "edicion": "noche",
+   "segmentos": 16,
+   "duracion_s": 1865,
+   "huella": "6dc71ab1e2c2",
+   "eta_min": 1,
+   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+  },
+  "yucatan": {
+   "fecha": "2026-12-26",
+   "edicion": "noche",
+   "segmentos": 16,
+   "duracion_s": 1873,
+   "huella": "aabf7b3c2fcb",
+   "eta_min": 1,
+   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+  },
+  "quintana-roo": {
+   "fecha": "2026-12-26",
+   "edicion": "noche",
+   "segmentos": 16,
+   "duracion_s": 1879,
+   "huella": "c6f6f70fbb4c",
+   "eta_min": 1,
+   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+  }
+ }
+}
