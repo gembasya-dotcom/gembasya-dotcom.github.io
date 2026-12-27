@@ -1,300 +1,300 @@
 {
  "version_vigente": {
   "actualiza": "8:11 am y 8:11 pm America/Mazatlan",
-  "edicion": "noche",
-  "fecha": "2026-12-26",
-  "version": "2026-12-26-noche-32-estados"
+  "edicion": "manana",
+  "fecha": "2026-12-27",
+  "version": "2026-12-27-manana-32-estados"
  },
- "generado": "2026-12-26T20:35:09-07:00",
- "regla": "Grabadora no consultada no se actualiza; al pedirla se muestra fecha real y conteo 1/3/5 min, montada desde el programa del día existente.",
+ "generado": "2026-12-27T14:58:00-07:00",
+ "regla": "Grabadora directa: URL del manifiesto por estado, sin segmentos base64; un push por edición.",
  "estados": {
   "baja-california": {
-   "fecha": "2026-12-26",
-   "edicion": "noche",
-   "segmentos": 16,
-   "duracion_s": 1859,
-   "huella": "57c69966f886",
+   "fecha": "2026-12-27",
+   "edicion": "manana",
+   "segmentos": 0,
+   "directo": true,
+   "url": "https://muse.ai/files/995663493641320/1494067272842404/2xx1qzcm3qz36terdhx6abwt/noticias-con-nena-manana-27-diciembre-2026-baja-california-64k.mp3",
    "eta_min": 1,
-   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+   "eta_motivo": "audio directo del manifiesto ya publicado"
   },
   "baja-california-sur": {
-   "fecha": "2026-12-26",
-   "edicion": "noche",
-   "segmentos": 16,
-   "duracion_s": 1850,
-   "huella": "5346f633447d",
+   "fecha": "2026-12-27",
+   "edicion": "manana",
+   "segmentos": 0,
+   "directo": true,
+   "url": "https://muse.ai/files/995663493641320/4798689813697584/5jwi07alad3p8jk4c2gfw8vx/noticias-con-nena-manana-27-diciembre-2026-baja-california-sur-64k.mp3",
    "eta_min": 1,
-   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+   "eta_motivo": "audio directo del manifiesto ya publicado"
   },
   "sonora": {
-   "fecha": "2026-12-26",
-   "edicion": "noche",
-   "segmentos": 16,
-   "duracion_s": 1855,
-   "huella": "dc09106f962b",
+   "fecha": "2026-12-27",
+   "edicion": "manana",
+   "segmentos": 0,
+   "directo": true,
+   "url": "https://muse.ai/files/995663493641320/1484964353162241/iljoi8ug1bizywisd9d5pdwc/noticias-con-nena-manana-27-diciembre-2026-sonora-64k.mp3",
    "eta_min": 1,
-   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+   "eta_motivo": "audio directo del manifiesto ya publicado"
   },
   "chihuahua": {
-   "fecha": "2026-12-26",
-   "edicion": "noche",
-   "segmentos": 16,
-   "duracion_s": 1851,
-   "huella": "7080fcb6f0b5",
+   "fecha": "2026-12-27",
+   "edicion": "manana",
+   "segmentos": 0,
+   "directo": true,
+   "url": "https://muse.ai/files/995663493641320/1598421059006745/k8osdqd40gmhge92s26ztveb/noticias-con-nena-manana-27-diciembre-2026-chihuahua-64k.mp3",
    "eta_min": 1,
-   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+   "eta_motivo": "audio directo del manifiesto ya publicado"
   },
   "coahuila": {
-   "fecha": "2026-12-26",
-   "edicion": "noche",
-   "segmentos": 16,
-   "duracion_s": 1867,
-   "huella": "0a7f65fc1586",
+   "fecha": "2026-12-27",
+   "edicion": "manana",
+   "segmentos": 0,
+   "directo": true,
+   "url": "https://muse.ai/files/995663493641320/1202280645721622/g160i05qh2mwzpbujbf2lsbo/noticias-con-nena-manana-27-diciembre-2026-coahuila-64k.mp3",
    "eta_min": 1,
-   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+   "eta_motivo": "audio directo del manifiesto ya publicado"
   },
   "nuevo-leon": {
-   "fecha": "2026-12-26",
-   "edicion": "noche",
-   "segmentos": 16,
-   "duracion_s": 1854,
-   "huella": "ca896b382da9",
+   "fecha": "2026-12-27",
+   "edicion": "manana",
+   "segmentos": 0,
+   "directo": true,
+   "url": "https://muse.ai/files/995663493641320/1881777002970579/jvwetdh4uh36lsi3i55ouoi2/noticias-con-nena-manana-27-diciembre-2026-nuevo-leon-64k.mp3",
    "eta_min": 1,
-   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+   "eta_motivo": "audio directo del manifiesto ya publicado"
   },
   "tamaulipas": {
-   "fecha": "2026-12-26",
-   "edicion": "noche",
-   "segmentos": 16,
-   "duracion_s": 1840,
-   "huella": "e1f5e4c8333a",
+   "fecha": "2026-12-27",
+   "edicion": "manana",
+   "segmentos": 0,
+   "directo": true,
+   "url": "https://muse.ai/files/995663493641320/1644882160287575/lw53iq5intrj6d580hukb5pj/noticias-con-nena-manana-27-diciembre-2026-tamaulipas-64k.mp3",
    "eta_min": 1,
-   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+   "eta_motivo": "audio directo del manifiesto ya publicado"
   },
   "sinaloa": {
-   "fecha": "2026-12-26",
-   "edicion": "noche",
-   "segmentos": 16,
-   "duracion_s": 1903,
-   "huella": "df01bf05e0e4",
+   "fecha": "2026-12-27",
+   "edicion": "manana",
+   "segmentos": 0,
+   "directo": true,
+   "url": "https://muse.ai/files/995663493641320/1678562394313008/vzwlcdk5yqseysb1g1g8zk1l/noticias-con-nena-manana-27-diciembre-2026-sinaloa-64k.mp3",
    "eta_min": 1,
-   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+   "eta_motivo": "audio directo del manifiesto ya publicado"
   },
   "durango": {
-   "fecha": "2026-12-26",
-   "edicion": "noche",
-   "segmentos": 16,
-   "duracion_s": 1850,
-   "huella": "432e63cfa451",
+   "fecha": "2026-12-27",
+   "edicion": "manana",
+   "segmentos": 0,
+   "directo": true,
+   "url": "https://muse.ai/files/995663493641320/1554877209818367/cq1boehiy9i6dw70fnvcj2q1/noticias-con-nena-manana-27-diciembre-2026-durango-64k.mp3",
    "eta_min": 1,
-   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+   "eta_motivo": "audio directo del manifiesto ya publicado"
   },
   "zacatecas": {
-   "fecha": "2026-12-26",
-   "edicion": "noche",
-   "segmentos": 16,
-   "duracion_s": 1852,
-   "huella": "c1e4badf2c32",
+   "fecha": "2026-12-27",
+   "edicion": "manana",
+   "segmentos": 0,
+   "directo": true,
+   "url": "https://muse.ai/files/995663493641320/1062886526873411/7rr5bc0k6d3l9mx9fw04nihr/noticias-con-nena-manana-27-diciembre-2026-zacatecas-64k.mp3",
    "eta_min": 1,
-   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+   "eta_motivo": "audio directo del manifiesto ya publicado"
   },
   "san-luis-potosi": {
-   "fecha": "2026-12-26",
-   "edicion": "noche",
-   "segmentos": 16,
-   "duracion_s": 1848,
-   "huella": "c95257c65a3c",
+   "fecha": "2026-12-27",
+   "edicion": "manana",
+   "segmentos": 0,
+   "directo": true,
+   "url": "https://muse.ai/files/995663493641320/1499862198181505/dc6juol8bo6d6dsjnfogmnmn/noticias-con-nena-manana-27-diciembre-2026-san-luis-potosi-64k.mp3",
    "eta_min": 1,
-   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+   "eta_motivo": "audio directo del manifiesto ya publicado"
   },
   "nayarit": {
-   "fecha": "2026-12-26",
-   "edicion": "noche",
-   "segmentos": 18,
-   "duracion_s": 2042,
-   "huella": "7c8e2a61c433",
+   "fecha": "2026-12-27",
+   "edicion": "manana",
+   "segmentos": 0,
+   "directo": true,
+   "url": "https://muse.ai/files/995663493641320/1173539582134081/8rnt3gtqevid9p2ra10j6epq/noticias-con-nena-manana-27-diciembre-2026-nayarit-64k.mp3",
    "eta_min": 1,
-   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+   "eta_motivo": "audio directo del manifiesto ya publicado"
   },
   "jalisco": {
-   "fecha": "2026-12-26",
-   "edicion": "noche",
-   "segmentos": 17,
-   "duracion_s": 1950,
-   "huella": "e78720914cc2",
+   "fecha": "2026-12-27",
+   "edicion": "manana",
+   "segmentos": 0,
+   "directo": true,
+   "url": "https://muse.ai/files/995663493641320/3878685375602795/zzioozqg1f7lmgjlk68tcuwk/noticias-con-nena-manana-27-diciembre-2026-jalisco-64k.mp3",
    "eta_min": 1,
-   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+   "eta_motivo": "audio directo del manifiesto ya publicado"
   },
   "colima": {
-   "fecha": "2026-12-26",
-   "edicion": "noche",
-   "segmentos": 16,
-   "duracion_s": 1897,
-   "huella": "b6ceaa6e01fc",
+   "fecha": "2026-12-27",
+   "edicion": "manana",
+   "segmentos": 0,
+   "directo": true,
+   "url": "https://muse.ai/files/995663493641320/1531841795509725/34s3qm0diphvb4iniwmeamwc/noticias-con-nena-manana-27-diciembre-2026-colima-64k.mp3",
    "eta_min": 1,
-   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+   "eta_motivo": "audio directo del manifiesto ya publicado"
   },
   "michoacan": {
-   "fecha": "2026-12-26",
-   "edicion": "noche",
-   "segmentos": 17,
-   "duracion_s": 1921,
-   "huella": "7ccdd8eb893c",
+   "fecha": "2026-12-27",
+   "edicion": "manana",
+   "segmentos": 0,
+   "directo": true,
+   "url": "https://muse.ai/files/995663493641320/1160804066940585/x8qbcbnm3wfpgnloevnztfik/noticias-con-nena-manana-27-diciembre-2026-michoacan-64k.mp3",
    "eta_min": 1,
-   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+   "eta_motivo": "audio directo del manifiesto ya publicado"
   },
   "guanajuato": {
-   "fecha": "2026-12-26",
-   "edicion": "noche",
-   "segmentos": 16,
-   "duracion_s": 1908,
-   "huella": "6151f07577d6",
+   "fecha": "2026-12-27",
+   "edicion": "manana",
+   "segmentos": 0,
+   "directo": true,
+   "url": "https://muse.ai/files/995663493641320/1061150373697452/kc3bymkvqy9uauxci1khlvmh/noticias-con-nena-manana-27-diciembre-2026-guanajuato-64k.mp3",
    "eta_min": 1,
-   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+   "eta_motivo": "audio directo del manifiesto ya publicado"
   },
   "aguascalientes": {
-   "fecha": "2026-12-26",
-   "edicion": "noche",
-   "segmentos": 17,
-   "duracion_s": 1924,
-   "huella": "db5869734db2",
+   "fecha": "2026-12-27",
+   "edicion": "manana",
+   "segmentos": 0,
+   "directo": true,
+   "url": "https://muse.ai/files/995663493641320/1234645562842057/cmrqsi3htsenui64i7pf6vdi/noticias-con-nena-manana-27-diciembre-2026-aguascalientes-64k.mp3",
    "eta_min": 1,
-   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+   "eta_motivo": "audio directo del manifiesto ya publicado"
   },
   "queretaro": {
-   "fecha": "2026-12-26",
-   "edicion": "noche",
-   "segmentos": 16,
-   "duracion_s": 1918,
-   "huella": "937ccc37857b",
+   "fecha": "2026-12-27",
+   "edicion": "manana",
+   "segmentos": 0,
+   "directo": true,
+   "url": "https://muse.ai/files/995663493641320/1480599050319030/fdhy4d020mltop3g5nkrvq70/noticias-con-nena-manana-27-diciembre-2026-queretaro-64k.mp3",
    "eta_min": 1,
-   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+   "eta_motivo": "audio directo del manifiesto ya publicado"
   },
   "hidalgo": {
-   "fecha": "2026-12-26",
-   "edicion": "noche",
-   "segmentos": 16,
-   "duracion_s": 1911,
-   "huella": "8b885356b32c",
+   "fecha": "2026-12-27",
+   "edicion": "manana",
+   "segmentos": 0,
+   "directo": true,
+   "url": "https://muse.ai/files/995663493641320/1495843813617433/8jjoq0313ysnrm26vskm8z26/noticias-con-nena-manana-27-diciembre-2026-hidalgo-64k.mp3",
    "eta_min": 1,
-   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+   "eta_motivo": "audio directo del manifiesto ya publicado"
   },
   "estado-de-mexico": {
-   "fecha": "2026-12-26",
-   "edicion": "noche",
-   "segmentos": 17,
-   "duracion_s": 1924,
-   "huella": "1496c33f8004",
+   "fecha": "2026-12-27",
+   "edicion": "manana",
+   "segmentos": 0,
+   "directo": true,
+   "url": "https://muse.ai/files/995663493641320/29557572357231728/r4k3egvz8h05gdc25966a9ew/noticias-con-nena-manana-27-diciembre-2026-estado-de-mexico-64k.mp3",
    "eta_min": 1,
-   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+   "eta_motivo": "audio directo del manifiesto ya publicado"
   },
   "ciudad-de-mexico": {
-   "fecha": "2026-12-26",
-   "edicion": "noche",
-   "segmentos": 17,
-   "duracion_s": 1930,
-   "huella": "413bef6f9688",
+   "fecha": "2026-12-27",
+   "edicion": "manana",
+   "segmentos": 0,
+   "directo": true,
+   "url": "https://muse.ai/files/995663493641320/2248484219434660/yr0giq122iorbrzgdg8bq7qc/noticias-con-nena-manana-27-diciembre-2026-ciudad-de-mexico-64k.mp3",
    "eta_min": 1,
-   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+   "eta_motivo": "audio directo del manifiesto ya publicado"
   },
   "morelos": {
-   "fecha": "2026-12-26",
-   "edicion": "noche",
-   "segmentos": 16,
-   "duracion_s": 1906,
-   "huella": "99bb234c4605",
+   "fecha": "2026-12-27",
+   "edicion": "manana",
+   "segmentos": 0,
+   "directo": true,
+   "url": "https://muse.ai/files/995663493641320/2066322917394336/rdnwmlpm9qmijqtg8xgrzl61/noticias-con-nena-manana-27-diciembre-2026-morelos-64k.mp3",
    "eta_min": 1,
-   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+   "eta_motivo": "audio directo del manifiesto ya publicado"
   },
   "puebla": {
-   "fecha": "2026-12-26",
-   "edicion": "noche",
-   "segmentos": 17,
-   "duracion_s": 1960,
-   "huella": "ad42b1bebf68",
+   "fecha": "2026-12-27",
+   "edicion": "manana",
+   "segmentos": 0,
+   "directo": true,
+   "url": "https://muse.ai/files/995663493641320/1798851814521862/ky7rx0nr929mjaowane4ryf3/noticias-con-nena-manana-27-diciembre-2026-puebla-64k.mp3",
    "eta_min": 1,
-   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+   "eta_motivo": "audio directo del manifiesto ya publicado"
   },
   "tlaxcala": {
-   "fecha": "2026-12-26",
-   "edicion": "noche",
-   "segmentos": 16,
-   "duracion_s": 1909,
-   "huella": "be03e305b049",
+   "fecha": "2026-12-27",
+   "edicion": "manana",
+   "segmentos": 0,
+   "directo": true,
+   "url": "https://muse.ai/files/995663493641320/1984799103082928/atd4j0kt7l7x66p6x3dqu99l/noticias-con-nena-manana-27-diciembre-2026-tlaxcala-64k.mp3",
    "eta_min": 1,
-   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+   "eta_motivo": "audio directo del manifiesto ya publicado"
   },
   "veracruz": {
-   "fecha": "2026-12-26",
-   "edicion": "noche",
-   "segmentos": 17,
-   "duracion_s": 1924,
-   "huella": "4a3dfc2930bb",
+   "fecha": "2026-12-27",
+   "edicion": "manana",
+   "segmentos": 0,
+   "directo": true,
+   "url": "https://muse.ai/files/995663493641320/1632587795337958/5gte2fzpq4gz7hc0hzla7el8/noticias-con-nena-manana-27-diciembre-2026-veracruz-64k.mp3",
    "eta_min": 1,
-   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+   "eta_motivo": "audio directo del manifiesto ya publicado"
   },
   "guerrero": {
-   "fecha": "2026-12-26",
-   "edicion": "noche",
-   "segmentos": 16,
-   "duracion_s": 1905,
-   "huella": "3a64b1978659",
+   "fecha": "2026-12-27",
+   "edicion": "manana",
+   "segmentos": 0,
+   "directo": true,
+   "url": "https://muse.ai/files/995663493641320/29997310699891909/uhmxixgd364gv94x745kizum/noticias-con-nena-manana-27-diciembre-2026-guerrero-64k.mp3",
    "eta_min": 1,
-   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+   "eta_motivo": "audio directo del manifiesto ya publicado"
   },
   "oaxaca": {
-   "fecha": "2026-12-26",
-   "edicion": "noche",
-   "segmentos": 16,
-   "duracion_s": 1889,
-   "huella": "233b5aafc31f",
+   "fecha": "2026-12-27",
+   "edicion": "manana",
+   "segmentos": 0,
+   "directo": true,
+   "url": "https://muse.ai/files/995663493641320/1104124649380809/6dp0cqlpykmgu7dd371ffapw/noticias-con-nena-manana-27-diciembre-2026-oaxaca-64k.mp3",
    "eta_min": 1,
-   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+   "eta_motivo": "audio directo del manifiesto ya publicado"
   },
   "chiapas": {
-   "fecha": "2026-12-26",
-   "edicion": "noche",
-   "segmentos": 16,
-   "duracion_s": 1869,
-   "huella": "eccc853cb7c8",
+   "fecha": "2026-12-27",
+   "edicion": "manana",
+   "segmentos": 0,
+   "directo": true,
+   "url": "https://muse.ai/files/995663493641320/1194202359712832/24x1o8p7pxa1m0zgkcmambd3/noticias-con-nena-manana-27-diciembre-2026-chiapas-64k.mp3",
    "eta_min": 1,
-   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+   "eta_motivo": "audio directo del manifiesto ya publicado"
   },
   "tabasco": {
-   "fecha": "2026-12-26",
-   "edicion": "noche",
-   "segmentos": 16,
-   "duracion_s": 1873,
-   "huella": "3cc77d04319b",
+   "fecha": "2026-12-27",
+   "edicion": "manana",
+   "segmentos": 0,
+   "directo": true,
+   "url": "https://muse.ai/files/995663493641320/2637163976783906/9yo3mee9hunzrdds8o7efxnp/noticias-con-nena-manana-27-diciembre-2026-tabasco-64k.mp3",
    "eta_min": 1,
-   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+   "eta_motivo": "audio directo del manifiesto ya publicado"
   },
   "campeche": {
-   "fecha": "2026-12-26",
-   "edicion": "noche",
-   "segmentos": 16,
-   "duracion_s": 1865,
-   "huella": "6dc71ab1e2c2",
+   "fecha": "2026-12-27",
+   "edicion": "manana",
+   "segmentos": 0,
+   "directo": true,
+   "url": "https://muse.ai/files/995663493641320/2119803992055957/6ciyvt7y00eh7ehrzzaden46/noticias-con-nena-manana-27-diciembre-2026-campeche-64k.mp3",
    "eta_min": 1,
-   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+   "eta_motivo": "audio directo del manifiesto ya publicado"
   },
   "yucatan": {
-   "fecha": "2026-12-26",
-   "edicion": "noche",
-   "segmentos": 16,
-   "duracion_s": 1873,
-   "huella": "aabf7b3c2fcb",
+   "fecha": "2026-12-27",
+   "edicion": "manana",
+   "segmentos": 0,
+   "directo": true,
+   "url": "https://muse.ai/files/995663493641320/1171504609021156/nzd3h07xrbmnhf5t5uo2nogm/noticias-con-nena-manana-27-diciembre-2026-yucatan-64k.mp3",
    "eta_min": 1,
-   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+   "eta_motivo": "audio directo del manifiesto ya publicado"
   },
   "quintana-roo": {
-   "fecha": "2026-12-26",
-   "edicion": "noche",
-   "segmentos": 16,
-   "duracion_s": 1879,
-   "huella": "c6f6f70fbb4c",
+   "fecha": "2026-12-27",
+   "edicion": "manana",
+   "segmentos": 0,
+   "directo": true,
+   "url": "https://muse.ai/files/995663493641320/1720805759764289/lb0vjjrqq2uk5e8xcrkl4bat/noticias-con-nena-manana-27-diciembre-2026-quintana-roo-64k.mp3",
    "eta_min": 1,
-   "eta_motivo": "segmentos de la edición vigente ya publicados; si cambia la edición, eta 3 o 5"
+   "eta_motivo": "audio directo del manifiesto ya publicado"
   }
  }
 }
