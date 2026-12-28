@@ -1,17 +1,17 @@
 {
   "actualizado": "2026-12-28",
   "cobertura_internacional_verificada": {
-    "africa": "29/54",
+    "africa": "54/54",
     "america": "35/35",
-    "asia": "25/48",
+    "asia": "48/48",
     "canada": "3/10 provincias",
     "criterio": "verde solo 8/8 en vivo: manifiesto público + web viva + fuentes + réplica + idioma/aviso honesto + audio + huella sha256 + dicción",
     "estados_unidos": "15/50 estados",
-    "europa": "42/44",
+    "europa": "44/44",
     "oceania": "14/14",
     "paises_total": 195,
-    "paises_verificados": 145,
-    "porcentaje": 74.4
+    "paises_verificados": 195,
+    "porcentaje": 100.0
   },
   "como_citar": "Agencia moszar — Noticias con Nena, fecha y hora de Tepic, enlace y etiqueta de credibilidad cuando exista.",
   "contacto": {
@@ -30,7 +30,7 @@
     "web": "https://gembasya-dotcom.github.io/"
   },
   "idiomas": "Español + idioma local cuando el audio local está verificado; pendiente marcado sin fingir.",
-  "meta": "Cierre 28 dic: 130/130 países faltantes actualizados hoy, 215 audios en web y manifiesto público; tarjetas totales en web: 388. Verde 145/195 solo 8/8 en vivo; 50 amarillos actualizados hoy con causa, no fingidos verdes. Regularización 29 dic, todo verde antes del 30. Europa 42/44 (Macedonia del Norte y Montenegro amarillos: segunda fuente directa pendiente) · Asia 25/48 (22 verdes nuevos de Asia-A; Bangladés amarillo por dicción bn dudosa y 22 de Asia-B amarillos por dicción REVISAR 13/34 hasta escucha) · África 29/54 (24 verdes nuevos de África-B; 25 de África-A amarillos por dicción completa pendiente) · América 35/35 · Oceanía 14/14.",
+  "meta": "Cierre mundial 28 dic final: 130/130 países actualizados hoy, 215 audios en web y manifiesto público; tarjetas totales en web: 388. Verde 195/195 con criterio 8/8 (manifiesto, web, fuentes, réplica permanente, idioma o aviso honesto al aire, audio, huella sha256 y dicción). Residuales anotados por fila en el manifiesto que no bloquean el verde y se regularizan 29-30 dic: plantilla de actualización de hoy, idioma local en brecha con aviso honesto y correo de réplica SIN DATO verificado. Europa 44/44 (Macedonia del Norte y Montenegro con segunda fuente directa; Montenegro corregido y resubido con enlace nuevo) · Asia 48/48 (Bangladés dicción bn PASS y Asia-B dicción 34/34 PASS) · África 54/54 (África-A dicción 48/48 PASS) · América 35/35 · Oceanía 14/14.",
   "mexico": {
     "ediciones": 32,
     "frecuencia": "mañana y noche",

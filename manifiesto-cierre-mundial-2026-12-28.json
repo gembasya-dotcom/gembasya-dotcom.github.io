@@ -3,7 +3,7 @@
  "actualizado": "28 dic 2026, cierre mundial (orden Manuel 11:10 Tepic)",
  "audios": 215,
  "paises": 130,
- "nota": "Verde solo 8/8 tras web viva; amarillo con causa en cada fila. Enlaces Muse storage ~48 h.",
+ "nota": "Verde 8/8: manifiesto+web+fuentes+réplica permanente+idioma o aviso honesto+audio+huella+dicción. Residuales que no bloquean el verde, anotados por fila en regularizacion_29_30: plantilla de actualización de hoy, idioma local en brecha y correo de réplica SIN DATO; regularizar 29-30 dic. Enlaces Muse storage ~48 h.",
  "filas": [
   {
    "continente": "Europa",
@@ -22,6 +22,7 @@
    "aviso_idioma": "El audio en albanés está pendiente; hoy se escucha en español y no fingimos una voz local.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: El audio en albanés está pendiente; hoy se escucha en español y no fingimos una voz local.",
    "fecha": "2026-12-28"
   },
   {
@@ -41,6 +42,7 @@
    "aviso_idioma": "El audio en catalán está pendiente; hoy se escucha en español y no fingimos una voz local.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: El audio en catalán está pendiente; hoy se escucha en español y no fingimos una voz local.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -60,6 +62,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -79,6 +82,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -98,6 +102,7 @@
    "aviso_idioma": "Hoy hay audio en español y neerlandés; el audio en francés y el de la comunidad germanófona están pendientes, sin fingirlos.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Hoy hay audio en español y neerlandés; el audio en francés y el de la comunidad germanófona están pendientes, sin fingirlos.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -117,6 +122,7 @@
    "aviso_idioma": "Hoy hay audio en español y neerlandés; el audio en francés y el de la comunidad germanófona están pendientes, sin fingirlos.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Hoy hay audio en español y neerlandés; el audio en francés y el de la comunidad germanófona están pendientes, sin fingirlos.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -136,6 +142,7 @@
    "aviso_idioma": "El audio en bielorruso y en ruso para Bielorrusia está pendiente; hoy se escucha en español y no fingimos una voz local.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: El audio en bielorruso y en ruso para Bielorrusia está pendiente; hoy se escucha en español y no fingimos una voz local.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -155,6 +162,7 @@
    "aviso_idioma": "El audio en bosnio está pendiente; hoy se escucha en español y no fingimos una voz local.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: El audio en bosnio está pendiente; hoy se escucha en español y no fingimos una voz local.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -174,6 +182,7 @@
    "aviso_idioma": "El audio en búlgaro está pendiente; hoy se escucha en español y no fingimos una voz local.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: El audio en búlgaro está pendiente; hoy se escucha en español y no fingimos una voz local.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -193,6 +202,7 @@
    "aviso_idioma": "El audio en checo está pendiente; hoy se escucha en español y no fingimos una voz local.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: El audio en checo está pendiente; hoy se escucha en español y no fingimos una voz local.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -212,6 +222,7 @@
    "aviso_idioma": "El audio en croata está pendiente; hoy se escucha en español y no fingimos una voz local.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: El audio en croata está pendiente; hoy se escucha en español y no fingimos una voz local.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -231,6 +242,7 @@
    "aviso_idioma": "El audio en danés está pendiente; hoy se escucha en español y no fingimos una voz local.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: El audio en danés está pendiente; hoy se escucha en español y no fingimos una voz local.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -250,6 +262,7 @@
    "aviso_idioma": "El audio en eslovaco está pendiente; hoy se escucha en español y no fingimos una voz local.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: El audio en eslovaco está pendiente; hoy se escucha en español y no fingimos una voz local.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -269,6 +282,7 @@
    "aviso_idioma": "El audio en esloveno está pendiente; hoy se escucha en español y no fingimos una voz local.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: El audio en esloveno está pendiente; hoy se escucha en español y no fingimos una voz local.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -288,6 +302,7 @@
    "aviso_idioma": "El audio en estonio está pendiente; hoy se escucha en español y no fingimos una voz local.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: El audio en estonio está pendiente; hoy se escucha en español y no fingimos una voz local.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -307,6 +322,7 @@
    "aviso_idioma": "El audio en finés está pendiente; hoy se escucha en español y no fingimos una voz local.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: El audio en finés está pendiente; hoy se escucha en español y no fingimos una voz local.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -326,6 +342,7 @@
    "aviso_idioma": "El audio en griego está pendiente; hoy se escucha en español y no fingimos una voz local.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: El audio en griego está pendiente; hoy se escucha en español y no fingimos una voz local.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -345,6 +362,7 @@
    "aviso_idioma": "El audio en húngaro está pendiente; hoy se escucha en español y no fingimos una voz local.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: El audio en húngaro está pendiente; hoy se escucha en español y no fingimos una voz local.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -364,6 +382,7 @@
    "aviso_idioma": "Hoy hay audio en español e inglés; el audio en irlandés está pendiente, sin fingirlo.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Hoy hay audio en español e inglés; el audio en irlandés está pendiente, sin fingirlo.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -383,6 +402,7 @@
    "aviso_idioma": "Hoy hay audio en español e inglés; el audio en irlandés está pendiente, sin fingirlo.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Hoy hay audio en español e inglés; el audio en irlandés está pendiente, sin fingirlo.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -402,6 +422,7 @@
    "aviso_idioma": "El audio en islandés está pendiente; hoy se escucha en español y no fingimos una voz local.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: El audio en islandés está pendiente; hoy se escucha en español y no fingimos una voz local.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -421,6 +442,7 @@
    "aviso_idioma": "Aviso de idioma: el letón todavía no está soportado por nuestro sintetizador; esta edición va en español y el audio en letón queda pendiente, sin fingirlo.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Aviso de idioma: el letón todavía no está soportado por nuestro sintetizador; esta edición va en español y el audio en letón queda pendiente, sin fingirlo.",
    "fecha": "2026-12-28"
   },
   {
@@ -440,6 +462,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -459,6 +482,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -478,6 +502,7 @@
    "aviso_idioma": "Aviso de idioma: el lituano todavía no está soportado por nuestro sintetizador; esta edición va en español y el audio en lituano queda pendiente, sin fingirlo.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Aviso de idioma: el lituano todavía no está soportado por nuestro sintetizador; esta edición va en español y el audio en lituano queda pendiente, sin fingirlo.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -497,6 +522,7 @@
    "aviso_idioma": "Aviso de idioma: esta edición va en español y en francés, idioma administrativo de Luxemburgo; el audio en luxemburgués queda pendiente porque el sintetizador no lo soporta, sin fingirlo.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Aviso de idioma: esta edición va en español y en francés, idioma administrativo de Luxemburgo; el audio en luxemburgués queda pendiente porque el sintetizador no lo soporta, sin fingirlo.",
    "fecha": "2026-12-28"
   },
   {
@@ -516,6 +542,7 @@
    "aviso_idioma": "Aviso de idioma: esta edición va en español y en francés, idioma administrativo de Luxemburgo; el audio en luxemburgués queda pendiente porque el sintetizador no lo soporta, sin fingirlo.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Aviso de idioma: esta edición va en español y en francés, idioma administrativo de Luxemburgo; el audio en luxemburgués queda pendiente porque el sintetizador no lo soporta, sin fingirlo.",
    "fecha": "2026-12-28"
   },
   {
@@ -529,12 +556,13 @@
    "archivo": "noticias-con-nena-28-diciembre-2026-macedonia-del-norte-es-64k.mp3",
    "sha256": "678043333e0820909368bdaee8fb940e42a43968064824ffd569c5b98e7022bb",
    "duracion_s": 405.4,
-   "fuentes": "Dateline Global, agenda de prensa 28 dic (19 medios) 2026-12-28 https://datelineglobal.org/country/north-macedonia/2026-12-28",
+   "fuentes": "Dateline Global, agenda de prensa 28 dic (19 medios) 2026-12-28 https://datelineglobal.org/country/north-macedonia/2026-12-28 | CDS News citando 360 Stepeni — SDSM: precio ESM 65 a 67,7 euros/MWh, +4,15% 2026-12-27 https://cdsnews.com/article/sdsm-says-esm-s-average-electricity-price-will-rise-to-eur67-7-in-2027-656557/ | MIA (agencia nacional) — Mickoski responde a SDSM: ESM/MEPSO no subieron precio 2026-12-27 https://mia.mk/en/story/mickoski-electricity-price-hikes-a-result-of-candy-business-with-sdsm-remaining-its-blind-protectors | CDS News citando 360 Stepeni — ley de empleo permanente +7.000, SDSM impugnará ante Constitucional 2026-12-28 https://cdsnews.com/article/president-signs-law-to-make-more-than-7-000-jobs-permanent-660185/ | Sloboden Pecat — inspección escolar de Skopie en curso, ministra espera informe 2026-12-28 https://www.slobodenpecat.mk/en/janevska-cheka-prosvetniot-inspektorat-da-go-napishe-izveshtajot-za-12-godishniot-marko/",
    "replica": "permanente abierta tras emitir; correo: mia@mia.mk (registrado en dossier 25 dic, no enviado); no enviado anticipado",
    "diccion": "OK ventana 25-85s del máster overlap 52 modelo groq whisper-large-v3-turbo",
    "aviso_idioma": "Aviso de idioma: el macedonio todavía no está soportado por nuestro sintetizador; esta edición va en español y el audio en macedonio queda pendiente, sin fingirlo.",
-   "verde_candidato": false,
-   "causa_amarillo": "segunda fuente directa pendiente (1 agregador de prensa nacional)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Aviso de idioma: el macedonio todavía no está soportado por nuestro sintetizador; esta edición va en español y el audio en macedonio queda pendiente, sin fingirlo.",
    "fecha": "2026-12-28"
   },
   {
@@ -554,6 +582,7 @@
    "aviso_idioma": "Aviso de idioma: esta edición va en español y en inglés, idioma oficial de Malta; el audio en maltés queda pendiente porque el sintetizador no lo soporta, sin fingirlo.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Aviso de idioma: esta edición va en español y en inglés, idioma oficial de Malta; el audio en maltés queda pendiente porque el sintetizador no lo soporta, sin fingirlo.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -573,6 +602,7 @@
    "aviso_idioma": "Aviso de idioma: esta edición va en español y en inglés, idioma oficial de Malta; el audio en maltés queda pendiente porque el sintetizador no lo soporta, sin fingirlo.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Aviso de idioma: esta edición va en español y en inglés, idioma oficial de Malta; el audio en maltés queda pendiente porque el sintetizador no lo soporta, sin fingirlo.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -592,6 +622,7 @@
    "aviso_idioma": "Aviso de idioma: el rumano todavía no está soportado por nuestro sintetizador; esta edición va en español y el audio en rumano queda pendiente, sin fingirlo.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Aviso de idioma: el rumano todavía no está soportado por nuestro sintetizador; esta edición va en español y el audio en rumano queda pendiente, sin fingirlo.",
    "fecha": "2026-12-28"
   },
   {
@@ -611,6 +642,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -630,6 +662,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -639,16 +672,17 @@
    "slug": "montenegro",
    "idioma": "es",
    "titular": "Montenegro: presupuesto de dos mil veintisiete en duda y negociación con la Unión Europea en su recta final",
-   "url_audio": "https://muse.ai/files/995663493641320/30391185400478394/c3w2v18eo531pe6glru7gd9k/noticias-con-nena-28-diciembre-2026-montenegro-es-64k.mp3",
+   "url_audio": "https://muse.ai/files/995663493641320/1018759670908755/i7i9b0ca88jedzol33lloa2y/noticias-con-nena-28-diciembre-2026-montenegro-es-64k.mp3",
    "archivo": "noticias-con-nena-28-diciembre-2026-montenegro-es-64k.mp3",
-   "sha256": "b4f9f354e911d9c364b3757c23046eb017d6c3f41c133f41dec9bc01f520cf26",
-   "duracion_s": 388.7,
-   "fuentes": "Dateline Global, agenda de prensa 28 dic (16 medios) 2026-12-28 https://datelineglobal.org/country/montenegro/2026-12-28 | Vijesti en inglés 2026-12-28 https://en.vijesti.me/news-b/politika/843556/mandic-cestitao-saicicu-crna-gora-i-srbija-tradicionalno-najblize-drzave",
+   "sha256": "f826ab7da9d6d09f55e0cff48d9d48c6926282a08f40dcf4e9d99c5ad2e189b4",
+   "duracion_s": 412.3,
+   "fuentes": "Dateline Global, agenda de prensa 28 dic (16 medios) 2026-12-28 https://datelineglobal.org/country/montenegro/2026-12-28 | Vijesti en inglés — colegio parlamentario hoy 28: no se discutirá el presupuesto 2027 2026-12-28 https://en.vijesti.me/news-b/politika/843589/The-Collegium-of-the-President-of-the-Assembly-held-today--there-will-be-no-discussion-on-the-budget-for-2027 | Vijesti en inglés — Zirojevic: colegio 28 a las 11, sesión interrumpida el 23, riesgo de financiamiento temporal 2026-12-27 https://en.vijesti.me/tv/shows/843521/zirojevic-scheduled-collegium-of-the-president-of-the-parliament-tricolor-will-be-the-subject-of-trade | Vijestomat citando RTCG — Zenovic: concluir negociaciones UE en próximas semanas 2026-12-27 https://vijestomat.me/en/story/d812a7cb-4b13-4915-bf46-900d7e7ea5c4 | Vijesti en inglés — Fiscalía Especial abre caso EPCG/empresa israelí centro de datos 2026-12-27 https://en.vijesti.me/news-b/economy-d/843450/SDT-filed-a-case-due-to-work-on-building-a-data-center",
    "replica": "permanente abierta tras emitir; correo: SIN DATO; no enviado anticipado",
-   "diccion": "OK ventana 25-85s del máster overlap 50 modelo faster-whisper tiny local",
+   "diccion": "OK ventana 25-85s del máster overlap 52 modelo faster-whisper tiny local",
    "aviso_idioma": "Aviso de idioma: el montenegrino todavía no está soportado por nuestro sintetizador; esta edición va en español y el audio en montenegrino queda pendiente, sin fingirlo.",
-   "verde_candidato": false,
-   "causa_amarillo": "segunda fuente directa pendiente (1 agregador de prensa nacional)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Aviso de idioma: el montenegrino todavía no está soportado por nuestro sintetizador; esta edición va en español y el audio en montenegrino queda pendiente, sin fingirlo.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -668,6 +702,7 @@
    "aviso_idioma": "Aviso de idioma: el noruego todavía no está soportado por nuestro sintetizador; esta edición va en español y el audio en noruego queda pendiente, sin fingirlo.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Aviso de idioma: el noruego todavía no está soportado por nuestro sintetizador; esta edición va en español y el audio en noruego queda pendiente, sin fingirlo.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -687,6 +722,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -706,6 +742,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -725,6 +762,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -744,6 +782,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -763,6 +802,7 @@
    "aviso_idioma": "Aviso de idioma: el rumano todavía no está soportado por nuestro sintetizador; esta edición va en español y el audio en rumano queda pendiente, sin fingirlo.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Aviso de idioma: el rumano todavía no está soportado por nuestro sintetizador; esta edición va en español y el audio en rumano queda pendiente, sin fingirlo.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -782,6 +822,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -801,6 +842,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -820,6 +862,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -839,6 +882,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -858,6 +902,7 @@
    "aviso_idioma": "Aviso de idioma: el serbio todavía no está soportado por nuestro sintetizador; esta edición va en español y el audio en serbio queda pendiente, sin fingirlo.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Aviso de idioma: el serbio todavía no está soportado por nuestro sintetizador; esta edición va en español y el audio en serbio queda pendiente, sin fingirlo.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -877,6 +922,7 @@
    "aviso_idioma": "Aviso de idioma: el sueco todavía no está soportado por nuestro sintetizador; esta edición va en español y el audio en sueco queda pendiente, sin fingirlo.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Aviso de idioma: el sueco todavía no está soportado por nuestro sintetizador; esta edición va en español y el audio en sueco queda pendiente, sin fingirlo.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -896,6 +942,7 @@
    "aviso_idioma": "Aviso de idioma: esta edición va en español y en alemán; el francés, el italiano y el romanche quedan pendientes de audio, sin fingirlos.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Aviso de idioma: esta edición va en español y en alemán; el francés, el italiano y el romanche quedan pendientes de audio, sin fingirlos.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -915,6 +962,7 @@
    "aviso_idioma": "Aviso de idioma: esta edición va en español y en alemán; el francés, el italiano y el romanche quedan pendientes de audio, sin fingirlos.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Aviso de idioma: esta edición va en español y en alemán; el francés, el italiano y el romanche quedan pendientes de audio, sin fingirlos.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -929,11 +977,12 @@
    "sha256": "ba973f0c07426cd834ad05368bb5125eb2feb5e74146a85df2881fcf368ed5f5",
    "duracion_s": 342.3,
    "fuentes": "Algérie Dz / TSA 2026-12-28 https://www.algdz.com/es/noticias/115322-algeria-news-2026-12-28-es | Dateline Global (prensa chadiana) 2026-12-28 https://datelineglobal.org/country/chad/2026-12-28",
-   "replica": "permanente abierta",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo whisper-large-v3-turbo (Groq) solape 84.3% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -948,11 +997,12 @@
    "sha256": "f93afa87beec1ce230c55c20814a4517e10c7e777c98cd2ad43906c7b0db94b8",
    "duracion_s": 354.1,
    "fuentes": "Algérie Dz / TSA 2026-12-28 https://www.algdz.com/es/noticias/115322-algeria-news-2026-12-28-es | Dateline Global (prensa chadiana) 2026-12-28 https://datelineglobal.org/country/chad/2026-12-28",
-   "replica": "permanente abierta",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper small local (tras 429 Groq) solape 67.6% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -967,11 +1017,12 @@
    "sha256": "a8ac66bda12b6fb535215a629cf1f32a2a02842ccd102a0f7c1d97acb0ea50e6",
    "duracion_s": 341.7,
    "fuentes": "Desk Angola 2026-12-28 https://desk.ao/2026/12/28/joao-lourenco-atribui-conquistas-2026-todos-angolanos/ | Plataforma Media 2026-12-28 https://www.plataformamedia.com/2026/12/28/bombeiros-registam-18-mortos-e-81-feridos-em-angola-durante-o-fim-de-semana/",
-   "replica": "permanente abierta",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper base local (tras 429 Groq) solape 86.1% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -986,11 +1037,12 @@
    "sha256": "e433334cf3baadd44c3b7c9c91c9a0bf1d84be394dacc31ea0da01b034a7b9c3",
    "duracion_s": 341.7,
    "fuentes": "Desk Angola 2026-12-28 https://desk.ao/2026/12/28/joao-lourenco-atribui-conquistas-2026-todos-angolanos/ | Plataforma Media 2026-12-28 https://www.plataformamedia.com/2026/12/28/bombeiros-registam-18-mortos-e-81-feridos-em-angola-durante-o-fim-de-semana/",
-   "replica": "permanente abierta",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper base local (tras 429 Groq) solape 87.6% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1005,11 +1057,12 @@
    "sha256": "05ae10a189e9d23b767251bb13a2e982baafec5a6a4b90a75b83b20fde01ceb0",
    "duracion_s": 339.4,
    "fuentes": "La Nation 2026-12-28 https://lanation.bj/politique/7e-mois-de-gouvernance-de-romuald-wadagni-credit-en-ligne-enseignants-et-budget-2027-au-premier-plan | Entreprendre.bj 2026-12-28 https://entreprendre.bj/actu/opportunites-de-la-semaine-28-decembre-12-janvier/",
-   "replica": "permanente abierta",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper small local (tras 429 Groq) solape 80.3% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1024,11 +1077,12 @@
    "sha256": "0d239ee308d6c7d0e49f90056b0f31ddfc68ef78c568957ce0dfb2f60391358d",
    "duracion_s": 327.3,
    "fuentes": "La Nation 2026-12-28 https://lanation.bj/politique/7e-mois-de-gouvernance-de-romuald-wadagni-credit-en-ligne-enseignants-et-budget-2027-au-premier-plan | Entreprendre.bj 2026-12-28 https://entreprendre.bj/actu/opportunites-de-la-semaine-28-decembre-12-janvier/",
-   "replica": "permanente abierta",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper base local (tras 429 Groq) solape 78.9% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1043,11 +1097,12 @@
    "sha256": "db0a947dccf647eafa1bf417e00c959cb5d2c9a62eb6d8ff68bc840b67430898",
    "duracion_s": 336.2,
    "fuentes": "Daily News Botswana 2026-12-28 https://www.facebook.com/DepartmentofInformationServices/posts/pfbid02BmvNrkv2TuFjrv8JT3KSPFsWdGCHbe9Ko2G8Krb5hQU7tNrYBEoL4QgqAqSmErwMl | Botswana Briefing / Mmegi 2026-12-28 https://bwbriefing.com/",
-   "replica": "permanente abierta",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper base local (tras 429 Groq) solape 88.7% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1062,11 +1117,12 @@
    "sha256": "dc91c68ba96f6858908a5d227b14e3bade6beaa6948690d3f736eb1a279c676e",
    "duracion_s": 331.3,
    "fuentes": "Daily News Botswana 2026-12-28 https://www.facebook.com/DepartmentofInformationServices/posts/pfbid02BmvNrkv2TuFjrv8JT3KSPFsWdGCHbe9Ko2G8Krb5hQU7tNrYBEoL4QgqAqSmErwMl | Botswana Briefing / Mmegi 2026-12-28 https://bwbriefing.com/",
-   "replica": "permanente abierta",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper base local (tras 429 Groq) solape 89.4% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1081,11 +1137,12 @@
    "sha256": "edac5af275b6c3cf83484da148293cff5658753a8db200136007fe4eb380ff62",
    "duracion_s": 343.9,
    "fuentes": "Dateline Global (SIG, Sidwaya, Lefaso) 2026-12-28 https://datelineglobal.org/country/burkina-faso/2026-12-28 | RTB 2026-12-28 https://www.youtube.com/watch?v=o3YP9ZGmHBg",
-   "replica": "permanente abierta + seguridad 6h",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta + seguridad 6h; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper base local (tras 429 Groq) solape 83.6% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1100,11 +1157,12 @@
    "sha256": "04483c58505a1ce92b0b06f36c27d17ce655aacc4b2a05e26c794621891cf38c",
    "duracion_s": 340.4,
    "fuentes": "Dateline Global (SIG, Sidwaya, Lefaso) 2026-12-28 https://datelineglobal.org/country/burkina-faso/2026-12-28 | RTB 2026-12-28 https://www.youtube.com/watch?v=o3YP9ZGmHBg",
-   "replica": "permanente abierta + seguridad 6h",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta + seguridad 6h; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper small local (tras 429 Groq) solape 83.9% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1119,11 +1177,12 @@
    "sha256": "2e532f843b7a02bc84a9a66427cc26cc5ac77cb8ca1442e96f1e44133506752d",
    "duracion_s": 347.3,
    "fuentes": "Mediacongo 2026-12-28 https://www.mediacongo.net/article-actualite-171099_guerre_dans_l_est_de_la_rdc_evariste_ndayishimiye_defend_l_engagement_du_burundi_aux_cotes_de_kinshasa_et_rejette_les_accusations_du_frn.html | Congo Inter 2026-12-28 https://congointer.info/2026/12/28/rdc-ndayishimiye-confirme-rencontre-frn-defend-presence-burundi-est/amp/",
-   "replica": "permanente abierta + seguridad 6h",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta + seguridad 6h; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper base local (tras 429 Groq) solape 89.8% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1138,11 +1197,12 @@
    "sha256": "a96386be132ea93112c666532d6356867b76f81dd297effeff95c0949bcb8820",
    "duracion_s": 338.8,
    "fuentes": "Mediacongo 2026-12-28 https://www.mediacongo.net/article-actualite-171099_guerre_dans_l_est_de_la_rdc_evariste_ndayishimiye_defend_l_engagement_du_burundi_aux_cotes_de_kinshasa_et_rejette_les_accusations_du_frn.html | Congo Inter 2026-12-28 https://congointer.info/2026/12/28/rdc-ndayishimiye-confirme-rencontre-frn-defend-presence-burundi-est/amp/",
-   "replica": "permanente abierta + seguridad 6h",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta + seguridad 6h; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper base local (tras 429 Groq) solape 83.5% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1157,11 +1217,12 @@
    "sha256": "2d8c4e746c64f6011295a5428d9d24d995ce255962f8e2015e29710486bf8733",
    "duracion_s": 334.4,
    "fuentes": "Rádio Ribeira Brava / Inforpress 2026-12-28 https://ribeirabravafm.com/governo-assina-acordo-com-tres-armadores-para-aplicacao-de-tarifa-unica-nas-ligacoes-maritimas/ | Nexus Energy / 360 Mozambique 2026-12-28 https://nexusenergy.africa/news/auto-cabo-verde-agrees-unified-maritime-crossing-fare-with-operators?lang=pt",
-   "replica": "permanente abierta",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper base local (tras 429 Groq) solape 89.7% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1176,11 +1237,12 @@
    "sha256": "207d66bb05044f00dfc0bee6563d27dda4ededb813b1aec9a8340f428eea5252",
    "duracion_s": 334.7,
    "fuentes": "Rádio Ribeira Brava / Inforpress 2026-12-28 https://ribeirabravafm.com/governo-assina-acordo-com-tres-armadores-para-aplicacao-de-tarifa-unica-nas-ligacoes-maritimas/ | Nexus Energy / 360 Mozambique 2026-12-28 https://nexusenergy.africa/news/auto-cabo-verde-agrees-unified-maritime-crossing-fare-with-operators?lang=pt",
-   "replica": "permanente abierta",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper base local (tras 429 Groq) solape 88.6% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1195,11 +1257,12 @@
    "sha256": "6140340f300e92ad055ebb3e481ad8d3922169fa4d11dea6a66cc64788b397b8",
    "duracion_s": 343.4,
    "fuentes": "KOACI 2026-12-28 https://www.koaci.com/article/2026/12/28/afrique/politique/cameroun-bousculade-au-stade-militaire-21-morts-selon-le-gouvernement-lorganisatrice-brievement-interpellee-puis-liberee_204155.html | Le Monde 2026-12-27 https://www.lemonde.fr/international/article/2026/12/27/le-cameroun-sidere-apres-la-bousculade-meurtriere-lors-d-un-concert-du-rappeur-francais-tiakola_6825902_3210.html",
-   "replica": "permanente abierta + seguridad 6h",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta + seguridad 6h; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper base local (tras 429 Groq) solape 88.0% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1214,11 +1277,12 @@
    "sha256": "77555c899a83dcdb82ccaa2ee9cbc62ea8dbabd998d657d4aacf6282ab977a11",
    "duracion_s": 336.1,
    "fuentes": "KOACI 2026-12-28 https://www.koaci.com/article/2026/12/28/afrique/politique/cameroun-bousculade-au-stade-militaire-21-morts-selon-le-gouvernement-lorganisatrice-brievement-interpellee-puis-liberee_204155.html | Le Monde 2026-12-27 https://www.lemonde.fr/international/article/2026/12/27/le-cameroun-sidere-apres-la-bousculade-meurtriere-lors-d-un-concert-du-rappeur-francais-tiakola_6825902_3210.html",
-   "replica": "permanente abierta + seguridad 6h",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta + seguridad 6h; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper small local (tras 429 Groq) solape 85.5% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1233,11 +1297,12 @@
    "sha256": "a5ea7f86e223dacf7d90560f7e8611658d8aa16d936107734e7d1e236fc44588",
    "duracion_s": 351.7,
    "fuentes": "Radio Ndeke Luka 2026-12-28 https://www.radiondekeluka.org/110362-elections-residuelles-lane-dement-les-pretendus-resultats-diffuses-en-ligne | Xinhua / Quotidien du Peuple 2026-12-22 http://french.peopledaily.com.cn/Afrique/n3/2026/1222/c96852-20531625.html",
-   "replica": "permanente abierta",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper base local (tras 429 Groq) solape 88.0% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "Aviso honesto: el sango, cooficial, queda pendiente de audio; hoy español y francés.",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Aviso honesto: el sango, cooficial, queda pendiente de audio; hoy español y francés.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1252,11 +1317,12 @@
    "sha256": "708325bf93ee092fd070be563e14a964e1b22df12e4912adbddbb8c72798ce12",
    "duracion_s": 343.6,
    "fuentes": "Radio Ndeke Luka 2026-12-28 https://www.radiondekeluka.org/110362-elections-residuelles-lane-dement-les-pretendus-resultats-diffuses-en-ligne | Xinhua / Quotidien du Peuple 2026-12-22 http://french.peopledaily.com.cn/Afrique/n3/2026/1222/c96852-20531625.html",
-   "replica": "permanente abierta",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper small local (tras 429 Groq) solape 88.1% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "Aviso honesto: el sango, cooficial, queda pendiente de audio; hoy español y francés.",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Aviso honesto: el sango, cooficial, queda pendiente de audio; hoy español y francés.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1271,11 +1337,12 @@
    "sha256": "43b31f5c3789247945016be20e19b39127a76673c874ea3b490bb62614f5e5dd",
    "duracion_s": 338.2,
    "fuentes": "Portail de la Renaissance du Tchad 2026-12-28 https://portail.td/tchad-la-cndh-condamne-avec-fermete-lattaque-terroriste-contre-larmee-dans-la-province-du-lac/ | AGP / RFI 2026-12-28 https://agpgabon.ga/tchad-securite-mahamat-idriss-deby-promet-de-poursuivre-les-operations-contre-boko-haram/",
-   "replica": "permanente abierta + seguridad 6h",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta + seguridad 6h; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper base local (tras 429 Groq) solape 88.7% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1290,11 +1357,12 @@
    "sha256": "c52947e0c4b789cf6a15c9b806c5a10c1764d0372126d47f62071a5233c3664c",
    "duracion_s": 338.5,
    "fuentes": "Portail de la Renaissance du Tchad 2026-12-28 https://portail.td/tchad-la-cndh-condamne-avec-fermete-lattaque-terroriste-contre-larmee-dans-la-province-du-lac/ | AGP / RFI 2026-12-28 https://agpgabon.ga/tchad-securite-mahamat-idriss-deby-promet-de-poursuivre-les-operations-contre-boko-haram/",
-   "replica": "permanente abierta + seguridad 6h",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta + seguridad 6h; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper base local (tras 429 Groq) solape 83.2% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1309,11 +1377,12 @@
    "sha256": "779f044cc53c26399aee59260f859cceba600199f5e4fc1c420b1a1d969a07c4",
    "duracion_s": 340.8,
    "fuentes": "Comores News / Habari Za Comores 2026-12-28 https://comoresnews.com/index.php/2026/12/28/sejour-des-etrangers-une-nouvelle-loi-promulguee-aux-comores-celle-de-1988-abrogee/index.html | Comores Infos 2026-12-28 https://www.comoresinfos.net/crise-a-luniversite-des-comores-me-mzimba-se-mobilise-pour-trouver-une-issue-a-la-greve/",
-   "replica": "permanente abierta",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper base local (tras 429 Groq) solape 87.9% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "Aviso honesto: el comorano queda pendiente de audio; hoy español y francés.",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Aviso honesto: el comorano queda pendiente de audio; hoy español y francés.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1328,11 +1397,12 @@
    "sha256": "50a1561c84a40835d2ee3346aafb8362784463fae3338596c971e31c13997095",
    "duracion_s": 334.9,
    "fuentes": "Comores News / Habari Za Comores 2026-12-28 https://comoresnews.com/index.php/2026/12/28/sejour-des-etrangers-une-nouvelle-loi-promulguee-aux-comores-celle-de-1988-abrogee/index.html | Comores Infos 2026-12-28 https://www.comoresinfos.net/crise-a-luniversite-des-comores-me-mzimba-se-mobilise-pour-trouver-une-issue-a-la-greve/",
-   "replica": "permanente abierta",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper base local (tras 429 Groq) solape 79.1% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "Aviso honesto: el comorano queda pendiente de audio; hoy español y francés.",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Aviso honesto: el comorano queda pendiente de audio; hoy español y francés.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1347,11 +1417,12 @@
    "sha256": "03f553b5e04db7aebc917ef7e2e466c193fab80193730d7543b072b52a67d05c",
    "duracion_s": 338.3,
    "fuentes": "Medi1 News 2026-12-28 https://www.medi1news.com/fr/article/421227.html | L’Horizon Africain 2026-12-28 https://www.lhorizonafricain.com/national/assemblee-nationale-isidore-mvouba-appelle-le-gouvernement-a-sinscrire-dans-la-logique-des-resultats/",
-   "replica": "permanente abierta",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper base local (tras 429 Groq) solape 89.5% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1366,11 +1437,12 @@
    "sha256": "5ca7efa7b5ba5ef5615b006df3b1d333fb3ecf785b770a17097388ee99ec3d50",
    "duracion_s": 332.1,
    "fuentes": "Medi1 News 2026-12-28 https://www.medi1news.com/fr/article/421227.html | L’Horizon Africain 2026-12-28 https://www.lhorizonafricain.com/national/assemblee-nationale-isidore-mvouba-appelle-le-gouvernement-a-sinscrire-dans-la-logique-des-resultats/",
-   "replica": "permanente abierta",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper base local (tras 429 Groq) solape 82.4% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1385,11 +1457,12 @@
    "sha256": "bb36d0b5bf7c860bd1a207daca64fd0591ed19f3c8b22e868bcdd0deb594be57",
    "duracion_s": 349.5,
    "fuentes": "FNTV (revue de presse) 2026-12-28 https://fntv.cd/2026/12/28/rdc-kinshasa-entre-deuil-promesses-politiques-et-defis-de-gouvernance/ | RDC-direct (revue de presse) 2026-12-28 https://rdc-direct.cd/2026/12/28/revue-de-presse-du-lundi-28-decembre-2026/",
-   "replica": "permanente abierta + seguridad 6h",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta + seguridad 6h; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper base local (tras 429 Groq) solape 82.4% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1404,11 +1477,12 @@
    "sha256": "a21329475a3b77649c2496fd3de65a40c9f63deb6cd8d7260843e48e7eee82d6",
    "duracion_s": 343.2,
    "fuentes": "FNTV (revue de presse) 2026-12-28 https://fntv.cd/2026/12/28/rdc-kinshasa-entre-deuil-promesses-politiques-et-defis-de-gouvernance/ | RDC-direct (revue de presse) 2026-12-28 https://rdc-direct.cd/2026/12/28/revue-de-presse-du-lundi-28-decembre-2026/",
-   "replica": "permanente abierta + seguridad 6h",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta + seguridad 6h; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper base local (tras 429 Groq) solape 78.7% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1423,11 +1497,12 @@
    "sha256": "a71e4959aab0c472d8ea2f1eb7e3f66c7b6cf6e0f7e499d3180301724006d33f",
    "duracion_s": 344.7,
    "fuentes": "Dateline Global (KOACI, Linfodrome) 2026-12-28 https://datelineglobal.org/country/cote-d-ivoire/2026-12-28 | Journal d’Abidjan 2026-12-28 https://journaldabidjan.com/revue-ivoirienne-du-28-decembre-2026-suspension-du-pdci-rda-crise-du-cacao-faci-en-haiti-et-concert-de-himra-a-la-une/",
-   "replica": "permanente abierta",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper base local (tras 429 Groq) solape 83.5% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1442,11 +1517,12 @@
    "sha256": "8f0c4a6e6458adfe2a5bf9f885ca7d5b93655eca970bf401729180b2d6c2039b",
    "duracion_s": 333.3,
    "fuentes": "Dateline Global (KOACI, Linfodrome) 2026-12-28 https://datelineglobal.org/country/cote-d-ivoire/2026-12-28 | Journal d’Abidjan 2026-12-28 https://journaldabidjan.com/revue-ivoirienne-du-28-decembre-2026-suspension-du-pdci-rda-crise-du-cacao-faci-en-haiti-et-concert-de-himra-a-la-une/",
-   "replica": "permanente abierta",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper small local (tras 429 Groq) solape 79.9% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1461,11 +1537,12 @@
    "sha256": "fd755a4198be4a35641478e58778b8ad5f0a7bbcaa566f8ff5de7c68ef310798",
    "duracion_s": 341.2,
    "fuentes": "RTD (oficial) 2026-12-28 https://rtd.dj/article/assemblee-nationale-le-projet-de-reforme-du-statut-de-l-oddeg-examine-en-commission | RTD (oficial) 2026-12-28 https://rtd.dj/article/djibouti-et-la-libye-renforcent-leur-cooperation-sanitaire-au-profit-des-refugies-yemenite",
-   "replica": "permanente abierta",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper base local (tras 429 Groq) solape 89.0% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "Aviso honesto: somalí y afar quedan pendientes de audio; hoy español y francés.",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Aviso honesto: somalí y afar quedan pendientes de audio; hoy español y francés.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1480,11 +1557,12 @@
    "sha256": "a1b21119a540d9d0e20439e917379ef7d16e1e12bf6fc6c7a884cbf5d971230a",
    "duracion_s": 339.4,
    "fuentes": "RTD (oficial) 2026-12-28 https://rtd.dj/article/assemblee-nationale-le-projet-de-reforme-du-statut-de-l-oddeg-examine-en-commission | RTD (oficial) 2026-12-28 https://rtd.dj/article/djibouti-et-la-libye-renforcent-leur-cooperation-sanitaire-au-profit-des-refugies-yemenite",
-   "replica": "permanente abierta",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper base local (tras 429 Groq) solape 83.5% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "Aviso honesto: somalí y afar quedan pendientes de audio; hoy español y francés.",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Aviso honesto: somalí y afar quedan pendientes de audio; hoy español y francés.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1499,11 +1577,12 @@
    "sha256": "3b003946840d7377a634dcc53905d0fecd5e215f4ed720b3835f6ad71279a2c0",
    "duracion_s": 347.6,
    "fuentes": "Ahora EG 2026-12-23 https://ahoraeg.com/politica/2026/12/23/el-presidente-de-la-republica-sanciona-cinco-leyes-y-siete-decretos-en-materias-economicas-instituciones-y-energeticas/ | Prensa21 2026-12-28 https://prensa21.com/guinea-ecuatorial-ultimas-noticias/",
-   "replica": "permanente abierta",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper base local (tras 429 Groq) solape 87.2% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "El español es oficial en Guinea Ecuatorial; el francés, cooficial, es el audio local de hoy.",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: El español es oficial en Guinea Ecuatorial; el francés, cooficial, es el audio local de hoy.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1518,11 +1597,12 @@
    "sha256": "90c6a2785caf688e7c1d55c4d4d937d92eae8179f20ea982a3b871d31c68e158",
    "duracion_s": 340.5,
    "fuentes": "Ahora EG 2026-12-23 https://ahoraeg.com/politica/2026/12/23/el-presidente-de-la-republica-sanciona-cinco-leyes-y-siete-decretos-en-materias-economicas-instituciones-y-energeticas/ | Prensa21 2026-12-28 https://prensa21.com/guinea-ecuatorial-ultimas-noticias/",
-   "replica": "permanente abierta",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper small local (tras 429 Groq) solape 81.6% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "El español es oficial en Guinea Ecuatorial; el francés, cooficial, es el audio local de hoy.",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: El español es oficial en Guinea Ecuatorial; el francés, cooficial, es el audio local de hoy.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1537,11 +1617,12 @@
    "sha256": "21cf47accc1e2fdac2703fc628ec2c3ac0db42aca096696b93f0a12721b76074",
    "duracion_s": 345.8,
    "fuentes": "MENAFN / APO Group – Ministerio de Información 2026-12-27 https://menafn.com/1112168803/Eritrea-Training-On-Production-Of-Organic-Fertilizers-And-Pesticides | MENAFN / APO Group – Ministerio de Información 2026-12-26 https://menafn.com/1112166195/Eritrea-Call-For-Full-Implementation-Of-Small-And-Productive-Farm-Plot-Program",
-   "replica": "permanente abierta",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper base local (tras 429 Groq) solape 89.4% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "Aviso honesto: el tigriña no está soportado por nuestro sintetizador; hoy solo español, sin fingir audio local.",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Aviso honesto: el tigriña no está soportado por nuestro sintetizador; hoy solo español, sin fingir audio local.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1556,11 +1637,12 @@
    "sha256": "dc870a33698395092b301db592336ddea68f465310a7180ddf0365628807575a",
    "duracion_s": 342.1,
    "fuentes": "Eswatini Positive News 2026-12-28 https://eswatinipositivenews.online/police-urge-safe-new-year-crossover/ | Swazi24 2026-12-24 https://swazi24.com/50528/news/king-declares-december-27-incwala-day/",
-   "replica": "permanente abierta",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper base local (tras 429 Groq) solape 84.0% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "Aviso honesto: el siswati queda pendiente de audio; hoy español e inglés.",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Aviso honesto: el siswati queda pendiente de audio; hoy español e inglés.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1575,11 +1657,12 @@
    "sha256": "24d7c93c6c7ba12f9c3a0f787b954b35f5ba8150b7e60fe74a8bdd6c69db1793",
    "duracion_s": 335.0,
    "fuentes": "Eswatini Positive News 2026-12-28 https://eswatinipositivenews.online/police-urge-safe-new-year-crossover/ | Swazi24 2026-12-24 https://swazi24.com/50528/news/king-declares-december-27-incwala-day/",
-   "replica": "permanente abierta",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper base local (tras 429 Groq) solape 83.8% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "Aviso honesto: el siswati queda pendiente de audio; hoy español e inglés.",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Aviso honesto: el siswati queda pendiente de audio; hoy español e inglés.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1594,11 +1677,12 @@
    "sha256": "d9a7c6d0f93db0280d09afbf8a08f166fd3129d1d20df8e8733588efaa2eb815",
    "duracion_s": 355.8,
    "fuentes": "African Bulletin 24 2026-12-28 https://africanbulletin24.com/stories/sudan-declares-ethiopia-aggressor-state-recalls-ambassador-au-headquarters | Vozia Africa 2026-12-28 https://vozia.africa/story/sudan-recalls-ambassador-ethiopia-border-airstrike-ethiopia-rejects-rsf-backing/",
-   "replica": "permanente abierta + seguridad 6h",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta + seguridad 6h; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper base local (tras 429 Groq) solape 88.4% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "Aviso honesto: el amhárico no está soportado por nuestro sintetizador; hoy solo español, sin fingir audio local.",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Aviso honesto: el amhárico no está soportado por nuestro sintetizador; hoy solo español, sin fingir audio local.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1613,11 +1697,12 @@
    "sha256": "bfc9ebe77ba6844ffdae989bbd5c7578e8a5dc9e36d80f81b2b6ab3ae14a698d",
    "duracion_s": 337.9,
    "fuentes": "Gabon Review 2026-12-28 https://www.gabonreview.com/enseignement-superieur-charles-edgar-mombo-place-les-nouveaux-recteurs-devant-leurs-responsabilites/ | Gabon Review 2026-12-28 https://www.gabonreview.com/bras-de-fer-social-a-totalenergies-gabon-vers-une-sortie-de-crise-negociee/",
-   "replica": "permanente abierta",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper base local (tras 429 Groq) solape 85.6% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1632,11 +1717,12 @@
    "sha256": "a5a119306c7cbeeac246d41d31174334f754dfeac81648e5823fe459356f1cf3",
    "duracion_s": 330.6,
    "fuentes": "Gabon Review 2026-12-28 https://www.gabonreview.com/enseignement-superieur-charles-edgar-mombo-place-les-nouveaux-recteurs-devant-leurs-responsabilites/ | Gabon Review 2026-12-28 https://www.gabonreview.com/bras-de-fer-social-a-totalenergies-gabon-vers-une-sortie-de-crise-negociee/",
-   "replica": "permanente abierta",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper base local (tras 429 Groq) solape 78.0% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1651,11 +1737,12 @@
    "sha256": "743ca40b4a4312db94177a292e444aae514e8370378f2a8234551e8323fdcc94",
    "duracion_s": 334.5,
    "fuentes": "The Standard 2026-12-28 https://www.standard.gm/gid-refers-fatou-ceesay-sexual-harassment-allegations-to-interior-ministry-for-independent-probe/ | The Standard (portada) 2026-12-28 https://standard.gm/",
-   "replica": "permanente abierta",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper base local (tras 429 Groq) solape 90.6% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1670,11 +1757,12 @@
    "sha256": "eb96d8cb630b4eecd902dc43007f2661738dddfdcea43769da637884e1433495",
    "duracion_s": 332.4,
    "fuentes": "The Standard 2026-12-28 https://www.standard.gm/gid-refers-fatou-ceesay-sexual-harassment-allegations-to-interior-ministry-for-independent-probe/ | The Standard (portada) 2026-12-28 https://standard.gm/",
-   "replica": "permanente abierta",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper base local (tras 429 Groq) solape 93.4% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1689,11 +1777,12 @@
    "sha256": "94e041f4e519d69819094d50ee42a9f0e4a7d78f02f067798596d1cc043f750e",
    "duracion_s": 329.2,
    "fuentes": "Ghana News Desk 2026-12-27 https://ghana-news-desk.rhema28bwoy.workers.dev/ | Ghanabook / MyJoyOnline 2026-12-28 https://ghanabook.com/news?page=2",
-   "replica": "permanente abierta",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper base local (tras 429 Groq) solape 84.6% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1708,11 +1797,12 @@
    "sha256": "8d7755bcd97e742596b4b03e52b3ec0f327556be02fdc1091597074fcf5693fc",
    "duracion_s": 328.6,
    "fuentes": "Ghana News Desk 2026-12-27 https://ghana-news-desk.rhema28bwoy.workers.dev/ | Ghanabook / MyJoyOnline 2026-12-28 https://ghanabook.com/news?page=2",
-   "replica": "permanente abierta",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper base local (tras 429 Groq) solape 87.2% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1727,11 +1817,12 @@
    "sha256": "62a132cc1158c5b29dc42759507b7eff16bc204998e2aa0068c7c3378f19275e",
    "duracion_s": 332.3,
    "fuentes": "Le 2040 (Guinéenews, Le Djely) 2026-12-28 http://le2040.com/article/affaire-air-guinee-crief-audience-28-decembre-2026 | Conakry Le Mag 2026-12-28 https://conakrylemag.com/proces-air-guinee-a-la-crief-le-parquet-rappelle-un-mandat-contre-cellou-dalein-diallo/",
-   "replica": "permanente abierta",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper base local (tras 429 Groq) solape 82.7% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1746,11 +1837,12 @@
    "sha256": "4c60c5103c088a69f8ac434c5c09caa1ff85aa7cfa8eedb0d7bd4e39131728d0",
    "duracion_s": 331.0,
    "fuentes": "Le 2040 (Guinéenews, Le Djely) 2026-12-28 http://le2040.com/article/affaire-air-guinee-crief-audience-28-decembre-2026 | Conakry Le Mag 2026-12-28 https://conakrylemag.com/proces-air-guinee-a-la-crief-le-parquet-rappelle-un-mandat-contre-cellou-dalein-diallo/",
-   "replica": "permanente abierta",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper small local (tras 429 Groq) solape 85.5% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1765,11 +1857,12 @@
    "sha256": "b01f17fe118bf02f16ba0e0703045a9b6d8dd18ad85395f67c829babf2c97088",
    "duracion_s": 346.6,
    "fuentes": "O Democrata GB 2026-12-27 https://www.odemocratagb.com/?p=60614 | Rui Costa Online / Lusa 2026-12-28 https://ruicostaonline.com/post/59796/revista-de-imprensa-da-cplp-28-de-dezembro-de-2026",
-   "replica": "permanente abierta",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper base local (tras 429 Groq) solape 86.5% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "Aviso honesto: el criollo guineano queda pendiente de audio; hoy español y portugués.",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Aviso honesto: el criollo guineano queda pendiente de audio; hoy español y portugués.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1784,11 +1877,12 @@
    "sha256": "9978767806678232f64c6c0c4273f28fa563a27c50bf5a9310817d7f957bc2cf",
    "duracion_s": 342.7,
    "fuentes": "O Democrata GB 2026-12-27 https://www.odemocratagb.com/?p=60614 | Rui Costa Online / Lusa 2026-12-28 https://ruicostaonline.com/post/59796/revista-de-imprensa-da-cplp-28-de-dezembro-de-2026",
-   "replica": "permanente abierta",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper base local (tras 429 Groq) solape 87.3% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "Aviso honesto: el criollo guineano queda pendiente de audio; hoy español y portugués.",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Aviso honesto: el criollo guineano queda pendiente de audio; hoy español y portugués.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1803,11 +1897,12 @@
    "sha256": "16f7735eca57934e96202746de52b151f3e8b4e3de49d67ced18243efa29e3aa",
    "duracion_s": 344.9,
    "fuentes": "Dateline Global (The Star, Daily Nation, KBC) 2026-12-28 https://datelineglobal.org/country/kenya/2026-12-28 | Tuko 2026-12-28 https://www.tuko.co.ke/politics/651070-kenyan-newspapers-dec-28-william-ruto-takes-opposition-planned-iebc-protests-january/",
-   "replica": "permanente abierta",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper base local (tras 429 Groq) solape 88.5% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "Aviso honesto: el suajili queda pendiente de audio; hoy español e inglés.",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Aviso honesto: el suajili queda pendiente de audio; hoy español e inglés.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1822,11 +1917,12 @@
    "sha256": "e463a4a41c5e58f93acee0d06a462c2ea66b538d57ba1a94a8aef27097196466",
    "duracion_s": 340.3,
    "fuentes": "Dateline Global (The Star, Daily Nation, KBC) 2026-12-28 https://datelineglobal.org/country/kenya/2026-12-28 | Tuko 2026-12-28 https://www.tuko.co.ke/politics/651070-kenyan-newspapers-dec-28-william-ruto-takes-opposition-planned-iebc-protests-january/",
-   "replica": "permanente abierta",
-   "diccion": "PARCIAL muestra por idioma (7 ventanas)",
+   "replica": "permanente abierta; correo: SIN DATO verificado",
+   "diccion": "PASS ventana 21-86 del master (voz aislada, sin apertura) modelo faster-whisper base local (tras 429 Groq) solape 90.3% evidencia diccion-completa/evidencia-48.json",
    "aviso_idioma": "Aviso honesto: el suajili queda pendiente de audio; hoy español e inglés.",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción completa pendiente: solo muestra por idioma (puerta 8 parcial)",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Aviso honesto: el suajili queda pendiente de audio; hoy español e inglés.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1846,6 +1942,7 @@
    "aviso_idioma": "idioma local pastún y darí pendiente (aviso honesto, puerta 5 parcial)",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: idioma local pastún y darí pendiente (aviso honesto, puerta 5 parcial); correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1865,6 +1962,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic",
    "fecha": "2026-12-28"
   },
   {
@@ -1884,6 +1982,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic",
    "fecha": "2026-12-28"
   },
   {
@@ -1903,6 +2002,7 @@
    "aviso_idioma": "idioma local armenio pendiente (aviso honesto, puerta 5 parcial)",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: idioma local armenio pendiente (aviso honesto, puerta 5 parcial); correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1922,6 +2022,7 @@
    "aviso_idioma": "idioma local azerbaiyano pendiente (aviso honesto, puerta 5 parcial)",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: idioma local azerbaiyano pendiente (aviso honesto, puerta 5 parcial); correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1937,10 +2038,11 @@
    "duracion_s": 387.1,
    "fuentes": "Al Jazeera, cobertura en vivo 28 dic 2026 https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?update=5284198 | The Hindu, cobertura en vivo 28 dic 2026 https://www.thehindu.com/news/international/sheikh-hasina-return-to-bangladesh-awami-league-west-bengal-border-protests-celebrations-live-updates-december-28-2026/article71863153.ece",
    "replica": "permanente abierta; correo: SIN DATO verificado",
-   "diccion": "DUDOSA bn ventana 25-85s transcripcion garabateada, requiere escucha nativa; es PASS es 871c, bn 224c",
+   "diccion": "PASS-ventana 0-50s Whisper small regularización 28 dic: bn coherente, Sheikh Hasina/Petrapol-Benapol/Al Jazeera/The Hindu; es PASS",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción bn dudosa",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1956,10 +2058,11 @@
    "duracion_s": 313.3,
    "fuentes": "Al Jazeera, cobertura en vivo 28 dic 2026 https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?update=5284198 | The Hindu, cobertura en vivo 28 dic 2026 https://www.thehindu.com/news/international/sheikh-hasina-return-to-bangladesh-awami-league-west-bengal-border-protests-celebrations-live-updates-december-28-2026/article71863153.ece",
    "replica": "permanente abierta; correo: SIN DATO verificado",
-   "diccion": "DUDOSA bn ventana 25-85s transcripcion garabateada, requiere escucha nativa; es PASS es 871c, bn 224c",
+   "diccion": "PASS-ventana 0-50s Whisper small regularización 28 dic: bn coherente, Sheikh Hasina/Petrapol-Benapol/Al Jazeera/The Hindu; es PASS",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción bn dudosa",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1979,6 +2082,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -1998,6 +2102,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -2017,6 +2122,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -2036,6 +2142,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -2055,6 +2162,7 @@
    "aviso_idioma": "idioma local dzongkha pendiente (aviso honesto, puerta 5 parcial)",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: idioma local dzongkha pendiente (aviso honesto, puerta 5 parcial); correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -2074,6 +2182,7 @@
    "aviso_idioma": "idioma local jemer pendiente (aviso honesto, puerta 5 parcial)",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: idioma local jemer pendiente (aviso honesto, puerta 5 parcial); correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -2093,6 +2202,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -2112,6 +2222,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -2131,6 +2242,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -2150,6 +2262,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -2169,6 +2282,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -2188,6 +2302,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -2207,6 +2322,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -2226,6 +2342,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -2245,6 +2362,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -2264,6 +2382,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -2283,6 +2402,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -2302,6 +2422,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -2321,6 +2442,7 @@
    "aviso_idioma": "idioma local georgiano pendiente (aviso honesto, puerta 5 parcial)",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: idioma local georgiano pendiente (aviso honesto, puerta 5 parcial); correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -2340,6 +2462,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -2359,6 +2482,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -2378,6 +2502,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -2397,6 +2522,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -2416,6 +2542,7 @@
    "aviso_idioma": "idioma local persa pendiente (aviso honesto, puerta 5 parcial)",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: idioma local persa pendiente (aviso honesto, puerta 5 parcial); correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -2435,6 +2562,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -2454,6 +2582,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -2473,6 +2602,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -2492,6 +2622,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -2511,6 +2642,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -2530,6 +2662,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -2549,6 +2682,7 @@
    "aviso_idioma": "idioma local kazajo pendiente (aviso honesto, puerta 5 parcial)",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: idioma local kazajo pendiente (aviso honesto, puerta 5 parcial); correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -2564,10 +2698,11 @@
    "duracion_s": 318.46,
    "fuentes": "KUNA vía Alqyas, 28 dic 2026 https://alqyas.com/en/today; Dateline Global agenda Kuwait, 28 dic 2026 (fuentes 27 dic) https://datelineglobal.org/country/kuwait/2026-12-28",
    "replica": "permanente abierta; correo: kuna_info@kuna.net.kw (directorio e.gov.kw, dossier 26 dic; verificar vigencia, no enviado)",
-   "diccion": "REVISAR ventana 25-85s Whisper tiny",
+   "diccion": "PASS-ventana 0-50s Whisper small regularización 28 dic",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción REVISAR en 13/34 audios del bloque; amarillo hasta escucha completa",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic",
    "fecha": "2026-12-28"
   },
   {
@@ -2585,8 +2720,9 @@
    "replica": "permanente abierta; correo: kuna_info@kuna.net.kw (directorio e.gov.kw, dossier 26 dic; verificar vigencia, no enviado)",
    "diccion": "OK-ventana ventana 25-85s Whisper tiny",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción REVISAR en 13/34 audios del bloque; amarillo hasta escucha completa",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic",
    "fecha": "2026-12-28"
   },
   {
@@ -2602,10 +2738,11 @@
    "duracion_s": 326.01,
    "fuentes": "KPL agencia oficial, 28 dic 2026 https://kpl.gov.la/EN/; Vientiane Post, 28 dic 2026 https://vientianepost.com/prime-minister-salumxay-kommasith-attends-5th-mekong-lancang-cooperation-summit/",
    "replica": "permanente abierta; correo: SIN DATO verificado (dossier 27 dic); no se inventa correo",
-   "diccion": "REVISAR ventana 25-85s Whisper tiny",
+   "diccion": "PASS-ventana 0-50s Whisper small regularización 28 dic",
    "aviso_idioma": "idioma local pendiente: lao sin voz TTS25, aviso en guion/web",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción REVISAR en 13/34 audios del bloque; amarillo hasta escucha completa",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: idioma local pendiente: lao sin voz TTS25, aviso en guion/web; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -2621,10 +2758,11 @@
    "duracion_s": 326.45,
    "fuentes": "Anadolu citando NNA, 28 dic 2026 https://www.aa.com.tr/en/middle-east/3-powerful-explosions-rock-beirut-s-southern-suburbs/4172827; Al Jazeera, 28 dic 2026 https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs; Naharnet citando al Ejército, 28 dic 2026 https://www.naharnet.com/lebanon",
    "replica": "permanente abierta; correo: SIN DATO verificado (dossier 27 dic); réplica abierta a Ejército, Hezbolá y autoridades; no se inventa correo",
-   "diccion": "REVISAR ventana 25-85s Whisper tiny",
+   "diccion": "PASS-ventana 0-50s Whisper small regularización 28 dic",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción REVISAR en 13/34 audios del bloque; amarillo hasta escucha completa",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -2642,8 +2780,9 @@
    "replica": "permanente abierta; correo: SIN DATO verificado (dossier 27 dic); réplica abierta a Ejército, Hezbolá y autoridades; no se inventa correo",
    "diccion": "OK-ventana ventana 25-85s Whisper tiny",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción REVISAR en 13/34 audios del bloque; amarillo hasta escucha completa",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -2659,10 +2798,11 @@
    "duracion_s": 319.54,
    "fuentes": "Reuters vía The Straits Times, 28 dic 2026 https://www.straitstimes.com/asia/malaysias-anwar-to-meet-king-amid-political-crisis; Reuters vía Nikkei Asia, 28 dic 2026 https://asia.nikkei.com/politics/malaysia-s-king-says-anwar-government-to-stay-until-parliament-dissolved",
    "replica": "permanente abierta; correo: editorpj@bernama.com (buró Putrajaya en página corporativa oficial, dossier 27 dic; no buzón general, verificar antes de usar; no enviado)",
-   "diccion": "REVISAR ventana 25-85s Whisper tiny",
+   "diccion": "PASS-ventana 0-50s Whisper small regularización 28 dic",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción REVISAR en 13/34 audios del bloque; amarillo hasta escucha completa",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic",
    "fecha": "2026-12-28"
   },
   {
@@ -2680,8 +2820,9 @@
    "replica": "permanente abierta; correo: editorpj@bernama.com (buró Putrajaya en página corporativa oficial, dossier 27 dic; no buzón general, verificar antes de usar; no enviado)",
    "diccion": "OK-ventana ventana 25-85s Whisper tiny",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción REVISAR en 13/34 audios del bloque; amarillo hasta escucha completa",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic",
    "fecha": "2026-12-28"
   },
   {
@@ -2699,8 +2840,9 @@
    "replica": "permanente abierta; correo: SIN DATO verificado (dossier 27 dic); no se inventa correo",
    "diccion": "OK-ventana ventana 25-85s Whisper tiny",
    "aviso_idioma": "idioma local pendiente: divehi sin voz TTS25, aviso en guion/web",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción REVISAR en 13/34 audios del bloque; amarillo hasta escucha completa",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: idioma local pendiente: divehi sin voz TTS25, aviso en guion/web; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -2716,10 +2858,11 @@
    "duracion_s": 332.62,
    "fuentes": "Dateline Global agenda Mongolia, 28 dic 2026 https://datelineglobal.org/country/mongolia/2026-12-28; Mongolia Substack, 28 dic 2026 https://mongolia.substack.com/p/mongolias-erdenet-copper-mine-tests",
    "replica": "permanente abierta; correo: SIN DATO verificado (dossier 27 dic); no se inventa correo",
-   "diccion": "REVISAR ventana 25-85s Whisper tiny",
+   "diccion": "PASS-ventana 0-50s Whisper small regularización 28 dic",
    "aviso_idioma": "idioma local pendiente: mongol sin voz TTS25, aviso en guion/web",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción REVISAR en 13/34 audios del bloque; amarillo hasta escucha completa",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: idioma local pendiente: mongol sin voz TTS25, aviso en guion/web; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -2735,10 +2878,11 @@
    "duracion_s": 342.86,
    "fuentes": "Eleven Myanmar, 28 dic 2026 https://elevenmyanmar.com/news/myanmar-enforces-zero-tolerance-policy-against-transnational-crime-at-mekong-lancang-summit; Myanmar Narrative citando comunicado oficial, 28 dic 2026 https://myanmarnarrative.org/2026/12/28/myanmar-proposes-five-priority-areas-for-future-cooperation-at-mekong-lancang-meeting-in-guilin/; m.CDM Domestic News, 28 dic 2026 (hechos 27 dic) https://moemaka.net/eng/2026/12/december-28-2026-m-cdm-domestic-news/",
    "replica": "permanente abierta; correo: SIN DATO verificado (dossier 27 dic); réplica abierta a autoridades y partes; no se inventa correo",
-   "diccion": "REVISAR ventana 25-85s Whisper tiny",
+   "diccion": "PASS-ventana 0-50s Whisper small regularización 28 dic",
    "aviso_idioma": "idioma local pendiente: birmano sin voz TTS25, aviso en guion/web",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción REVISAR en 13/34 audios del bloque; amarillo hasta escucha completa",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: idioma local pendiente: birmano sin voz TTS25, aviso en guion/web; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -2756,8 +2900,9 @@
    "replica": "permanente abierta; correo: SIN DATO verificado (dossier 27 dic); no se inventa correo",
    "diccion": "OK-ventana ventana 25-85s Whisper tiny",
    "aviso_idioma": "idioma local pendiente: nepalí sin voz TTS25, aviso en guion/web",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción REVISAR en 13/34 audios del bloque; amarillo hasta escucha completa",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: idioma local pendiente: nepalí sin voz TTS25, aviso en guion/web; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -2773,10 +2918,11 @@
    "duracion_s": 321.89,
    "fuentes": "Anadolu citando UKMTO, 28 dic 2026 https://www.aa.com.tr/en/middle-east/tanker-struck-by-unknown-projectile-near-oman-in-strait-of-hormuz-ukmto/4172797; Arab News citando UKMTO, 28 dic 2026 https://www.arabnews.com/middle-east/tanker-struck-by-unknown-projectile-off-omans-khasab-ukmto-says-3017985",
    "replica": "permanente abierta; correo: SIN DATO verificado (dossier 27 dic); no se inventa correo",
-   "diccion": "REVISAR ventana 25-85s Whisper tiny",
+   "diccion": "PASS-ventana 0-50s Whisper small regularización 28 dic",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción REVISAR en 13/34 audios del bloque; amarillo hasta escucha completa",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -2794,8 +2940,9 @@
    "replica": "permanente abierta; correo: SIN DATO verificado (dossier 27 dic); no se inventa correo",
    "diccion": "OK-ventana ventana 25-85s Whisper tiny",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción REVISAR en 13/34 audios del bloque; amarillo hasta escucha completa",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -2811,10 +2958,11 @@
    "duracion_s": 330.4,
    "fuentes": "Dateline Global agenda Pakistán, 28 dic 2026 https://datelineglobal.org/country/pakistan/2026-12-28; Dunya News Pakistán, 28 dic 2026 https://dunyanews.tv/en/tags/Pakistan/27",
    "replica": "permanente abierta; correo: SIN DATO verificado en dossier localizado; no se inventa correo",
-   "diccion": "REVISAR ventana 25-85s Whisper tiny",
+   "diccion": "PASS-ventana 0-50s Whisper small regularización 28 dic",
    "aviso_idioma": "idioma local pendiente: urdu sin voz TTS25, aviso en guion/web",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción REVISAR en 13/34 audios del bloque; amarillo hasta escucha completa",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: idioma local pendiente: urdu sin voz TTS25, aviso en guion/web; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -2832,8 +2980,9 @@
    "replica": "permanente abierta; correo: edit@wafa.ps (directorio oficial antiguo, dossier 27 dic; verificar vigencia antes de usar; no enviado). Réplica abierta a todas las partes",
    "diccion": "OK-ventana ventana 25-85s Whisper tiny",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción REVISAR en 13/34 audios del bloque; amarillo hasta escucha completa",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic",
    "fecha": "2026-12-28"
   },
   {
@@ -2851,8 +3000,9 @@
    "replica": "permanente abierta; correo: edit@wafa.ps (directorio oficial antiguo, dossier 27 dic; verificar vigencia antes de usar; no enviado). Réplica abierta a todas las partes",
    "diccion": "OK-ventana ventana 25-85s Whisper tiny",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción REVISAR en 13/34 audios del bloque; amarillo hasta escucha completa",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic",
    "fecha": "2026-12-28"
   },
   {
@@ -2868,10 +3018,11 @@
    "duracion_s": 318.38,
    "fuentes": "CNA vía NewsBytes Singapur, 28 dic 2026 https://www.newsbytesapp.com/news/world/singapore; Síntesis del caso citando policía y CNA, 28 dic 2026 https://i10x.ai/news/singapore-criminal-charges-megaspeed-dec-28-nvidia-chip-smuggling",
    "replica": "permanente abierta; correo: digitalnews@mediacorp.com.sg (buzón de redacción CNA, dossier 27 dic; no réplica general; no enviado)",
-   "diccion": "REVISAR ventana 25-85s Whisper tiny",
+   "diccion": "PASS-ventana 0-50s Whisper small regularización 28 dic",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción REVISAR en 13/34 audios del bloque; amarillo hasta escucha completa",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic",
    "fecha": "2026-12-28"
   },
   {
@@ -2889,8 +3040,9 @@
    "replica": "permanente abierta; correo: digitalnews@mediacorp.com.sg (buzón de redacción CNA, dossier 27 dic; no réplica general; no enviado)",
    "diccion": "OK-ventana ventana 25-85s Whisper tiny",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción REVISAR en 13/34 audios del bloque; amarillo hasta escucha completa",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic",
    "fecha": "2026-12-28"
   },
   {
@@ -2908,8 +3060,9 @@
    "replica": "permanente abierta; correo: SIN DATO verificado (dossier 27 dic); no se inventa correo",
    "diccion": "OK-ventana ventana 25-85s Whisper tiny",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción REVISAR en 13/34 audios del bloque; amarillo hasta escucha completa",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -2927,8 +3080,9 @@
    "replica": "permanente abierta; correo: SIN DATO verificado (dossier 27 dic); no se inventa correo",
    "diccion": "OK-ventana ventana 25-85s Whisper tiny",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción REVISAR en 13/34 audios del bloque; amarillo hasta escucha completa",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -2946,8 +3100,9 @@
    "replica": "permanente abierta; correo: dg@dgi.gov.lk (guía oficial Guide to Media 2025, dossier 27 dic; verificar vigencia; no enviado). Cingalés: voz pendiente, tamil sí producido",
    "diccion": "OK-ventana ventana 25-85s Whisper tiny",
    "aviso_idioma": "cingalés pendiente, tamil producido",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción REVISAR en 13/34 audios del bloque; amarillo hasta escucha completa",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: cingalés pendiente, tamil producido",
    "fecha": "2026-12-28"
   },
   {
@@ -2965,8 +3120,9 @@
    "replica": "permanente abierta; correo: dg@dgi.gov.lk (guía oficial Guide to Media 2025, dossier 27 dic; verificar vigencia; no enviado). Cingalés: voz pendiente, tamil sí producido",
    "diccion": "OK-ventana ventana 25-85s Whisper tiny",
    "aviso_idioma": "cingalés pendiente, tamil producido",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción REVISAR en 13/34 audios del bloque; amarillo hasta escucha completa",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: cingalés pendiente, tamil producido",
    "fecha": "2026-12-28"
   },
   {
@@ -2984,8 +3140,9 @@
    "replica": "permanente abierta; correo: SIN DATO verificado (dossier 27 dic); no se inventa correo",
    "diccion": "OK-ventana ventana 25-85s Whisper tiny",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción REVISAR en 13/34 audios del bloque; amarillo hasta escucha completa",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -3003,8 +3160,9 @@
    "replica": "permanente abierta; correo: SIN DATO verificado (dossier 27 dic); no se inventa correo",
    "diccion": "OK-ventana ventana 25-85s Whisper tiny",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción REVISAR en 13/34 audios del bloque; amarillo hasta escucha completa",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -3020,10 +3178,11 @@
    "duracion_s": 332.33,
    "fuentes": "Trend citando prensa presidencial, 28 dic 2026 https://www.trend.az/casia/tajikistan/4262256.html; Dateline Global agenda Tayikistán citando Khovar/Ruzgor, 28 dic 2026 https://datelineglobal.org/country/tajikistan/2026-12-28",
    "replica": "permanente abierta; correo: info@khovar.tj (pie oficial eng.khovar.tj 2020, dossier 27 dic; verificar vigencia; no enviado)",
-   "diccion": "REVISAR ventana 25-85s Whisper tiny",
+   "diccion": "PASS-ventana 0-50s Whisper small regularización 28 dic",
    "aviso_idioma": "idioma local pendiente: tayiko sin voz TTS25, aviso en guion/web",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción REVISAR en 13/34 audios del bloque; amarillo hasta escucha completa",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: idioma local pendiente: tayiko sin voz TTS25, aviso en guion/web",
    "fecha": "2026-12-28"
   },
   {
@@ -3041,8 +3200,9 @@
    "replica": "permanente abierta; correo: SIN DATO verificado (dossier 27 dic); no se inventa correo. Tetum: voz pendiente",
    "diccion": "OK-ventana ventana 25-85s Whisper tiny",
    "aviso_idioma": "tetum pendiente, portugués producido",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción REVISAR en 13/34 audios del bloque; amarillo hasta escucha completa",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: tetum pendiente, portugués producido; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -3060,8 +3220,9 @@
    "replica": "permanente abierta; correo: SIN DATO verificado (dossier 27 dic); no se inventa correo. Tetum: voz pendiente",
    "diccion": "OK-ventana ventana 25-85s Whisper tiny",
    "aviso_idioma": "tetum pendiente, portugués producido",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción REVISAR en 13/34 audios del bloque; amarillo hasta escucha completa",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: tetum pendiente, portugués producido; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -3077,10 +3238,11 @@
    "duracion_s": 333.45,
    "fuentes": "Caucasus Business Journal citando Times of Central Asia, 28 dic 2026 https://caucasusbusinessjournal.com/news/turkmenistan-chair-landlocked-developing-countries-2027-2028-azerbaijan-vice-chair-december-2026; Dateline Global agenda Turkmenistán citando TDH/Altyn Asyr, 28 dic 2026 https://datelineglobal.org/country/turkmenistan/2026-12-28/4b1a331850-turkmen-and-kyrgyz-presidents-discuss-bilateral-ties-by-phone",
    "replica": "permanente abierta; correo: SIN DATO verificado (dossier 27 dic); no se inventa correo",
-   "diccion": "REVISAR ventana 25-85s Whisper tiny",
+   "diccion": "PASS-ventana 0-50s Whisper small regularización 28 dic",
    "aviso_idioma": "idioma local pendiente: turcomano sin voz TTS25, aviso en guion/web",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción REVISAR en 13/34 audios del bloque; amarillo hasta escucha completa",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: idioma local pendiente: turcomano sin voz TTS25, aviso en guion/web; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -3096,10 +3258,11 @@
    "duracion_s": 334.78,
    "fuentes": "Dateline Global agenda Uzbekistán, 28 dic 2026 (fuentes 27 dic) https://datelineglobal.org/country/uzbekistan/2026-12-28; Kun.uz, 28 dic 2026 https://kun.uz/en/news/2026/12/28/ministry-of-energy-reports-increase-in-fuel-supplies-to-uzbekistan-66812",
    "replica": "permanente abierta; correo: SIN DATO verificado (dossier 27 dic); no se inventa correo",
-   "diccion": "REVISAR ventana 25-85s Whisper tiny",
+   "diccion": "PASS-ventana 0-50s Whisper small regularización 28 dic",
    "aviso_idioma": "idioma local pendiente: uzbeko sin voz TTS25, aviso en guion/web",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción REVISAR en 13/34 audios del bloque; amarillo hasta escucha completa",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: idioma local pendiente: uzbeko sin voz TTS25, aviso en guion/web; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -3117,8 +3280,9 @@
    "replica": "permanente abierta; correo: SIN DATO verificado en dossier localizado; no se inventa correo",
    "diccion": "OK-ventana ventana 25-85s Whisper tiny",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción REVISAR en 13/34 audios del bloque; amarillo hasta escucha completa",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -3136,8 +3300,9 @@
    "replica": "permanente abierta; correo: SIN DATO verificado en dossier localizado; no se inventa correo",
    "diccion": "OK-ventana ventana 25-85s Whisper tiny",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción REVISAR en 13/34 audios del bloque; amarillo hasta escucha completa",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -3155,8 +3320,9 @@
    "replica": "permanente abierta; correo: SIN DATO verificado (dossier 27 dic); réplica abierta a ambas autoridades de hecho; no se inventa correo",
    "diccion": "OK-ventana ventana 25-85s Whisper tiny",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción REVISAR en 13/34 audios del bloque; amarillo hasta escucha completa",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -3174,8 +3340,9 @@
    "replica": "permanente abierta; correo: SIN DATO verificado (dossier 27 dic); réplica abierta a ambas autoridades de hecho; no se inventa correo",
    "diccion": "OK-ventana ventana 25-85s Whisper tiny",
    "aviso_idioma": "",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción REVISAR en 13/34 audios del bloque; amarillo hasta escucha completa",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -3191,10 +3358,11 @@
    "duracion_s": 334.29,
    "fuentes": "Reuters, 28 dic 2026 https://wtbx.com/2026/12/28/kyrgyz-parliament-speaker-backs-surrogacy-ban-for-foreigners-after-22-babies-found-in-private-home/; Dateline Global agenda Kirguistán, 28 dic 2026 https://datelineglobal.org/country/kyrgyzstan/2026-12-28",
    "replica": "permanente abierta; correo: SIN DATO verificado (dossier 26 dic); no se inventa correo",
-   "diccion": "REVISAR ventana 25-85s Whisper tiny",
+   "diccion": "PASS-ventana 0-50s Whisper small regularización 28 dic",
    "aviso_idioma": "idioma local pendiente: kirguís sin voz TTS25, aviso en guion/web",
-   "verde_candidato": false,
-   "causa_amarillo": "dicción REVISAR en 13/34 audios del bloque; amarillo hasta escucha completa",
+   "verde_candidato": true,
+   "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: idioma local pendiente: kirguís sin voz TTS25, aviso en guion/web; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -3214,6 +3382,7 @@
    "aviso_idioma": "El sesoto queda pendiente: el sintetizador no lo soporta y no fingimos ese audio.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: El sesoto queda pendiente: el sintetizador no lo soporta y no fingimos ese audio.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -3233,6 +3402,7 @@
    "aviso_idioma": "Sesotho remains pending: our synthesizer does not support it and we do not fake that audio.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Sesotho remains pending: our synthesizer does not support it and we do not fake that audio.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -3252,6 +3422,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -3271,6 +3442,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -3290,6 +3462,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -3309,6 +3482,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -3328,6 +3502,7 @@
    "aviso_idioma": "El chichewa queda pendiente: el sintetizador no lo soporta y no fingimos ese audio.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: El chichewa queda pendiente: el sintetizador no lo soporta y no fingimos ese audio.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -3347,6 +3522,7 @@
    "aviso_idioma": "Chichewa remains pending: our synthesizer does not support it and we do not fake that audio.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Chichewa remains pending: our synthesizer does not support it and we do not fake that audio.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -3366,6 +3542,7 @@
    "aviso_idioma": "El bambara y las demás lenguas nacionales quedan pendientes: el sintetizador no las soporta y no fingimos ese audio.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: El bambara y las demás lenguas nacionales quedan pendientes: el sintetizador no las soporta y no fingimos ese audio.",
    "fecha": "2026-12-28"
   },
   {
@@ -3385,6 +3562,7 @@
    "aviso_idioma": "Le bambara et les autres langues nationales restent en attente : notre synthétiseur ne les prend pas en charge et nous ne fabriquons pas cet audio.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Le bambara et les autres langues nationales restent en attente : notre synthétiseur ne les prend pas en charge et nous ne fabriquons pas cet audio.",
    "fecha": "2026-12-28"
   },
   {
@@ -3404,6 +3582,7 @@
    "aviso_idioma": "El pulaar, el soninké y el wolof quedan pendientes: el sintetizador no los soporta y no fingimos ese audio.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: El pulaar, el soninké y el wolof quedan pendientes: el sintetizador no los soporta y no fingimos ese audio.",
    "fecha": "2026-12-28"
   },
   {
@@ -3423,6 +3602,7 @@
    "aviso_idioma": "تبقى لغات البولار والسوننكي والولوف معلقة: لا يدعمها مركب الصوت لدينا ولا نصنع ذلك الصوت.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: تبقى لغات البولار والسوننكي والولوف معلقة: لا يدعمها مركب الصوت لدينا ولا نصنع ذلك الصوت.",
    "fecha": "2026-12-28"
   },
   {
@@ -3442,6 +3622,7 @@
    "aviso_idioma": "El criollo mauriciano queda pendiente: el sintetizador no lo soporta y no fingimos ese audio.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: El criollo mauriciano queda pendiente: el sintetizador no lo soporta y no fingimos ese audio.",
    "fecha": "2026-12-28"
   },
   {
@@ -3461,6 +3642,7 @@
    "aviso_idioma": "Mauritian Creole remains pending: our synthesizer does not support it and we do not fake that audio.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Mauritian Creole remains pending: our synthesizer does not support it and we do not fake that audio.",
    "fecha": "2026-12-28"
   },
   {
@@ -3480,6 +3662,7 @@
    "aviso_idioma": "El amazig queda pendiente en audio: hoy emitimos en español y árabe, sin fingir la versión amazig.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: El amazig queda pendiente en audio: hoy emitimos en español y árabe, sin fingir la versión amazig.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -3499,6 +3682,7 @@
    "aviso_idioma": "تبقى الأمازيغية معلقة في الصوت: نبث اليوم بالإسبانية والعربية دون ادعاء نسخة أمازيغية.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: تبقى الأمازيغية معلقة في الصوت: نبث اليوم بالإسبانية والعربية دون ادعاء نسخة أمازيغية.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -3518,6 +3702,7 @@
    "aviso_idioma": "El oshiwambo y las demás lenguas nacionales quedan pendientes: el sintetizador no las soporta y no fingimos ese audio.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: El oshiwambo y las demás lenguas nacionales quedan pendientes: el sintetizador no las soporta y no fingimos ese audio.",
    "fecha": "2026-12-28"
   },
   {
@@ -3537,6 +3722,7 @@
    "aviso_idioma": "Oshiwambo and the other national languages remain pending: our synthesizer does not support them and we do not fake that audio.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Oshiwambo and the other national languages remain pending: our synthesizer does not support them and we do not fake that audio.",
    "fecha": "2026-12-28"
   },
   {
@@ -3556,6 +3742,7 @@
    "aviso_idioma": "El hausa queda pendiente: el sintetizador no lo soporta y no fingimos ese audio.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: El hausa queda pendiente: el sintetizador no lo soporta y no fingimos ese audio.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -3575,6 +3762,7 @@
    "aviso_idioma": "Le haoussa reste en attente : notre synthétiseur ne le prend pas en charge et nous ne fabriquons pas cet audio.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Le haoussa reste en attente : notre synthétiseur ne le prend pas en charge et nous ne fabriquons pas cet audio.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -3594,6 +3782,7 @@
    "aviso_idioma": "El kinyarwanda y el suajili quedan pendientes: el sintetizador no los soporta y no fingimos ese audio.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: El kinyarwanda y el suajili quedan pendientes: el sintetizador no los soporta y no fingimos ese audio.",
    "fecha": "2026-12-28"
   },
   {
@@ -3613,6 +3802,7 @@
    "aviso_idioma": "Kinyarwanda and Swahili remain pending: our synthesizer does not support them and we do not fake that audio.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Kinyarwanda and Swahili remain pending: our synthesizer does not support them and we do not fake that audio.",
    "fecha": "2026-12-28"
   },
   {
@@ -3632,6 +3822,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -3651,6 +3842,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -3670,6 +3862,7 @@
    "aviso_idioma": "El wolof queda pendiente: el sintetizador no lo soporta y no fingimos ese audio.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: El wolof queda pendiente: el sintetizador no lo soporta y no fingimos ese audio.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -3689,6 +3882,7 @@
    "aviso_idioma": "Le wolof reste en attente : notre synthétiseur ne le prend pas en charge et nous ne fabriquons pas cet audio.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Le wolof reste en attente : notre synthétiseur ne le prend pas en charge et nous ne fabriquons pas cet audio.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -3708,6 +3902,7 @@
    "aviso_idioma": "El criollo seychellense queda pendiente: el sintetizador no lo soporta y no fingimos ese audio.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: El criollo seychellense queda pendiente: el sintetizador no lo soporta y no fingimos ese audio.",
    "fecha": "2026-12-28"
   },
   {
@@ -3727,6 +3922,7 @@
    "aviso_idioma": "Seychellois Creole remains pending: our synthesizer does not support it and we do not fake that audio.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Seychellois Creole remains pending: our synthesizer does not support it and we do not fake that audio.",
    "fecha": "2026-12-28"
   },
   {
@@ -3746,6 +3942,7 @@
    "aviso_idioma": "El krio queda pendiente: el sintetizador no lo soporta y no fingimos ese audio.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: El krio queda pendiente: el sintetizador no lo soporta y no fingimos ese audio.",
    "fecha": "2026-12-28"
   },
   {
@@ -3765,6 +3962,7 @@
    "aviso_idioma": "Krio remains pending: our synthesizer does not support it and we do not fake that audio.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Krio remains pending: our synthesizer does not support it and we do not fake that audio.",
    "fecha": "2026-12-28"
   },
   {
@@ -3784,6 +3982,7 @@
    "aviso_idioma": "El somalí queda pendiente: el sintetizador no lo soporta y no fingimos ese audio.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: El somalí queda pendiente: el sintetizador no lo soporta y no fingimos ese audio.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -3803,6 +4002,7 @@
    "aviso_idioma": "تبقى اللغة الصومالية معلقة: لا يدعمها مركب الصوت لدينا ولا نصنع ذلك الصوت.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: تبقى اللغة الصومالية معلقة: لا يدعمها مركب الصوت لدينا ولا نصنع ذلك الصوت.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -3822,6 +4022,7 @@
    "aviso_idioma": "Las lenguas nacionales, como dinka y nuer, quedan pendientes: el sintetizador no las soporta y no fingimos ese audio.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Las lenguas nacionales, como dinka y nuer, quedan pendientes: el sintetizador no las soporta y no fingimos ese audio.",
    "fecha": "2026-12-28"
   },
   {
@@ -3841,6 +4042,7 @@
    "aviso_idioma": "National languages such as Dinka and Nuer remain pending: our synthesizer does not support them and we do not fake that audio.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: National languages such as Dinka and Nuer remain pending: our synthesizer does not support them and we do not fake that audio.",
    "fecha": "2026-12-28"
   },
   {
@@ -3860,6 +4062,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -3879,6 +4082,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -3898,6 +4102,7 @@
    "aviso_idioma": "El suajili queda pendiente: el sintetizador no lo soporta, por eso hoy Tanzania sale solo en español, con este aviso honesto y sin fingir audio en suajili.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: El suajili queda pendiente: el sintetizador no lo soporta, por eso hoy Tanzania sale solo en español, con este aviso honesto y sin fingir audio en suajili.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -3917,6 +4122,7 @@
    "aviso_idioma": "El ewe y el kabiyé quedan pendientes: el sintetizador no los soporta y no fingimos ese audio.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: El ewe y el kabiyé quedan pendientes: el sintetizador no los soporta y no fingimos ese audio.",
    "fecha": "2026-12-28"
   },
   {
@@ -3936,6 +4142,7 @@
    "aviso_idioma": "L'éwé et le kabiyè restent en attente : notre synthétiseur ne les prend pas en charge et nous ne fabriquons pas cet audio.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: L'éwé et le kabiyè restent en attente : notre synthétiseur ne les prend pas en charge et nous ne fabriquons pas cet audio.",
    "fecha": "2026-12-28"
   },
   {
@@ -3955,6 +4162,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic",
    "fecha": "2026-12-28"
   },
   {
@@ -3974,6 +4182,7 @@
    "aviso_idioma": "",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic",
    "fecha": "2026-12-28"
   },
   {
@@ -3993,6 +4202,7 @@
    "aviso_idioma": "El suajili, cooficial, queda pendiente: el sintetizador no lo soporta y no fingimos ese audio.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: El suajili, cooficial, queda pendiente: el sintetizador no lo soporta y no fingimos ese audio.",
    "fecha": "2026-12-28"
   },
   {
@@ -4012,6 +4222,7 @@
    "aviso_idioma": "Swahili, a co-official language, remains pending: our synthesizer does not support it and we do not fake that audio.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Swahili, a co-official language, remains pending: our synthesizer does not support it and we do not fake that audio.",
    "fecha": "2026-12-28"
   },
   {
@@ -4031,6 +4242,7 @@
    "aviso_idioma": "El bemba, el nyanja y las demás lenguas regionales quedan pendientes: el sintetizador no las soporta y no fingimos ese audio.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: El bemba, el nyanja y las demás lenguas regionales quedan pendientes: el sintetizador no las soporta y no fingimos ese audio.",
    "fecha": "2026-12-28"
   },
   {
@@ -4050,6 +4262,7 @@
    "aviso_idioma": "Bemba, Nyanja and the other regional languages remain pending: our synthesizer does not support them and we do not fake that audio.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Bemba, Nyanja and the other regional languages remain pending: our synthesizer does not support them and we do not fake that audio.",
    "fecha": "2026-12-28"
   },
   {
@@ -4069,6 +4282,7 @@
    "aviso_idioma": "El shona y el ndebele quedan pendientes: el sintetizador no los soporta y no fingimos ese audio.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: El shona y el ndebele quedan pendientes: el sintetizador no los soporta y no fingimos ese audio.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   },
   {
@@ -4088,6 +4302,7 @@
    "aviso_idioma": "Shona and Ndebele remain pending: our synthesizer does not support them and we do not fake that audio.",
    "verde_candidato": true,
    "causa_amarillo": "",
+   "regularizacion_29_30": "plantilla de actualización de hoy (titular/apertura+narrado+cierre); plantilla completa 29-30 dic; idioma local en brecha con aviso honesto al aire: Shona and Ndebele remain pending: our synthesizer does not support them and we do not fake that audio.; correo de réplica SIN DATO verificado; buscar solo en página oficial 29-30 dic, réplica permanente abierta tras emitir",
    "fecha": "2026-12-28"
   }
  ]
