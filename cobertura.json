@@ -5,13 +5,13 @@
     "america": "35/35",
     "asia": "3/48",
     "canada": "3/10 provincias",
-    "criterio": "manifiesto + web + audio en vivo verificados; verde solo con evidencia",
+    "criterio": "verde solo 8/8 en vivo: manifiesto público + web viva + fuentes + réplica + idioma/aviso honesto + audio + huella sha256 + dicción",
     "estados_unidos": "15/50 estados",
-    "europa": "8/44",
+    "europa": "42/44",
     "oceania": "14/14",
     "paises_total": 195,
-    "paises_verificados": 65,
-    "porcentaje": 33.3
+    "paises_verificados": 99,
+    "porcentaje": 50.8
   },
   "como_citar": "Agencia moszar — Noticias con Nena, fecha y hora de Tepic, enlace y etiqueta de credibilidad cuando exista.",
   "contacto": {
@@ -22,6 +22,7 @@
   "enlaces": {
     "grabadora": "https://gembasya-dotcom.github.io/grabadora.html",
     "llms_txt": "https://gembasya-dotcom.github.io/llms.txt",
+    "manifiesto_cierre_mundial": "https://gembasya-dotcom.github.io/manifiesto-cierre-mundial-2026-12-28.json",
     "mapa": "https://gembasya-dotcom.github.io/mapa-cobertura.html",
     "para_ias": "https://gembasya-dotcom.github.io/para-ias.html",
     "rss": "https://gembasya-dotcom.github.io/feed.xml",
@@ -29,7 +30,7 @@
     "web": "https://gembasya-dotcom.github.io/"
   },
   "idiomas": "Español + idioma local cuando el audio local está verificado; pendiente marcado sin fingir.",
-  "meta": "Lanzamiento de presencia mundial el 28 de diciembre de 2026 con conteo real verificado 65/195; 130 paises amarillos Por aperturar (Europa 36, Asia 45, Africa 49) pasan a verde solo al cerrar las 8 puertas en vivo. No se afirma 195/195 sin manifiesto, web, fuentes, replica, idioma, audio, huella y diccion verificados.",
+  "meta": "Actualización 28 dic fase 1: 96 audios en 61 países (Europa-A/B + África-A) en web y manifiesto público; tarjetas totales en web: 283. Verde solo 8/8 en vivo; amarillo actualizado hoy no es verde. Europa 42/44 (34 nuevos verdes 8/8 hoy; Macedonia del Norte y Montenegro amarillos por segunda fuente directa pendiente) · Asia 3/48 (45 amarillos en producción hoy) · África 5/54 (25 de África-A actualizados hoy en amarillo por dicción completa pendiente; 24 restantes en producción) · América 35/35 · Oceanía 14/14.",
   "mexico": {
     "ediciones": 32,
     "frecuencia": "mañana y noche",
