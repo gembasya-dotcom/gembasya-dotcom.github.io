@@ -1,17 +1,17 @@
 {
   "actualizado": "2026-12-28",
   "cobertura_internacional_verificada": {
-    "africa": "5/54",
+    "africa": "29/54",
     "america": "35/35",
-    "asia": "3/48",
+    "asia": "25/48",
     "canada": "3/10 provincias",
     "criterio": "verde solo 8/8 en vivo: manifiesto público + web viva + fuentes + réplica + idioma/aviso honesto + audio + huella sha256 + dicción",
     "estados_unidos": "15/50 estados",
     "europa": "42/44",
     "oceania": "14/14",
     "paises_total": 195,
-    "paises_verificados": 99,
-    "porcentaje": 50.8
+    "paises_verificados": 145,
+    "porcentaje": 74.4
   },
   "como_citar": "Agencia moszar — Noticias con Nena, fecha y hora de Tepic, enlace y etiqueta de credibilidad cuando exista.",
   "contacto": {
@@ -30,7 +30,7 @@
     "web": "https://gembasya-dotcom.github.io/"
   },
   "idiomas": "Español + idioma local cuando el audio local está verificado; pendiente marcado sin fingir.",
-  "meta": "Actualización 28 dic fase 1: 96 audios en 61 países (Europa-A/B + África-A) en web y manifiesto público; tarjetas totales en web: 283. Verde solo 8/8 en vivo; amarillo actualizado hoy no es verde. Europa 42/44 (34 nuevos verdes 8/8 hoy; Macedonia del Norte y Montenegro amarillos por segunda fuente directa pendiente) · Asia 3/48 (45 amarillos en producción hoy) · África 5/54 (25 de África-A actualizados hoy en amarillo por dicción completa pendiente; 24 restantes en producción) · América 35/35 · Oceanía 14/14.",
+  "meta": "Cierre 28 dic: 130/130 países faltantes actualizados hoy, 215 audios en web y manifiesto público; tarjetas totales en web: 388. Verde 145/195 solo 8/8 en vivo; 50 amarillos actualizados hoy con causa, no fingidos verdes. Regularización 29 dic, todo verde antes del 30. Europa 42/44 (Macedonia del Norte y Montenegro amarillos: segunda fuente directa pendiente) · Asia 25/48 (22 verdes nuevos de Asia-A; Bangladés amarillo por dicción bn dudosa y 22 de Asia-B amarillos por dicción REVISAR 13/34 hasta escucha) · África 29/54 (24 verdes nuevos de África-B; 25 de África-A amarillos por dicción completa pendiente) · América 35/35 · Oceanía 14/14.",
   "mexico": {
     "ediciones": 32,
     "frecuencia": "mañana y noche",
