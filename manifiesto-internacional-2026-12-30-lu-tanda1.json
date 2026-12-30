@@ -271,6 +271,21 @@
    "clave": "kenia|es|2026-12-30|77b3c3971999c398829be920085f40d7ffec06032297d7c94818e2e0ef5c5185",
    "aviso": "Edición en español; idioma local en preparación, aviso honesto al aire",
    "vence": "enlaces Muse storage ~48 h desde 2026-12-30; rehospedar antes de 2027-01-01"
+  },
+  {
+   "continente": "Asia",
+   "pais": "Arabia Saudita",
+   "slug": "arabia-saudita",
+   "idioma": "es",
+   "titular": "Edición internacional Arabia Saudita 30 de diciembre de 2026",
+   "url_audio": "https://muse.ai/files/995663493641320/1204343518792429/hqha8go482nivv2rimh953tj/noticias-con-nena-2026-12-30-arabia-saudita-es-64k.mp3",
+   "archivo": "noticias-con-nena-2026-12-30-arabia-saudita-es-64k.mp3",
+   "sha256": "1ef8c02a55098f7791ff761f4f53d3763ff409e2701642cac8f71c30b34b124a",
+   "duracion_s": 93.9,
+   "fuentes": "- Capital (referencia): Yarkade, «Middle East Capitals», actualizado 2026-12-07 — https://yarkade.com/learn/middle-east-capitals\n- Riad, nota principal — Saudi Gazette, sesión del martes 2026-12-29 en Riad — https://saudigazette.com.sa/article/667301/saudi-arabia/saudi-arabia-vows-to-defend-its-security-and-people-against-all-malicious-attacks\n- Yeda/Yanbu/Jazan — Reuters, 2026-12-30 — https://www.reuters.com/world/middle-east/saudi-civil-defence-lifts-danger-warning-jazan-after-houthi-threats-2026-12-30/\n- Contexto puertos/ataques reivindicados sin confirmación saudí — Reuters vía ThePrint, 2026-12-30 — https://theprint.in/world/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia/3139780/",
+   "clave": "arabia-saudita|es|2026-12-30|1ef8c02a55098f7791ff761f4f53d3763ff409e2701642cac8f71c30b34b124a",
+   "aviso": "Edición en español; idioma local en preparación, aviso honesto al aire",
+   "vence": "enlaces Muse storage ~48 h desde 2026-12-30; rehospedar antes de 2027-01-01"
   }
  ]
 }
