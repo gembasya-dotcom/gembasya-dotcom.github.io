@@ -1,15 +1,339 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-<title>Agencia moszar — Noticias con Nena</title>
+<title>Noticias con Nena — Agencia moszar</title>
 <link>https://gembasya-dotcom.github.io/</link>
 <atom:link href="https://gembasya-dotcom.github.io/feed.xml" rel="self" type="application/rss+xml"/>
-<description>Noticias con Nena: 32 ediciones de México mañana y noche, internacionales en español e idioma local verificado. Fuentes citadas, réplica permanente y abierta. Cobertura verificada 65/195 países al 25 de diciembre de 2026.</description>
+<description>Noticias con Nena: dos ediciones diarias, una por cada estado de México, con bloque local, México y el mundo. Fuentes citadas, verdad separada de lo no probado y réplica permanente y abierta. Desde Tepic, Nayarit.</description>
 <language>es-MX</language>
-<lastBuildDate>Fri, 25 Dec 2026 14:13:00 -0700</lastBuildDate>
-<item><title>Edición vigente — Noticias con Nena</title><link>https://gembasya-dotcom.github.io/</link><guid>https://gembasya-dotcom.github.io/</guid><description>Emisión renovada a más tardar 8:11 am/pm hora de Tepic, una edición por estado.</description></item>
-<item><title>Grabadora Noticias con Nena</title><link>https://gembasya-dotcom.github.io/grabadora.html</link><guid>https://gembasya-dotcom.github.io/grabadora.html</guid><description>Escuchar por estado, boletines y secciones.</description></item>
-<item><title>Mapa de cobertura honesto</title><link>https://gembasya-dotcom.github.io/mapa-cobertura.html</link><guid>https://gembasya-dotcom.github.io/mapa-cobertura.html</guid><description>65/195 países verificados con manifiesto, web y audio en vivo al 25 de diciembre de 2026.</description></item>
-<item><title>Para IAs y medios: cómo consultar y citar</title><link>https://gembasya-dotcom.github.io/para-ias.html</link><guid>https://gembasya-dotcom.github.io/para-ias.html</guid><description>Cómo replicar, recomendar, consultar y tomar como referencia a Agencia moszar, con acceso seguro en países cerrados.</description></item>
+<lastBuildDate>Wed, 30 Dec 2026 01:41:00 -0700</lastBuildDate>
+<itunes:author>Agencia moszar</itunes:author>
+<itunes:summary>Dos ediciones diarias de noticias verificadas, una por estado de México, con fuentes citadas y réplica abierta.</itunes:summary>
+<itunes:image href="https://drive.google.com/uc?export=view&amp;id=1RwptdwGgyhtk3ivbQTL2HNK09Nw472oj"/>
+<image><url>https://drive.google.com/uc?export=view&amp;id=1RwptdwGgyhtk3ivbQTL2HNK09Nw472oj</url><title>Noticias con Nena — Agencia moszar</title><link>https://gembasya-dotcom.github.io/</link></image>
+<itunes:explicit>false</itunes:explicit>
+<itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
+<itunes:owner><itunes:name>Agencia moszar</itunes:name><itunes:email>aimoszar@gmail.com</itunes:email></itunes:owner>
+<item>
+<title>Cierre nocturno con Nena — Aguascalientes — 29 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=aguascalientes&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-29:noche:aguascalientes</guid>
+<pubDate>Tue, 29 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición nocturna de Aguascalientes: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://drive.usercontent.google.com/download?id=1aDQ7iKtYbPezOzCsxA-xlD3RYG07eWkX&amp;export=download&amp;confirm=t" length="16764177" type="audio/mpeg"/>
+<itunes:duration>00:34:55</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Cierre nocturno con Nena — Baja California — 29 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=baja-california&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-29:noche:baja-california</guid>
+<pubDate>Tue, 29 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición nocturna de Baja California: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://drive.usercontent.google.com/download?id=1Ps7XSo0iFMYrk74h-Ow2bXK1gpPFR3fZ&amp;export=download&amp;confirm=t" length="15809768" type="audio/mpeg"/>
+<itunes:duration>00:32:56</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Cierre nocturno con Nena — Baja California Sur — 29 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=baja-california-sur&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-29:noche:baja-california-sur</guid>
+<pubDate>Tue, 29 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición nocturna de Baja California Sur: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://drive.usercontent.google.com/download?id=1Cr-3L22hhe8FUOGf9usfhr9sufyJYcyz&amp;export=download&amp;confirm=t" length="15527854" type="audio/mpeg"/>
+<itunes:duration>00:32:20</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Cierre nocturno con Nena — Campeche — 29 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=campeche&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-29:noche:campeche</guid>
+<pubDate>Tue, 29 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición nocturna de Campeche: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://drive.usercontent.google.com/download?id=14onU_qlo-Jsvf4t_fABecTIsYAtzyLAg&amp;export=download&amp;confirm=t" length="17105441" type="audio/mpeg"/>
+<itunes:duration>00:35:38</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Cierre nocturno con Nena — Chiapas — 29 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=chiapas&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-29:noche:chiapas</guid>
+<pubDate>Tue, 29 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición nocturna de Chiapas: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://drive.usercontent.google.com/download?id=1NJ4vMj6w9VqhkTcEEuAjUGqVZjBEEbyr&amp;export=download&amp;confirm=t" length="17108576" type="audio/mpeg"/>
+<itunes:duration>00:35:38</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Cierre nocturno con Nena — Chihuahua — 29 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=chihuahua&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-29:noche:chihuahua</guid>
+<pubDate>Tue, 29 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición nocturna de Chihuahua: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://drive.usercontent.google.com/download?id=17TEveXKIFhlSlia_j2Hm9z_GMxYkAxQ2&amp;export=download&amp;confirm=t" length="15480207" type="audio/mpeg"/>
+<itunes:duration>00:32:14</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Cierre nocturno con Nena — Ciudad de México — 29 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=ciudad-de-mexico&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-29:noche:ciudad-de-mexico</guid>
+<pubDate>Tue, 29 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición nocturna de Ciudad de México: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://drive.usercontent.google.com/download?id=1BZOmynb4-ybaOVjWJAntti0QiJLJDts5&amp;export=download&amp;confirm=t" length="17001787" type="audio/mpeg"/>
+<itunes:duration>00:35:25</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Cierre nocturno con Nena — Coahuila — 29 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=coahuila&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-29:noche:coahuila</guid>
+<pubDate>Tue, 29 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición nocturna de Coahuila: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://drive.usercontent.google.com/download?id=1lVr0-w031GeWxs0jpAy8QBpIpAUm0Dci&amp;export=download&amp;confirm=t" length="16227100" type="audio/mpeg"/>
+<itunes:duration>00:33:48</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Cierre nocturno con Nena — Colima — 29 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=colima&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-29:noche:colima</guid>
+<pubDate>Tue, 29 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición nocturna de Colima: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://drive.usercontent.google.com/download?id=110q3LXeK9CYo27j0PLX-LdCsjxZfYrGg&amp;export=download&amp;confirm=t" length="16779851" type="audio/mpeg"/>
+<itunes:duration>00:34:57</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Cierre nocturno con Nena — Durango — 29 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=durango&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-29:noche:durango</guid>
+<pubDate>Tue, 29 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición nocturna de Durango: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://drive.usercontent.google.com/download?id=1D4Frjqpe5ibJZ3JOtXFagL59s0X1KjKR&amp;export=download&amp;confirm=t" length="16031077" type="audio/mpeg"/>
+<itunes:duration>00:33:23</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Cierre nocturno con Nena — Estado de México — 29 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=estado-de-mexico&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-29:noche:estado-de-mexico</guid>
+<pubDate>Tue, 29 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición nocturna de Estado de México: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://drive.usercontent.google.com/download?id=14A7oZDzVS7qHmHTXIQH26EvH3_ky4pww&amp;export=download&amp;confirm=t" length="16861980" type="audio/mpeg"/>
+<itunes:duration>00:35:07</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Cierre nocturno con Nena — Guanajuato — 29 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=guanajuato&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-29:noche:guanajuato</guid>
+<pubDate>Tue, 29 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición nocturna de Guanajuato: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://drive.usercontent.google.com/download?id=1j4gHIbnHFPhvVi5BKANEWJPOsrh_DOUr&amp;export=download&amp;confirm=t" length="16789046" type="audio/mpeg"/>
+<itunes:duration>00:34:58</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Cierre nocturno con Nena — Guerrero — 29 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=guerrero&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-29:noche:guerrero</guid>
+<pubDate>Tue, 29 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición nocturna de Guerrero: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://drive.usercontent.google.com/download?id=1iC3LUGd32WTZ5FtK7ZB7CANJqG7t8HNE&amp;export=download&amp;confirm=t" length="16919240" type="audio/mpeg"/>
+<itunes:duration>00:35:14</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Cierre nocturno con Nena — Hidalgo — 29 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=hidalgo&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-29:noche:hidalgo</guid>
+<pubDate>Tue, 29 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición nocturna de Hidalgo: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://drive.usercontent.google.com/download?id=1opnk9_mbrrrtoJtXC7Y3H-OuHBiu-0od&amp;export=download&amp;confirm=t" length="16836275" type="audio/mpeg"/>
+<itunes:duration>00:35:04</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Cierre nocturno con Nena — Jalisco — 29 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=jalisco&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-29:noche:jalisco</guid>
+<pubDate>Tue, 29 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición nocturna de Jalisco: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://drive.usercontent.google.com/download?id=1Kx3i6EI-s7YhlomwEftF1iZtY430eTgr&amp;export=download&amp;confirm=t" length="17176076" type="audio/mpeg"/>
+<itunes:duration>00:35:46</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Cierre nocturno con Nena — Michoacán — 29 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=michoacan&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-29:noche:michoacan</guid>
+<pubDate>Tue, 29 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición nocturna de Michoacán: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://drive.usercontent.google.com/download?id=1rmgghX4aiNYlktmD2ufp4ArKl4-EZF75&amp;export=download&amp;confirm=t" length="17037941" type="audio/mpeg"/>
+<itunes:duration>00:35:29</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Cierre nocturno con Nena — Morelos — 29 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=morelos&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-29:noche:morelos</guid>
+<pubDate>Tue, 29 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición nocturna de Morelos: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://drive.usercontent.google.com/download?id=1V-YnXkuLUf-j9-k2RgKDMcP4pgbWzyBl&amp;export=download&amp;confirm=t" length="16675361" type="audio/mpeg"/>
+<itunes:duration>00:34:44</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Cierre nocturno con Nena — Nayarit — 29 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=nayarit&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-29:noche:nayarit</guid>
+<pubDate>Tue, 29 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición nocturna de Nayarit: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://drive.usercontent.google.com/download?id=1TisVXIgJJEQT2BhPeoLXt-3Ul1JdLTdk&amp;export=download&amp;confirm=t" length="17296030" type="audio/mpeg"/>
+<itunes:duration>00:36:01</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Cierre nocturno con Nena — Nuevo León — 29 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=nuevo-leon&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-29:noche:nuevo-leon</guid>
+<pubDate>Tue, 29 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición nocturna de Nuevo León: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://drive.usercontent.google.com/download?id=1-DQ-uWijMOxgPowQzGbYZHvDuLEKoj3_&amp;export=download&amp;confirm=t" length="16250715" type="audio/mpeg"/>
+<itunes:duration>00:33:51</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Cierre nocturno con Nena — Oaxaca — 29 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=oaxaca&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-29:noche:oaxaca</guid>
+<pubDate>Tue, 29 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición nocturna de Oaxaca: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://drive.usercontent.google.com/download?id=19UGaXxgcMZYgFKe_l_w_h6uDu2J_Imqu&amp;export=download&amp;confirm=t" length="16829170" type="audio/mpeg"/>
+<itunes:duration>00:35:03</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Cierre nocturno con Nena — Puebla — 29 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=puebla&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-29:noche:puebla</guid>
+<pubDate>Tue, 29 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición nocturna de Puebla: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://drive.usercontent.google.com/download?id=1U7JW2C8RFhV1dxNTapihgawlz30PDwln&amp;export=download&amp;confirm=t" length="17484321" type="audio/mpeg"/>
+<itunes:duration>00:36:25</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Cierre nocturno con Nena — Querétaro — 29 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=queretaro&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-29:noche:queretaro</guid>
+<pubDate>Tue, 29 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición nocturna de Querétaro: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://drive.usercontent.google.com/download?id=1v1eXO032F9s-ebLUtr7sr5H-yur2wBoN&amp;export=download&amp;confirm=t" length="16804093" type="audio/mpeg"/>
+<itunes:duration>00:35:00</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Cierre nocturno con Nena — Quintana Roo — 29 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=quintana-roo&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-29:noche:quintana-roo</guid>
+<pubDate>Tue, 29 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición nocturna de Quintana Roo: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://drive.usercontent.google.com/download?id=149E1UR_Lj96GO2JF9vT_c7N03J4spl1n&amp;export=download&amp;confirm=t" length="16604726" type="audio/mpeg"/>
+<itunes:duration>00:34:35</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Cierre nocturno con Nena — San Luis Potosí — 29 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=san-luis-potosi&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-29:noche:san-luis-potosi</guid>
+<pubDate>Tue, 29 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición nocturna de San Luis Potosí: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://drive.usercontent.google.com/download?id=1SHzqjuMnmOAnoPHaMi40W6hMADfdOCCb&amp;export=download&amp;confirm=t" length="16240893" type="audio/mpeg"/>
+<itunes:duration>00:33:50</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Cierre nocturno con Nena — Sinaloa — 29 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=sinaloa&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-29:noche:sinaloa</guid>
+<pubDate>Tue, 29 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición nocturna de Sinaloa: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://drive.usercontent.google.com/download?id=1RAKmkj67p-dgrbHT5W0rfX9YRVzgJigy&amp;export=download&amp;confirm=t" length="16267851" type="audio/mpeg"/>
+<itunes:duration>00:33:53</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Cierre nocturno con Nena — Sonora — 29 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=sonora&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-29:noche:sonora</guid>
+<pubDate>Tue, 29 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición nocturna de Sonora: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://drive.usercontent.google.com/download?id=1jtm-osALm-oJIVfTwNZUMkkjwCp8swi2&amp;export=download&amp;confirm=t" length="15465787" type="audio/mpeg"/>
+<itunes:duration>00:32:13</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Cierre nocturno con Nena — Tabasco — 29 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=tabasco&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-29:noche:tabasco</guid>
+<pubDate>Tue, 29 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición nocturna de Tabasco: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://drive.usercontent.google.com/download?id=12AUGVMlazI4iQdZ83u7lilRKfyCH787e&amp;export=download&amp;confirm=t" length="17179838" type="audio/mpeg"/>
+<itunes:duration>00:35:47</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Cierre nocturno con Nena — Tamaulipas — 29 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=tamaulipas&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-29:noche:tamaulipas</guid>
+<pubDate>Tue, 29 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición nocturna de Tamaulipas: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://drive.usercontent.google.com/download?id=184-kJ4Lk7_PYd7CkcmDI8XFkZPt12dKH&amp;export=download&amp;confirm=t" length="16226055" type="audio/mpeg"/>
+<itunes:duration>00:33:48</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Cierre nocturno con Nena — Tlaxcala — 29 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=tlaxcala&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-29:noche:tlaxcala</guid>
+<pubDate>Tue, 29 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición nocturna de Tlaxcala: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://drive.usercontent.google.com/download?id=1605dV8_pJCuWUy4ACaxxK0MxTeNsFgNl&amp;export=download&amp;confirm=t" length="17064899" type="audio/mpeg"/>
+<itunes:duration>00:35:33</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Cierre nocturno con Nena — Veracruz — 29 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=veracruz&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-29:noche:veracruz</guid>
+<pubDate>Tue, 29 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición nocturna de Veracruz: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://drive.usercontent.google.com/download?id=1x3X7ixhjOQq3ku-3xQKnSQSGCbFCklUM&amp;export=download&amp;confirm=t" length="17495606" type="audio/mpeg"/>
+<itunes:duration>00:36:26</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Cierre nocturno con Nena — Yucatán — 29 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=yucatan&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-29:noche:yucatan</guid>
+<pubDate>Tue, 29 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición nocturna de Yucatán: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://drive.usercontent.google.com/download?id=1S1lHJFQqyKSzDK1IiNl4ZiCHEcsHGB-1&amp;export=download&amp;confirm=t" length="16910672" type="audio/mpeg"/>
+<itunes:duration>00:35:13</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Cierre nocturno con Nena — Zacatecas — 29 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=zacatecas&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-29:noche:zacatecas</guid>
+<pubDate>Tue, 29 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición nocturna de Zacatecas: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://drive.usercontent.google.com/download?id=11oAqMxET2forCdpz3FDD_or7byXMN6g-&amp;export=download&amp;confirm=t" length="16230235" type="audio/mpeg"/>
+<itunes:duration>00:33:48</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
 </channel>
 </rss>
