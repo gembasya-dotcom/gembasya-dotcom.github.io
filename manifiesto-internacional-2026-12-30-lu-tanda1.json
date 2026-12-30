@@ -256,6 +256,21 @@
    "clave": "vietnam|es|2026-12-30|c8d10c905f001f1603b5c83895de45a79bf1ebc651c73eac6bf99e8bb9e273ba",
    "aviso": "Edición en español; idioma local en preparación, aviso honesto al aire",
    "vence": "enlaces Muse storage ~48 h desde 2026-12-30; rehospedar antes de 2027-01-01"
+  },
+  {
+   "continente": "África",
+   "pais": "Kenia",
+   "slug": "kenia",
+   "idioma": "es",
+   "titular": "Edición internacional Kenia 30 de diciembre de 2026",
+   "url_audio": "https://muse.ai/files/995663493641320/1512348197529385/pyh723qfndumxdgrqnjlmzlj/noticias-con-nena-2026-12-30-kenia-es-64k.mp3",
+   "archivo": "noticias-con-nena-2026-12-30-kenia-es-64k.mp3",
+   "sha256": "77b3c3971999c398829be920085f40d7ffec06032297d7c94818e2e0ef5c5185",
+   "duracion_s": 164.5,
+   "fuentes": "- Capital: Nairobi, capital de Kenia — Encyclopaedia Britannica, «world capitals at a glance», sin fecha de publicación visible en la consulta del 2026-12-30: https://kids.britannica.com/students/article/world-capitals-at-a-glance/624667/327914-toc\n- Nairobi / licitación electoral — Dateline Global, agenda de prensa 2026-12-30, ítem fechado 2026-12-29: https://datelineglobal.org/country/kenya/2026-12-30\n- Eldoret / detención — KBC Digital, publicado 2026-12-30: https://www.kbc.co.ke/police-arrest-suspect-over-murder-of-eldoret-taxi-driver/\n- Kisumu / investigación — The Star, 2026-12-30: https://www.the-star.co.ke/counties/nyanza/2026-12-30-95-year-old-woman-found-murdered-in-kisumu-grandson-arrested\n- Mombasa / seguridad vial — K24 Digital, publicado 2026-12-29: https://k24.digital/entertainment/mombasa-police-issue-road-safety-warning-to-kenyans-travelling-for-new-year\n- Nakuru / IPOA — Fica News, publicado 2026-12-30 (comunicado recogido 2026-12-29): https://ficanews.com/a/kenya-police-watchdog-probes-fatal-police-shooting-in-nakuru-county\n- Migori / declaraciones presidenciales — Radio47, publicado 2026-12-30: https://www.radio47.fm/news/you-will-not-succeed-ruto-warns-talanta-stadium-opening-opponents-47726/",
+   "clave": "kenia|es|2026-12-30|77b3c3971999c398829be920085f40d7ffec06032297d7c94818e2e0ef5c5185",
+   "aviso": "Edición en español; idioma local en preparación, aviso honesto al aire",
+   "vence": "enlaces Muse storage ~48 h desde 2026-12-30; rehospedar antes de 2027-01-01"
   }
  ]
 }
