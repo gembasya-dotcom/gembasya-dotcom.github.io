@@ -1,0 +1,70 @@
+{
+ "fecha": "2026-12-30",
+ "tanda": "nala-cuba-estados-unidos-mexico-canada",
+ "filas": [
+  {
+   "continente": "América",
+   "pais": "Cuba",
+   "slug": "cuba",
+   "idioma": "es",
+   "titular": "ONU sin resolución y alerta aérea tras ataques",
+   "url_audio": "https://muse.ai/files/995663493641320/1203099666031531/g03abgc805sbxaz8sjcruwmu/noticias-con-nena-2026-12-30-cuba-es-64k.mp3",
+   "archivo": "noticias-con-nena-2026-12-30-cuba-es-64k.mp3",
+   "sha256": "dee12ba5c14896df37ca3a02626f947d36312c8ed63d91e7256d6691a1e2d9c1",
+   "duracion_s": 112.1,
+   "fuentes": "Noticias ONU; Embajada EE.UU.; FAA; EASA; Cubadebate",
+   "clave": "cuba|es|2026-12-30|dee12ba5c14896df37ca3a02626f947d36312c8ed63d91e7256d6691a1e2d9c1",
+   "aviso": "Edición en español",
+   "saludo": "buenas noches, hora local al publicar ~02:00 Tepic 30 dic",
+   "replica": "permanente y abierta"
+  },
+  {
+   "continente": "América",
+   "pais": "Estados Unidos",
+   "slug": "estados-unidos",
+   "idioma": "es",
+   "titular": "Trump defiende ataque y Congreso escruta",
+   "url_audio": "https://muse.ai/files/995663493641320/1113142661780608/rbvzo0baouo57afyqy7dpxh5/noticias-con-nena-2026-12-30-estados-unidos-es-64k.mp3",
+   "archivo": "noticias-con-nena-2026-12-30-estados-unidos-es-64k.mp3",
+   "sha256": "4f01c2f39fa6b9c7927426d256835e46592a7023273c8b99d5eeafa6d71eb784",
+   "duracion_s": 106.0,
+   "fuentes": "Reuters; NPR; AP; WTTW; KPRC",
+   "clave": "estados-unidos|es|2026-12-30|4f01c2f39fa6b9c7927426d256835e46592a7023273c8b99d5eeafa6d71eb784",
+   "aviso": "Edición en español; idioma local inglés en preparación",
+   "saludo": "buenas noches, hora local al publicar ~02:00 Tepic 30 dic",
+   "replica": "permanente y abierta"
+  },
+  {
+   "continente": "América",
+   "pais": "México",
+   "slug": "mexico",
+   "idioma": "es",
+   "titular": "Sheinbaum pide paz y frío alerta capital",
+   "url_audio": "https://muse.ai/files/995663493641320/1990700991891068/chf30mblsvbrikpm4gnfbs3b/noticias-con-nena-2026-12-30-mexico-es-64k.mp3",
+   "archivo": "noticias-con-nena-2026-12-30-mexico-es-64k.mp3",
+   "sha256": "2212e66597df21931578393fd2b46f6846115375b32bc27348f7308d06c227e0",
+   "duracion_s": 109.3,
+   "fuentes": "Lado.mx; Guadalajara oficial; Tijuana; El Cronista Yucatán",
+   "clave": "mexico|es|2026-12-30|2212e66597df21931578393fd2b46f6846115375b32bc27348f7308d06c227e0",
+   "aviso": "Edición en español",
+   "saludo": "buenas noches, hora local al publicar ~02:00 Tepic 30 dic",
+   "replica": "permanente y abierta"
+  },
+  {
+   "continente": "América",
+   "pais": "Canadá",
+   "slug": "canada",
+   "idioma": "es",
+   "titular": "Alerta Cuba y tormenta en Quebec",
+   "url_audio": "https://muse.ai/files/995663493641320/2290163868599026/tnzvz9pmgo1nk1fyb1zzoub4/noticias-con-nena-2026-12-30-canada-es-64k.mp3",
+   "archivo": "noticias-con-nena-2026-12-30-canada-es-64k.mp3",
+   "sha256": "b2cf27c80ff6f3a00b31b622c1a2d4c537f326e3cd55dc64a60a28b98f72f433",
+   "duracion_s": 110.6,
+   "fuentes": "Global Affairs Canada; Housing Canada; CBC/The Weather Network; Vancouver Police; NHL; IIHF",
+   "clave": "canada|es|2026-12-30|b2cf27c80ff6f3a00b31b622c1a2d4c537f326e3cd55dc64a60a28b98f72f433",
+   "aviso": "Edición en español; idioma local en preparación",
+   "saludo": "buenas noches, hora local al publicar ~02:00 Tepic 30 dic",
+   "replica": "permanente y abierta"
+  }
+ ]
+}
