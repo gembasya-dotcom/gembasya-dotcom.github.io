@@ -1,0 +1,36 @@
+{
+  "fecha": "2026-12-30",
+  "tanda": "nala-santa-sede-suiza-cierre",
+  "filas": [
+    {
+      "continente": "Europa",
+      "pais": "Santa Sede",
+      "slug": "santa-sede",
+      "idioma": "es",
+      "titular": "Santa Sede despide cardenal Herranz, aclara historia de Max y acompaña jóvenes de Taizé",
+      "url_audio": "https://muse.ai/files/995663493641320/1529319168554025/437z744jvyjzsepcyyetpf91/noticias-con-nena-2026-12-30-santa-sede-es-64k.mp3",
+      "archivo": "noticias-con-nena-2026-12-30-santa-sede-es-64k.mp3",
+      "sha256": "4fe4f690839a83f075ca33c4a877c22bf55401bce7ab900567493455a9d8ec04",
+      "duracion_s": 76.56,
+      "fuentes": "Vatican News citado 29dic; Vida Nueva 29dic",
+      "clave": "santa-sede|es|2026-12-30|4fe4f690839a83f075ca33c4a877c22bf55401bce7ab900567493455a9d8ec04",
+      "aviso": "Español; idioma local en preparación",
+      "url_vence": "2027-01-01T17:34:43+00:00"
+    },
+    {
+      "continente": "Europa",
+      "pais": "Suiza",
+      "slug": "suiza",
+      "idioma": "es",
+      "titular": "Protestas por Cuba en Berna y otras ciudades y ciberataques en Lausana y Datasport",
+      "url_audio": "https://muse.ai/files/995663493641320/1929422284721405/zeetihwkb6oczv1664hdeavk/noticias-con-nena-2026-12-30-suiza-es-64k.mp3",
+      "archivo": "noticias-con-nena-2026-12-30-suiza-es-64k.mp3",
+      "sha256": "683f109ca357f68f250a96448a5837308a643155179bacdba4ce8e90e83ce76c",
+      "duracion_s": 80.32,
+      "fuentes": "Embajada EEUU 28dic; Keystone 30dic; Datasport 29dic",
+      "clave": "suiza|es|2026-12-30|683f109ca357f68f250a96448a5837308a643155179bacdba4ce8e90e83ce76c",
+      "aviso": "Español; idiomas locales en preparación",
+      "url_vence": "2027-01-01T17:34:48+00:00"
+    }
+  ]
+}
