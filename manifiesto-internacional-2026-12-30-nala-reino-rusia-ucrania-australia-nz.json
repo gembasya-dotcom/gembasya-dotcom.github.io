@@ -8,13 +8,14 @@
    "slug": "reino-unido",
    "idioma": "es",
    "titular": "Londres no apoya los ataques de EE.UU. a Cuba; trenes reducidos el 31 en Manchester y Edimburgo",
-   "url_audio": "https://gembasya-dotcom.github.io/audio/internacional-2026-12-30/noticias-con-nena-2026-12-30-reino-unido-es-64k.mp3",
+   "url_audio": "https://muse.ai/files/995663493641320/1889494552372360/vj2fn7gptje9ik6e5xus6sw7/noticias-con-nena-2026-12-30-reino-unido-es-64k.mp3",
    "archivo": "noticias-con-nena-2026-12-30-reino-unido-es-64k.mp3",
    "sha256": "ff0d2078a603eaad992f2e9fd06eb05418ef01404afd62e40d05927bfc8ff8f7",
    "duracion_s": 76.48,
    "fuentes": "GOV.UK 29dic https://www.gov.uk/government/news/uk-government-position-on-us-strikes-on-cuba-29-december ; Bury Times https://www.burytimes.co.uk/news/26853350.new-years-eve-rail-strike-cause-significant-disruption/",
    "clave": "reino-unido|es|2026-12-30|ff0d2078a603eaad992f2e9fd06eb05418ef01404afd62e40d05927bfc8ff8f7",
-   "aviso": "Español e inglés en saludo"
+   "aviso": "Español e inglés en saludo",
+   "vence": "2027-01-01T08:50:03+00:00 rehospedar antes"
   },
   {
    "continente": "Europa",
@@ -22,13 +23,14 @@
    "slug": "rusia",
    "idioma": "es",
    "titular": "Putin expresa solidaridad con Cuba; avería de calefacción en Novosibirsk",
-   "url_audio": "https://gembasya-dotcom.github.io/audio/internacional-2026-12-30/noticias-con-nena-2026-12-30-rusia-es-64k.mp3",
+   "url_audio": "https://muse.ai/files/995663493641320/1874797660310749/ay76menctcifdzttu7m7z5jx/noticias-con-nena-2026-12-30-rusia-es-64k.mp3",
    "archivo": "noticias-con-nena-2026-12-30-rusia-es-64k.mp3",
    "sha256": "e2314d0c6b3c7b8e793f07245d0627f7996fdbf1bbb9d8effbb9c65989adf14f",
    "duracion_s": 84.0,
    "fuentes": "Kremlin http://en.kremlin.ru/events/president/news/81722 ; Potok/Interfax https://potok.media/en/news/2026/12/30/novosibirsk-heating-breakdown-affects-42-apartment-buildings",
    "clave": "rusia|es|2026-12-30|e2314d0c6b3c7b8e793f07245d0627f7996fdbf1bbb9d8effbb9c65989adf14f",
-   "aviso": "Edición en español; idioma local en preparación"
+   "aviso": "Edición en español; idioma local en preparación",
+   "vence": "2027-01-01T08:50:03+00:00 rehospedar antes"
   },
   {
    "continente": "Europa",
@@ -36,13 +38,14 @@
    "slug": "ucrania",
    "idioma": "es",
    "titular": "Ataque masivo y apagones antes de la tregua; 223 mineros atrapados en Kryvyi Rih",
-   "url_audio": "https://gembasya-dotcom.github.io/audio/internacional-2026-12-30/noticias-con-nena-2026-12-30-ucrania-es-64k.mp3",
+   "url_audio": "https://muse.ai/files/995663493641320/1894087598382646/lng9214u24gpvdzsciskuk2f/noticias-con-nena-2026-12-30-ucrania-es-64k.mp3",
    "archivo": "noticias-con-nena-2026-12-30-ucrania-es-64k.mp3",
    "sha256": "584e7018c596fc475fb666674fa9bc5596c1254c67bbce69805d2a8d530bb0a3",
    "duracion_s": 116.96,
    "fuentes": "CNN Español 30dic https://cnnespanol.cnn.com/2026/12/30/mundo/rusia-ataca-ucrania-antes-alto-el-fuego-trax?cid=external-feeds_iluminar_meta ; Swissinfo/AFP https://www.swissinfo.ch/spa/rusia-lanza-misiles-contra-kiev-horas-antes-de-tregua-de-año-nuevo/92612896 ; Presidencia https://www.president.gov.ua/en/news/nastupni-nich-i-den-do-chasu-pripinennya-vognyu-na-novij-rik-108021",
    "clave": "ucrania|es|2026-12-30|584e7018c596fc475fb666674fa9bc5596c1254c67bbce69805d2a8d530bb0a3",
-   "aviso": "Edición en español; idioma local en preparación"
+   "aviso": "Edición en español; idioma local en preparación",
+   "vence": "2027-01-01T08:50:03+00:00 rehospedar antes"
   },
   {
    "continente": "Oceanía",
@@ -50,13 +53,14 @@
    "slug": "australia",
    "idioma": "es",
    "titular": "Calor e incendios en Victoria y Sídney; Gabinete Nacional por ciberataques",
-   "url_audio": "https://gembasya-dotcom.github.io/audio/internacional-2026-12-30/noticias-con-nena-2026-12-30-australia-es-64k.mp3",
+   "url_audio": "https://muse.ai/files/995663493641320/1182837814533151/cm45i7ummr24r1czrb44769a/noticias-con-nena-2026-12-30-australia-es-64k.mp3",
    "archivo": "noticias-con-nena-2026-12-30-australia-es-64k.mp3",
    "sha256": "701ab976ea7bc4e1ac2ccab57f1bd090be2402224e5ded53a3cc0d07b4562d21",
    "duracion_s": 79.96,
    "fuentes": "Paral https://paral.news/a/en/2026-12-30/au-cyberattack-wave-national-cabinet-openai-2026-12-30.html ; Sydney Dispatch https://www.sydneydispatch.com/news/southerly-buster-sydney-heatwave-new-years-eve-forecast/",
    "clave": "australia|es|2026-12-30|701ab976ea7bc4e1ac2ccab57f1bd090be2402224e5ded53a3cc0d07b4562d21",
-   "aviso": "Español e inglés en saludo"
+   "aviso": "Español e inglés en saludo",
+   "vence": "2027-01-01T08:50:03+00:00 rehospedar antes"
   },
   {
    "continente": "Oceanía",
@@ -64,13 +68,14 @@
    "slug": "nueva-zelanda",
    "idioma": "es",
    "titular": "Incendio de West Melton activo; preocupación oficial por Cuba y coalición sin acuerdo",
-   "url_audio": "https://gembasya-dotcom.github.io/audio/internacional-2026-12-30/noticias-con-nena-2026-12-30-nueva-zelanda-es-64k.mp3",
+   "url_audio": "https://muse.ai/files/995663493641320/2162250161124165/7wg4b3umafl2du46cxnx6j0m/noticias-con-nena-2026-12-30-nueva-zelanda-es-64k.mp3",
    "archivo": "noticias-con-nena-2026-12-30-nueva-zelanda-es-64k.mp3",
    "sha256": "421b2753f726dd39bebb1c73264c29acbb563f1817b24561da88a8ccc126d824",
    "duracion_s": 81.28,
    "fuentes": "FENZ https://www.fireandemergency.nz/incidents-and-news/news-and-media/new-news-page-384/ ; Dateline https://datelineglobal.org/country/new-zealand/2026-12-30",
    "clave": "nueva-zelanda|es|2026-12-30|421b2753f726dd39bebb1c73264c29acbb563f1817b24561da88a8ccc126d824",
-   "aviso": "Español e inglés en saludo"
+   "aviso": "Español e inglés en saludo",
+   "vence": "2027-01-01T08:50:03+00:00 rehospedar antes"
   }
  ]
 }
