@@ -493,7 +493,6 @@
         <a class="brand" href="#inicio">Agencia <span>moszar</span></a>
         <span class="dateline" id="dateline"></span>
         <nav class="topnav" aria-label="Principal">
-          <a href="#codigo">Gana tokens</a>
           <a href="#ediciones">Ediciones</a>
           <a href="#ultima-emision">Escuchar</a>
           <a href="#historico">Edición vigente</a>
@@ -520,6 +519,16 @@
     <!-- ================= VISTA WEB ================= -->
     <div id="view-web">
       <main class="wrap" id="inicio">
+<section id="escuchar-ahora" aria-label="Escuchar ahora" style="background:#fff;border:3px solid #7a1f1f;border-radius:18px;padding:22px 18px;margin:18px 0;text-align:center">
+<p style="font-size:18px;margin:0">Tu información, sin complicaciones.</p>
+<h2 style="font-size:30px;margin:6px 0">México · Nayarit</h2>
+<p id="escuchar-fecha" style="font-size:20px;margin:6px 0">Edición más reciente · hora de Tepic</p>
+<a href="grabadora.html" style="display:block;background:#b00020;color:#fff;font-size:32px;font-weight:800;text-decoration:none;border-radius:16px;padding:20px 12px;min-height:76px">▶ ESCUCHAR AHORA</a>
+<p style="font-size:18px;margin:10px 0 4px">Toca aquí para escuchar las noticias.<br>Sin registrarte · Sin instalar · Sin pagar</p>
+<p style="font-size:18px;margin:8px 0"><a href="#ultima-emision">Cambiar estado o país</a> · <a href="https://wa.me/528132091419">Ayuda para escuchar</a></p>
+</section>
+<script>fetch('grabadora-version.json').then(r=>r.json()).then(v=>{var e=document.getElementById('escuchar-fecha');if(e&&v.fecha)e.textContent='Edición de la '+(v.edicion||'más reciente')+' · '+v.fecha+' · hora de Tepic'}).catch(function(){});</script>
+
         <div class="hero">
           <div class="hero-grid">
             <div class="hero-copy">
@@ -530,7 +539,6 @@
               <p class="lede">Buscamos limpiar la web de mentiras, fraudes, manipulaciones y más cosas que nos denigran como sociedad y personas. Buscamos la libre expresión sin censura ni falsas posturas; simplemente lo que es.</p>
               <div class="cta-row">
                 <a class="btn btn-red" href="#ultima-emision">▶ Escuchar la última emisión</a>
-                <a class="btn btn-ghost" href="#codigo" style="border-color:var(--gold); background:var(--gold); color:#141311;">🎁 Gana tokens con J4PNYW</a>
                 <a class="btn btn-ghost" href="#segmentos">Ver los 10 segmentos</a>
               </div>
               <nav id="redes-visibles" aria-label="Redes sociales y contacto de Agencia moszar" style="margin-top:18px; display:flex; flex-wrap:wrap; gap:8px 14px; align-items:center;">
