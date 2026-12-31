@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
 <title>Noticias con Nena — Agencia moszar</title>
@@ -7,14 +6,974 @@
 <atom:link href="https://gembasya-dotcom.github.io/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Noticias con Nena: dos ediciones diarias, una por cada estado de México, con bloque local, México y el mundo. Fuentes citadas, verdad separada de lo no probado y réplica permanente y abierta. Desde Tepic, Nayarit.</description>
 <language>es-MX</language>
-<lastBuildDate>Wed, 30 Dec 2026 01:41:00 -0700</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 15:05:56 -0700</lastBuildDate>
 <itunes:author>Agencia moszar</itunes:author>
 <itunes:summary>Dos ediciones diarias de noticias verificadas, una por estado de México, con fuentes citadas y réplica abierta.</itunes:summary>
-<itunes:image href="https://drive.google.com/uc?export=view&amp;id=1RwptdwGgyhtk3ivbQTL2HNK09Nw472oj"/>
-<image><url>https://drive.google.com/uc?export=view&amp;id=1RwptdwGgyhtk3ivbQTL2HNK09Nw472oj</url><title>Noticias con Nena — Agencia moszar</title><link>https://gembasya-dotcom.github.io/</link></image>
+<itunes:image href="https://gembasya-dotcom.github.io/portada-podcast-noticias-con-nena.jpg"/>
+<image><url>https://gembasya-dotcom.github.io/portada-podcast-noticias-con-nena.jpg</url><title>Noticias con Nena — Agencia moszar</title><link>https://gembasya-dotcom.github.io/</link></image>
 <itunes:explicit>false</itunes:explicit>
 <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
 <itunes:owner><itunes:name>Agencia moszar</itunes:name><itunes:email>aimoszar@gmail.com</itunes:email></itunes:owner>
+<item>
+<title>Noticias con Nena — Aguascalientes — mañana 31 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=aguascalientes&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-31:manana:aguascalientes</guid>
+<pubDate>Thu, 31 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Aguascalientes: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1500306462299692/6lmtwj2lkxl58d39f78svbde/noticias-con-nena-manana-31-diciembre-2026-aguascalientes-64k.mp3" length="48892941" type="audio/mpeg"/>
+<itunes:duration>01:07:54</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Baja California — mañana 31 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=baja-california&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-31:manana:baja-california</guid>
+<pubDate>Thu, 31 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Baja California: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1731869471918800/neb5z3n5z9xplkf8bbvnj61w/noticias-con-nena-manana-31-diciembre-2026-baja-california-64k.mp3" length="48830733" type="audio/mpeg"/>
+<itunes:duration>01:07:49</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Baja California Sur — mañana 31 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=baja-california-sur&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-31:manana:baja-california-sur</guid>
+<pubDate>Thu, 31 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Baja California Sur: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1776166270741143/8mt1w02xvr803ghv60risus5/noticias-con-nena-manana-31-diciembre-2026-baja-california-sur-64k.mp3" length="48874797" type="audio/mpeg"/>
+<itunes:duration>01:07:53</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Campeche — mañana 31 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=campeche&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-31:manana:campeche</guid>
+<pubDate>Thu, 31 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Campeche: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/2009190103389782/ev9bjzq93o70iqzkx4wpvhxa/noticias-con-nena-manana-31-diciembre-2026-campeche-64k.mp3" length="49582701" type="audio/mpeg"/>
+<itunes:duration>01:08:52</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Chiapas — mañana 31 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=chiapas&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-31:manana:chiapas</guid>
+<pubDate>Thu, 31 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Chiapas: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1575138964425607/2i1sf5qeme9yla3mdyb753fp/noticias-con-nena-manana-31-diciembre-2026-chiapas-64k.mp3" length="49409613" type="audio/mpeg"/>
+<itunes:duration>01:08:37</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Chihuahua — mañana 31 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=chihuahua&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-31:manana:chihuahua</guid>
+<pubDate>Thu, 31 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Chihuahua: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1032167229479178/1k9ek8zransb17igxgr6kixc/noticias-con-nena-manana-31-diciembre-2026-chihuahua-64k.mp3" length="49037517" type="audio/mpeg"/>
+<itunes:duration>01:08:06</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Ciudad de México — mañana 31 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=ciudad-de-mexico&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-31:manana:ciudad-de-mexico</guid>
+<pubDate>Thu, 31 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Ciudad de México: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1782319966880492/9pmtnuobwr4fbk51mryiqlgu/noticias-con-nena-manana-31-diciembre-2026-ciudad-de-mexico-64k.mp3" length="49207149" type="audio/mpeg"/>
+<itunes:duration>01:08:21</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Coahuila — mañana 31 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=coahuila&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-31:manana:coahuila</guid>
+<pubDate>Thu, 31 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Coahuila: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/3489047404632164/yalgud2le4whw92i8dpf0lln/noticias-con-nena-manana-31-diciembre-2026-coahuila-64k.mp3" length="48934125" type="audio/mpeg"/>
+<itunes:duration>01:07:58</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Colima — mañana 31 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=colima&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-31:manana:colima</guid>
+<pubDate>Thu, 31 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Colima: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/2235458080696992/dkksefuvmca3fqrcyfhda0qa/noticias-con-nena-manana-31-diciembre-2026-colima-64k.mp3" length="50325812" type="audio/mpeg"/>
+<itunes:duration>01:08:06</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Durango — mañana 31 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=durango&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-31:manana:durango</guid>
+<pubDate>Thu, 31 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Durango: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1493941768907131/dcl6prbyff5jzdaux4o6v0jt/noticias-con-nena-manana-31-diciembre-2026-durango-64k.mp3" length="50212467" type="audio/mpeg"/>
+<itunes:duration>01:07:49</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Estado de México — mañana 31 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=estado-de-mexico&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-31:manana:estado-de-mexico</guid>
+<pubDate>Thu, 31 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Estado de México: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/3005676873136194/1vy5q0rpolq49ep0v6zvshd3/noticias-con-nena-manana-31-diciembre-2026-estado-de-mexico-64k.mp3" length="49838643" type="audio/mpeg"/>
+<itunes:duration>01:08:30</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Guanajuato — mañana 31 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=guanajuato&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-31:manana:guanajuato</guid>
+<pubDate>Thu, 31 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Guanajuato: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1169713965844524/9vnkms9ifqedmbu60tmr7782/noticias-con-nena-manana-31-diciembre-2026-guanajuato-64k.mp3" length="49979898" type="audio/mpeg"/>
+<itunes:duration>01:07:49</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Guerrero — mañana 31 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=guerrero&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-31:manana:guerrero</guid>
+<pubDate>Thu, 31 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Guerrero: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1533797468629667/67i3tm881vpd02ppogfc4he0/noticias-con-nena-manana-31-diciembre-2026-guerrero-64k.mp3" length="50959367" type="audio/mpeg"/>
+<itunes:duration>01:08:51</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Hidalgo — mañana 31 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=hidalgo&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-31:manana:hidalgo</guid>
+<pubDate>Thu, 31 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Hidalgo: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1574245647870882/mq6w2ro7deg461h0yc28ovhj/noticias-con-nena-manana-31-diciembre-2026-hidalgo-64k.mp3" length="49663731" type="audio/mpeg"/>
+<itunes:duration>01:07:34</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Jalisco — mañana 31 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=jalisco&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-31:manana:jalisco</guid>
+<pubDate>Thu, 31 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Jalisco: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1701486358085193/oybfch3a6p5srjc4sih63dc5/noticias-con-nena-manana-31-diciembre-2026-jalisco-64k.mp3" length="49690515" type="audio/mpeg"/>
+<itunes:duration>01:07:52</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Michoacán — mañana 31 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=michoacan&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-31:manana:michoacan</guid>
+<pubDate>Thu, 31 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Michoacán: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1193936203118756/m512wdqop7bhfm8qpso151xy/noticias-con-nena-manana-31-diciembre-2026-michoacan-64k.mp3" length="50165713" type="audio/mpeg"/>
+<itunes:duration>01:07:58</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Morelos — mañana 31 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=morelos&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-31:manana:morelos</guid>
+<pubDate>Thu, 31 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Morelos: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/2998415433863266/b2lvkwqn6qx6qjz2vlpqhlf0/noticias-con-nena-manana-31-diciembre-2026-morelos-64k.mp3" length="50387941" type="audio/mpeg"/>
+<itunes:duration>01:08:17</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Nayarit — mañana 31 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=nayarit&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-31:manana:nayarit</guid>
+<pubDate>Thu, 31 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Nayarit: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/2147493669260614/ns9x4hza4duhgk4w8s52blkl/noticias-con-nena-manana-31-diciembre-2026-nayarit-32k.mp3" length="16451414" type="audio/mpeg"/>
+<itunes:duration>01:08:33</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Nuevo León — mañana 31 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=nuevo-leon&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-31:manana:nuevo-leon</guid>
+<pubDate>Thu, 31 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Nuevo León: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1838245914074099/y7dpzosruu8dkyzaqu64e9sp/noticias-con-nena-manana-31-diciembre-2026-nuevo-leon-64k.mp3" length="50235982" type="audio/mpeg"/>
+<itunes:duration>01:07:47</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Oaxaca — mañana 31 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=oaxaca&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-31:manana:oaxaca</guid>
+<pubDate>Thu, 31 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Oaxaca: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1914644839717997/lbq4m0u42e3g0zv3xt18w8as/noticias-con-nena-manana-31-diciembre-2026-oaxaca-64k.mp3" length="49848819" type="audio/mpeg"/>
+<itunes:duration>01:08:40</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Puebla — mañana 31 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=puebla&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-31:manana:puebla</guid>
+<pubDate>Thu, 31 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Puebla: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1143198002102860/pl8ea58j1ygxcviprykv8yts/noticias-con-nena-manana-31-diciembre-2026-puebla-64k.mp3" length="51850611" type="audio/mpeg"/>
+<itunes:duration>01:09:07</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Querétaro — mañana 31 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=queretaro&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-31:manana:queretaro</guid>
+<pubDate>Thu, 31 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Querétaro: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1273089851948941/x7xthyb17t7tu33tx9rfm38m/noticias-con-nena-manana-31-diciembre-2026-queretaro-64k.mp3" length="49839866" type="audio/mpeg"/>
+<itunes:duration>01:07:38</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Quintana Roo — mañana 31 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=quintana-roo&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-31:manana:quintana-roo</guid>
+<pubDate>Thu, 31 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Quintana Roo: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1164047449590679/2rc0829u0z39dme1mwen237t/noticias-con-nena-manana-31-diciembre-2026-quintana-roo-64k.mp3" length="50380941" type="audio/mpeg"/>
+<itunes:duration>01:08:15</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — San Luis Potosí — mañana 31 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=san-luis-potosi&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-31:manana:san-luis-potosi</guid>
+<pubDate>Thu, 31 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de San Luis Potosí: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1737336818020679/e3mr3yxrcor044rm9319as0e/noticias-con-nena-manana-31-diciembre-2026-san-luis-potosi-64k.mp3" length="50333118" type="audio/mpeg"/>
+<itunes:duration>01:07:52</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Sinaloa — mañana 31 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=sinaloa&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-31:manana:sinaloa</guid>
+<pubDate>Thu, 31 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Sinaloa: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1743907397321923/aejnfwv8ws7m4xrrc9rv1yw1/noticias-con-nena-manana-31-diciembre-2026-sinaloa-64k.mp3" length="50510111" type="audio/mpeg"/>
+<itunes:duration>01:08:04</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Sonora — mañana 31 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=sonora&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-31:manana:sonora</guid>
+<pubDate>Thu, 31 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Sonora: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1208727834889591/gvvmhhlxqvca5h9a8mx22v6z/noticias-con-nena-manana-31-diciembre-2026-sonora-64k.mp3" length="50130483" type="audio/mpeg"/>
+<itunes:duration>01:07:43</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Tabasco — mañana 31 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=tabasco&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-31:manana:tabasco</guid>
+<pubDate>Thu, 31 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Tabasco: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1934302440938131/983vrcw1um7472soq3y07r9r/noticias-con-nena-manana-31-diciembre-2026-tabasco-64k.mp3" length="50491295" type="audio/mpeg"/>
+<itunes:duration>01:08:24</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Tamaulipas — mañana 31 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=tamaulipas&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-31:manana:tamaulipas</guid>
+<pubDate>Thu, 31 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Tamaulipas: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1756152766122568/6vruhwyjg9yx6qanx46czhwc/noticias-con-nena-manana-31-diciembre-2026-tamaulipas-64k.mp3" length="50583603" type="audio/mpeg"/>
+<itunes:duration>01:08:13</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Tlaxcala — mañana 31 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=tlaxcala&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-31:manana:tlaxcala</guid>
+<pubDate>Thu, 31 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Tlaxcala: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/4666790960221088/y9tho5m2k7e99d345ygqtecc/noticias-con-nena-manana-31-diciembre-2026-tlaxcala-64k.mp3" length="50886961" type="audio/mpeg"/>
+<itunes:duration>01:08:47</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Veracruz — mañana 31 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=veracruz&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-31:manana:veracruz</guid>
+<pubDate>Thu, 31 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Veracruz: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1646796390084161/v175lpacu81nv0ectozl6igi/noticias-con-nena-manana-31-diciembre-2026-veracruz-64k.mp3" length="50626925" type="audio/mpeg"/>
+<itunes:duration>01:08:32</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Yucatán — mañana 31 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=yucatan&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-31:manana:yucatan</guid>
+<pubDate>Thu, 31 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Yucatán: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1181268630934192/d3vmb8fmr3fpsmollkbfnfug/noticias-con-nena-manana-31-diciembre-2026-yucatan-64k.mp3" length="50547699" type="audio/mpeg"/>
+<itunes:duration>01:08:33</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Zacatecas — mañana 31 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=zacatecas&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-31:manana:zacatecas</guid>
+<pubDate>Thu, 31 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Zacatecas: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1105455012554280/y922qq358mm3xgzyho6214rr/noticias-con-nena-manana-31-diciembre-2026-zacatecas-64k.mp3" length="50735284" type="audio/mpeg"/>
+<itunes:duration>01:08:17</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Aguascalientes — noche 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=aguascalientes&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:noche:aguascalientes</guid>
+<pubDate>Wed, 30 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición de noche de Aguascalientes: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1160406313506045/vpmd7tsi2c40xe597vejieel/noticias-con-nena-noche-30-diciembre-2026-aguascalientes-64k.mp3" length="16704827" type="audio/mpeg"/>
+<itunes:duration>00:34:48</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Baja California — noche 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=baja-california&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:noche:baja-california</guid>
+<pubDate>Wed, 30 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición de noche de Baja California: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/3576492662531471/kk5rzl34moywur31maf3fl6y/noticias-con-nena-noche-30-diciembre-2026-baja-california-64k.mp3" length="17589020" type="audio/mpeg"/>
+<itunes:duration>00:36:39</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Baja California Sur — noche 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=baja-california-sur&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:noche:baja-california-sur</guid>
+<pubDate>Wed, 30 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición de noche de Baja California Sur: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1774697147659152/gy99ot0uq89h856yz4b96t2p/noticias-con-nena-noche-30-diciembre-2026-baja-california-sur-64k.mp3" length="17536566" type="audio/mpeg"/>
+<itunes:duration>00:36:32</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Campeche — noche 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=campeche&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:noche:campeche</guid>
+<pubDate>Wed, 30 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición de noche de Campeche: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/2903631360038290/0ks5xkk0blmymzidx1aub007/noticias-con-nena-noche-30-diciembre-2026-campeche-64k.mp3" length="18313134" type="audio/mpeg"/>
+<itunes:duration>00:38:09</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Chiapas — noche 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=chiapas&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:noche:chiapas</guid>
+<pubDate>Wed, 30 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición de noche de Chiapas: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1135436395987331/hudnecax8apvofsf2umdreh7/noticias-con-nena-noche-30-diciembre-2026-chiapas-64k.mp3" length="18170401" type="audio/mpeg"/>
+<itunes:duration>00:37:51</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Chihuahua — noche 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=chihuahua&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:noche:chihuahua</guid>
+<pubDate>Wed, 30 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición de noche de Chihuahua: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/3648711195291548/aw2djkgxqn0fjqps5w2njw4s/noticias-con-nena-noche-30-diciembre-2026-chihuahua-64k.mp3" length="17921297" type="audio/mpeg"/>
+<itunes:duration>00:37:20</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Ciudad de México — noche 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=ciudad-de-mexico&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:noche:ciudad-de-mexico</guid>
+<pubDate>Wed, 30 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición de noche de Ciudad de México: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/2430977370981160/hbr76hxywd8zixqs19i3uy3h/noticias-con-nena-noche-30-diciembre-2026-ciudad-de-mexico-64k.mp3" length="16547257" type="audio/mpeg"/>
+<itunes:duration>00:34:28</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Coahuila — noche 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=coahuila&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:noche:coahuila</guid>
+<pubDate>Wed, 30 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición de noche de Coahuila: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1894060048462925/zj7pg27urm1l1a86ylej3icr/noticias-con-nena-noche-30-diciembre-2026-coahuila-64k.mp3" length="17801343" type="audio/mpeg"/>
+<itunes:duration>00:37:05</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Colima — noche 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=colima&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:noche:colima</guid>
+<pubDate>Wed, 30 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición de noche de Colima: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/2283286778903483/dnj151c1nz61z1wnapfy36je/noticias-con-nena-noche-30-diciembre-2026-colima-64k.mp3" length="16800540" type="audio/mpeg"/>
+<itunes:duration>00:35:00</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Durango — noche 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=durango&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:noche:durango</guid>
+<pubDate>Wed, 30 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición de noche de Durango: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/2132553834064211/mdairaa3twrylcp8n2uwv6c3/noticias-con-nena-noche-30-diciembre-2026-durango-64k.mp3" length="17582124" type="audio/mpeg"/>
+<itunes:duration>00:36:38</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Estado de México — noche 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=estado-de-mexico&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:noche:estado-de-mexico</guid>
+<pubDate>Wed, 30 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición de noche de Estado de México: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1488348086848004/qqf4yo7587gkrdjyjffu9gbw/noticias-con-nena-noche-30-diciembre-2026-estado-de-mexico-64k.mp3" length="16576723" type="audio/mpeg"/>
+<itunes:duration>00:34:32</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Guanajuato — noche 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=guanajuato&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:noche:guanajuato</guid>
+<pubDate>Wed, 30 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición de noche de Guanajuato: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/28946352918371871/q4afc9yb85gm279huccbvh5m/noticias-con-nena-noche-30-diciembre-2026-guanajuato-64k.mp3" length="16682884" type="audio/mpeg"/>
+<itunes:duration>00:34:45</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Guerrero — noche 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=guerrero&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:noche:guerrero</guid>
+<pubDate>Wed, 30 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición de noche de Guerrero: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1750545453409347/rdhbhozm1k1e17unefq2cdlo/noticias-con-nena-noche-30-diciembre-2026-guerrero-64k.mp3" length="18364961" type="audio/mpeg"/>
+<itunes:duration>00:38:16</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Hidalgo — noche 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=hidalgo&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:noche:hidalgo</guid>
+<pubDate>Wed, 30 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición de noche de Hidalgo: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1186579927437090/pzeeqilycf8zen3h1chnnjto/noticias-con-nena-noche-30-diciembre-2026-hidalgo-64k.mp3" length="16494176" type="audio/mpeg"/>
+<itunes:duration>00:34:22</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Jalisco — noche 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=jalisco&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:noche:jalisco</guid>
+<pubDate>Wed, 30 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición de noche de Jalisco: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1514657296751416/mz49plwhdppsdw4cg6ard7j4/noticias-con-nena-noche-30-diciembre-2026-jalisco-64k.mp3" length="16832514" type="audio/mpeg"/>
+<itunes:duration>00:35:04</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Michoacán — noche 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=michoacan&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:noche:michoacan</guid>
+<pubDate>Wed, 30 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición de noche de Michoacán: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/2235238494010452/4mmacuuuollxm7j5nc11r47o/noticias-con-nena-noche-30-diciembre-2026-michoacan-64k.mp3" length="16728651" type="audio/mpeg"/>
+<itunes:duration>00:34:51</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Morelos — noche 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=morelos&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:noche:morelos</guid>
+<pubDate>Wed, 30 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición de noche de Morelos: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/2445769309511248/5yuwku6jhe02cnwsb5fejf9s/noticias-con-nena-noche-30-diciembre-2026-morelos-64k.mp3" length="16708171" type="audio/mpeg"/>
+<itunes:duration>00:34:48</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Nayarit — noche 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=nayarit&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:noche:nayarit</guid>
+<pubDate>Wed, 30 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición de noche de Nayarit: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1715561973582853/8fbge8zz6zbl3le0hjqzsaoo/noticias-con-nena-noche-30-diciembre-2026-nayarit-64k.mp3" length="17141177" type="audio/mpeg"/>
+<itunes:duration>00:35:43</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Nuevo León — noche 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=nuevo-leon&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:noche:nuevo-leon</guid>
+<pubDate>Wed, 30 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición de noche de Nuevo León: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1661534468610109/oc6x01ull6pqzmqahpjd1526/noticias-con-nena-noche-30-diciembre-2026-nuevo-leon-64k.mp3" length="17763518" type="audio/mpeg"/>
+<itunes:duration>00:37:00</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Oaxaca — noche 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=oaxaca&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:noche:oaxaca</guid>
+<pubDate>Wed, 30 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición de noche de Oaxaca: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1814436646290221/wvysgdk97y1815nngnadqapn/noticias-con-nena-noche-30-diciembre-2026-oaxaca-64k.mp3" length="18215123" type="audio/mpeg"/>
+<itunes:duration>00:37:57</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Puebla — noche 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=puebla&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:noche:puebla</guid>
+<pubDate>Wed, 30 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición de noche de Puebla: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/2691129191327547/2zujgrb9kkym3isk1fy9wy7j/noticias-con-nena-noche-30-diciembre-2026-puebla-64k.mp3" length="18183358" type="audio/mpeg"/>
+<itunes:duration>00:37:53</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Querétaro — noche 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=queretaro&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:noche:queretaro</guid>
+<pubDate>Wed, 30 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición de noche de Querétaro: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/3724557444386145/pyjlobrc3zutdw6lgdqjvg5s/noticias-con-nena-noche-30-diciembre-2026-queretaro-64k.mp3" length="16678078" type="audio/mpeg"/>
+<itunes:duration>00:34:45</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Quintana Roo — noche 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=quintana-roo&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:noche:quintana-roo</guid>
+<pubDate>Wed, 30 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición de noche de Quintana Roo: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1844660054331047/9wgdcw1r9jcrsr45hucvd9jz/noticias-con-nena-noche-30-diciembre-2026-quintana-roo-64k.mp3" length="18216586" type="audio/mpeg"/>
+<itunes:duration>00:37:57</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — San Luis Potosí — noche 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=san-luis-potosi&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:noche:san-luis-potosi</guid>
+<pubDate>Wed, 30 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición de noche de San Luis Potosí: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1020008780758327/z5sby1evn3egjyt5vw9fg2l2/noticias-con-nena-noche-30-diciembre-2026-san-luis-potosi-64k.mp3" length="17990679" type="audio/mpeg"/>
+<itunes:duration>00:37:29</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Sinaloa — noche 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=sinaloa&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:noche:sinaloa</guid>
+<pubDate>Wed, 30 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición de noche de Sinaloa: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1830091325393941/ks4udhmbc5lsagr5ug4w0zww/noticias-con-nena-noche-30-diciembre-2026-sinaloa-64k.mp3" length="17792148" type="audio/mpeg"/>
+<itunes:duration>00:37:04</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Sonora — noche 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=sonora&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:noche:sonora</guid>
+<pubDate>Wed, 30 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición de noche de Sonora: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/4600359553565940/0kn8vjqagytev686c7q08h6w/noticias-con-nena-noche-30-diciembre-2026-sonora-64k.mp3" length="17614306" type="audio/mpeg"/>
+<itunes:duration>00:36:42</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Tabasco — noche 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=tabasco&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:noche:tabasco</guid>
+<pubDate>Wed, 30 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición de noche de Tabasco: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1719748759875045/xhugeqsdgrm528zbnmpbcah2/noticias-con-nena-noche-30-diciembre-2026-tabasco-64k.mp3" length="18327554" type="audio/mpeg"/>
+<itunes:duration>00:38:11</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Tamaulipas — noche 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=tamaulipas&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:noche:tamaulipas</guid>
+<pubDate>Wed, 30 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición de noche de Tamaulipas: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1132672626420520/tnzz8e5hmd7j2naikc568546/noticias-con-nena-noche-30-diciembre-2026-tamaulipas-64k.mp3" length="17728618" type="audio/mpeg"/>
+<itunes:duration>00:36:56</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Tlaxcala — noche 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=tlaxcala&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:noche:tlaxcala</guid>
+<pubDate>Wed, 30 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición de noche de Tlaxcala: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1177245515206349/8vg593zwnjv9rpr61sw75r63/noticias-con-nena-noche-30-diciembre-2026-tlaxcala-64k.mp3" length="18348034" type="audio/mpeg"/>
+<itunes:duration>00:38:13</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Veracruz — noche 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=veracruz&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:noche:veracruz</guid>
+<pubDate>Wed, 30 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición de noche de Veracruz: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/2672180496607233/jvupet9htxsp9wsb7pj7dlyi/noticias-con-nena-noche-30-diciembre-2026-veracruz-64k.mp3" length="18368514" type="audio/mpeg"/>
+<itunes:duration>00:38:16</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Yucatán — noche 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=yucatan&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:noche:yucatan</guid>
+<pubDate>Wed, 30 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición de noche de Yucatán: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/2647754192409806/226ahcupx8ruyu17tdif7qc8/noticias-con-nena-noche-30-diciembre-2026-yucatan-64k.mp3" length="18294953" type="audio/mpeg"/>
+<itunes:duration>00:38:07</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Zacatecas — noche 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=zacatecas&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:noche:zacatecas</guid>
+<pubDate>Wed, 30 Dec 2026 20:11:00 -0700</pubDate>
+<description>Edición de noche de Zacatecas: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/2171284173528815/rrxts3b5lyscrvhyhhvxjgmg/noticias-con-nena-noche-30-diciembre-2026-zacatecas-64k.mp3" length="17920461" type="audio/mpeg"/>
+<itunes:duration>00:37:20</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Aguascalientes — mañana 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=aguascalientes&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:manana:aguascalientes</guid>
+<pubDate>Wed, 30 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Aguascalientes: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1174747755547996/snwpv3snvc9mb3g58243j7q2/noticias-con-nena-manana-30-diciembre-2026-aguascalientes-64k.mp3" length="22824813" type="audio/mpeg"/>
+<itunes:duration>00:47:33</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Baja California — mañana 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=baja-california&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:manana:baja-california</guid>
+<pubDate>Wed, 30 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Baja California: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1721765586217526/8yhm7mieoyaornn49ajbjvq9/noticias-con-nena-manana-30-diciembre-2026-baja-california-64k.mp3" length="22906797" type="audio/mpeg"/>
+<itunes:duration>00:47:43</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Baja California Sur — mañana 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=baja-california-sur&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:manana:baja-california-sur</guid>
+<pubDate>Wed, 30 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Baja California Sur: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/2118105995576096/tui8on21buzlpth762v1udgi/noticias-con-nena-manana-30-diciembre-2026-baja-california-sur-64k.mp3" length="22743213" type="audio/mpeg"/>
+<itunes:duration>00:47:23</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Campeche — mañana 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=campeche&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:manana:campeche</guid>
+<pubDate>Wed, 30 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Campeche: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/2258948818367143/hgxbuwhndwpjzw1rj3ivt3cm/noticias-con-nena-manana-30-diciembre-2026-campeche-64k.mp3" length="23189805" type="audio/mpeg"/>
+<itunes:duration>00:48:19</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Chiapas — mañana 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=chiapas&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:manana:chiapas</guid>
+<pubDate>Wed, 30 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Chiapas: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1821907823268837/fkr8twgg34qvam28iorr27r6/noticias-con-nena-manana-30-diciembre-2026-chiapas-64k.mp3" length="23238381" type="audio/mpeg"/>
+<itunes:duration>00:48:25</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Chihuahua — mañana 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=chihuahua&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:manana:chihuahua</guid>
+<pubDate>Wed, 30 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Chihuahua: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1221194487027810/gp99bg8kqrmfycs4ul5lbm2c/noticias-con-nena-manana-30-diciembre-2026-chihuahua-64k.mp3" length="22552365" type="audio/mpeg"/>
+<itunes:duration>00:46:59</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Ciudad de México — mañana 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=ciudad-de-mexico&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:manana:ciudad-de-mexico</guid>
+<pubDate>Wed, 30 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Ciudad de México: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/2458691574948601/32dik8p129c216w5ejdhbhrm/noticias-con-nena-manana-30-diciembre-2026-ciudad-de-mexico-64k.mp3" length="22982253" type="audio/mpeg"/>
+<itunes:duration>00:47:53</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Coahuila — mañana 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=coahuila&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:manana:coahuila</guid>
+<pubDate>Wed, 30 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Coahuila: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1691821112442333/13cb0f25i2bex5dqeetdn6we/noticias-con-nena-manana-30-diciembre-2026-coahuila-64k.mp3" length="22468845" type="audio/mpeg"/>
+<itunes:duration>00:46:49</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Colima — mañana 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=colima&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:manana:colima</guid>
+<pubDate>Wed, 30 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Colima: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1018945714194894/zfj4gts8aojxmgzwodm5drma/noticias-con-nena-manana-30-diciembre-2026-colima-64k.mp3" length="22850541" type="audio/mpeg"/>
+<itunes:duration>00:47:36</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Durango — mañana 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=durango&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:manana:durango</guid>
+<pubDate>Wed, 30 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Durango: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/2272667900329155/en9blui6ai2xj87pn5hbfuhd/noticias-con-nena-manana-30-diciembre-2026-durango-64k.mp3" length="22441581" type="audio/mpeg"/>
+<itunes:duration>00:46:45</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Estado de México — mañana 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=estado-de-mexico&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:manana:estado-de-mexico</guid>
+<pubDate>Wed, 30 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Estado de México: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1205992148751317/9y2pob43ym86j0yrsskceg1h/noticias-con-nena-manana-30-diciembre-2026-estado-de-mexico-64k.mp3" length="23347053" type="audio/mpeg"/>
+<itunes:duration>00:48:38</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Guanajuato — mañana 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=guanajuato&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:manana:guanajuato</guid>
+<pubDate>Wed, 30 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Guanajuato: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1202216949397008/mvr873ftbc8nb31vl88scjl1/noticias-con-nena-manana-30-diciembre-2026-guanajuato-64k.mp3" length="23042541" type="audio/mpeg"/>
+<itunes:duration>00:48:00</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Guerrero — mañana 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=guerrero&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:manana:guerrero</guid>
+<pubDate>Wed, 30 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Guerrero: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1907029073867293/or1vnlm0s0364pzsmryg4mfi/noticias-con-nena-manana-30-diciembre-2026-guerrero-64k.mp3" length="22997805" type="audio/mpeg"/>
+<itunes:duration>00:47:55</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Hidalgo — mañana 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=hidalgo&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:manana:hidalgo</guid>
+<pubDate>Wed, 30 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Hidalgo: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/2798982093870029/n7hwny67zyswh3y212hy0z7q/noticias-con-nena-manana-30-diciembre-2026-hidalgo-64k.mp3" length="22655853" type="audio/mpeg"/>
+<itunes:duration>00:47:12</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Jalisco — mañana 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=jalisco&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:manana:jalisco</guid>
+<pubDate>Wed, 30 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Jalisco: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1487737459581036/u7q7p2idzgxvm4ih06e2y5hg/noticias-con-nena-manana-30-diciembre-2026-jalisco-64k.mp3" length="22766445" type="audio/mpeg"/>
+<itunes:duration>00:47:26</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Michoacán — mañana 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=michoacan&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:manana:michoacan</guid>
+<pubDate>Wed, 30 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Michoacán: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1165836822992096/ra62b858k8707mfuq28a0arx/noticias-con-nena-manana-30-diciembre-2026-michoacan-64k.mp3" length="22810221" type="audio/mpeg"/>
+<itunes:duration>00:47:31</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Morelos — mañana 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=morelos&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:manana:morelos</guid>
+<pubDate>Wed, 30 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Morelos: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/2325685821345947/xe8snuqsbbpzimqhq6tbbzq8/noticias-con-nena-manana-30-diciembre-2026-morelos-64k.mp3" length="23317293" type="audio/mpeg"/>
+<itunes:duration>00:48:35</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Nayarit — mañana 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=nayarit&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:manana:nayarit</guid>
+<pubDate>Wed, 30 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Nayarit: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1010834301797071/r3prvrxb8qdj6ns1dvsqyrdh/noticias-con-nena-manana-30-diciembre-2026-nayarit-64k.mp3" length="23027565" type="audio/mpeg"/>
+<itunes:duration>00:47:58</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Nuevo León — mañana 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=nuevo-leon&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:manana:nuevo-leon</guid>
+<pubDate>Wed, 30 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Nuevo León: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1663137345840550/sp3ddl4153kje5amzohggk0v/noticias-con-nena-manana-30-diciembre-2026-nuevo-leon-64k.mp3" length="22446765" type="audio/mpeg"/>
+<itunes:duration>00:46:46</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Oaxaca — mañana 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=oaxaca&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:manana:oaxaca</guid>
+<pubDate>Wed, 30 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Oaxaca: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/2151183148837250/xfewjlezi05cppt2ctfua0a3/noticias-con-nena-manana-30-diciembre-2026-oaxaca-64k.mp3" length="23300781" type="audio/mpeg"/>
+<itunes:duration>00:48:33</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Puebla — mañana 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=puebla&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:manana:puebla</guid>
+<pubDate>Wed, 30 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Puebla: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1231674303138264/8j6k709r7xncbrbu4fnxzg1u/noticias-con-nena-manana-30-diciembre-2026-puebla-64k.mp3" length="23228397" type="audio/mpeg"/>
+<itunes:duration>00:48:23</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Querétaro — mañana 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=queretaro&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:manana:queretaro</guid>
+<pubDate>Wed, 30 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Querétaro: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1776871407190725/mn0ybgfltn2toho5psijtefz/noticias-con-nena-manana-30-diciembre-2026-queretaro-64k.mp3" length="22792557" type="audio/mpeg"/>
+<itunes:duration>00:47:29</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Quintana Roo — mañana 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=quintana-roo&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:manana:quintana-roo</guid>
+<pubDate>Wed, 30 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Quintana Roo: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/4680722508883601/db35eca8frzwjtrbu477sckm/noticias-con-nena-manana-30-diciembre-2026-quintana-roo-64k.mp3" length="23024109" type="audio/mpeg"/>
+<itunes:duration>00:47:58</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — San Luis Potosí — mañana 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=san-luis-potosi&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:manana:san-luis-potosi</guid>
+<pubDate>Wed, 30 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de San Luis Potosí: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/3036052170108598/u5ohrv5zjonx0bi6ika0c28f/noticias-con-nena-manana-30-diciembre-2026-san-luis-potosi-64k.mp3" length="22576749" type="audio/mpeg"/>
+<itunes:duration>00:47:02</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Sinaloa — mañana 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=sinaloa&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:manana:sinaloa</guid>
+<pubDate>Wed, 30 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Sinaloa: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/2862198160865853/igoxrc33pcw2cdiqge00ahrf/noticias-con-nena-manana-30-diciembre-2026-sinaloa-64k.mp3" length="22385325" type="audio/mpeg"/>
+<itunes:duration>00:46:38</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Sonora — mañana 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=sonora&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:manana:sonora</guid>
+<pubDate>Wed, 30 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Sonora: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/2110175389647117/ht3c7e43bnm0kxvfq6bdlja9/noticias-con-nena-manana-30-diciembre-2026-sonora-64k.mp3" length="22805229" type="audio/mpeg"/>
+<itunes:duration>00:47:31</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Tabasco — mañana 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=tabasco&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:manana:tabasco</guid>
+<pubDate>Wed, 30 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Tabasco: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/2074139889921771/k58dc990qdovluc6tg24mrmp/noticias-con-nena-manana-30-diciembre-2026-tabasco-64k.mp3" length="23366253" type="audio/mpeg"/>
+<itunes:duration>00:48:41</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Tamaulipas — mañana 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=tamaulipas&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:manana:tamaulipas</guid>
+<pubDate>Wed, 30 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Tamaulipas: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1682436843334449/2hdgswou3wdfuvq4mnsu3lw8/noticias-con-nena-manana-30-diciembre-2026-tamaulipas-64k.mp3" length="22379565" type="audio/mpeg"/>
+<itunes:duration>00:46:37</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Tlaxcala — mañana 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=tlaxcala&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:manana:tlaxcala</guid>
+<pubDate>Wed, 30 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Tlaxcala: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/2008184456826152/1lr9fs6wsjlka7pv6d2o34fa/noticias-con-nena-manana-30-diciembre-2026-tlaxcala-64k.mp3" length="23383533" type="audio/mpeg"/>
+<itunes:duration>00:48:43</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Veracruz — mañana 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=veracruz&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:manana:veracruz</guid>
+<pubDate>Wed, 30 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Veracruz: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1181362214761689/72zwi46sxu801j8fhrochtjt/noticias-con-nena-manana-30-diciembre-2026-veracruz-64k.mp3" length="23205549" type="audio/mpeg"/>
+<itunes:duration>00:48:21</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Yucatán — mañana 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=yucatan&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:manana:yucatan</guid>
+<pubDate>Wed, 30 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Yucatán: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1873830417288098/zc4eq49t2s5syveo4k24f3p8/noticias-con-nena-manana-30-diciembre-2026-yucatan-64k.mp3" length="23139693" type="audio/mpeg"/>
+<itunes:duration>00:48:12</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Noticias con Nena — Zacatecas — mañana 30 de diciembre de 2026</title>
+<link>https://gembasya-dotcom.github.io/?estado=zacatecas&amp;idioma=es</link>
+<guid isPermaLink="false">urn:aimoszar:noticias-con-nena:2026-12-30:manana:zacatecas</guid>
+<pubDate>Wed, 30 Dec 2026 08:11:00 -0700</pubDate>
+<description>Edición de mañana de Zacatecas: bloque local del estado, México y el mundo, fuentes citadas y réplica permanente y abierta. Agencia moszar, desde Tepic, Nayarit.</description>
+<enclosure url="https://muse.ai/files/995663493641320/1544165020953312/97x18j0ru5vfh7jvrh24o74r/noticias-con-nena-manana-30-diciembre-2026-zacatecas-64k.mp3" length="22637037" type="audio/mpeg"/>
+<itunes:duration>00:47:10</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>Cierre nocturno con Nena — Aguascalientes — 29 de diciembre de 2026</title>
 <link>https://gembasya-dotcom.github.io/?estado=aguascalientes&amp;idioma=es</link>
