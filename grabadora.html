@@ -49,14 +49,14 @@ input{width:94%}a{color:#0645ad;font-size:20px}
 </div><div class="spk"></div></div>
 <div class="keys">
 <button onclick="seek(-60)">⏪ 1 min</button><button onclick="seek(-15)">◀ 15 s</button>
-<button id="play" onclick="toggle()">▶ ESCUCHAR EN ESPAÑOL</button>
+<button id="play" onclick="toggle()">▶ ESCUCHAR</button>
 <button onclick="seek(15)">15 s ▶</button><button onclick="seek(60)">1 min ⏩</button>
 <button onclick="stopAudio()">⏹ ALTO</button><button onclick="vol(-.1)">🔉</button><button onclick="vol(.1)">🔊</button>
 <button onclick="speed()">Velocidad <span id="sp">1x</span></button>
 </div>
 <input id="bar" type="range" value="0" min="0" max="100" onchange="jump(this.value)">
 <audio id="a" preload="auto" controls style="width:94%"></audio>
-<p id="estado-audio" style="font-size:20px;font-weight:bold">Cargando automáticamente… Toque el botón grande ▶ ESCUCHAR EN ESPAÑOL</p>
+<p id="estado-audio" style="font-size:20px;font-weight:bold">Cargando automáticamente… Toque el botón grande ▶ ESCUCHAR</p>
 <div id="actualizacion-demanda" hidden style="background:#fff3cd;color:#111;border:4px solid #111;border-radius:16px;padding:16px;margin:10px 4px;font-size:22px;font-weight:bold">
 <p id="demanda-texto" style="margin:4px"></p>
 <p id="demanda-conteo" style="font-family:monospace;font-size:40px;margin:6px"></p>
@@ -122,7 +122,7 @@ let segName=null,segFp='',segN=0,segIdx=0,segTotal=0,segCache={};
 async function segUrl(i){if(segCache[i])return segCache[i];let r;try{r=await fetch('audio-seg/'+segName+'/'+(segFp?segFp+'-':'')+String(i).padStart(2,'0')+'.txt');if(!r.ok)throw new Error('segmento '+r.status)}catch(e){await new Promise(s=>setTimeout(s,1200));r=await fetch('audio-seg/'+segName+'/'+(segFp?segFp+'-':'')+String(i).padStart(2,'0')+'.txt');if(!r.ok)throw new Error('segmento '+r.status)}const t=await r.text();const bin=atob(t.trim());const bytes=new Uint8Array(bin.length);for(let j=0;j<bin.length;j++)bytes[j]=bin.charCodeAt(j);segCache[i]=URL.createObjectURL(new Blob([bytes],{type:'audio/mpeg'}));return segCache[i]}
 async function cargarSegmento(i,playIt){segIdx=i;a.src=await segUrl(i);document.getElementById('directo').href=a.src;a.load();if(playIt)await a.play();if(i+1<segN)segUrl(i+1)}
 async function cargarAudio(){a.pause();boom.classList.remove('playing');play.textContent='▶ ESCUCHAR';document.getElementById('cassette-name').textContent=nombreEstado();const _m=sel.value.match(/^seg:[^:]+:\d+:(\d+):/);document.getElementById('time').textContent='0:00 / '+(_m?fmt(+_m[1]):'0:00');document.getElementById('bar').value=0;document.getElementById('tapefill').style.width='0%';document.getElementById('estado-audio').textContent='Cargando '+sel.options[sel.selectedIndex].text+'…';
- if(sel.value.startsWith('seg:')){const[,name,n,total,fp]=sel.value.split(':');segName=name;segFp=fp||'';segN=+n;segTotal=+total;segCache={};document.getElementById('estado-audio').textContent='Cargando automáticamente… duración '+fmt(segTotal)+'. Toque el botón grande ▶ ESCUCHAR EN ESPAÑOL';try{await cargarSegmento(0,false)}catch(e){document.getElementById('estado-audio').textContent='No cargó el audio de '+nombreEstado()+'; revise su internet y toque ESCUCHAR otra vez.'}
+ if(sel.value.startsWith('seg:')){const[,name,n,total,fp]=sel.value.split(':');segName=name;segFp=fp||'';segN=+n;segTotal=+total;segCache={};document.getElementById('estado-audio').textContent='Cargando automáticamente… duración '+fmt(segTotal)+'. Toque el botón grande ▶ ESCUCHAR';try{await cargarSegmento(0,false)}catch(e){document.getElementById('estado-audio').textContent='No cargó el audio de '+nombreEstado()+'; revise su internet y toque ESCUCHAR otra vez.'}
  }else{segName=null;segN=0;segTotal=0;a.src=sel.value;document.getElementById('directo').href=sel.value;a.load()}}
 cargarAudio();
 sel.onchange=()=>{localStorage.setItem('nena-estado-grabadora',slugEstado());const q=new URLSearchParams(location.search);q.set('estado',slugEstado());history.replaceState(null,'',location.pathname+'?'+q.toString());pintarEstado();cargarAudio();play.textContent='▶ ESCUCHAR';boom.classList.remove('playing')};
@@ -233,7 +233,7 @@ async function cargarBoletines(){
   const mb=await rb.json(),mv=await rv.json();
   colaBoletines=(mb.edicion_base===mv.version&&Array.isArray(mb.boletines))?mb.boletines:[];
  }catch(e){colaBoletines=[]}
- document.getElementById('boletines-num').textContent=colaBoletines.length;
+ document.getElementById('boletines-num').textContent=colaBoletines.length;document.getElementById('boletines-caja').style.display=colaBoletines.length?'':'none';
  const lista=document.getElementById('boletines-lista');
  lista.innerHTML=colaBoletines.map(b=>'<li>'+b.hora+' · '+b.titulo+'</li>').join('');
  lista.hidden=colaBoletines.length===0;
