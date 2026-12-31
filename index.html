@@ -1176,7 +1176,7 @@
           </form>
 
           <div class="hist-meta">
-            <p id="hist-count" aria-live="polite"><b>394 programas</b> en la edición vigente</p>
+            <p id="hist-count" aria-live="polite"><b>228 programas</b> en la edición vigente</p>
 </div>
 
           <div class="program-list" id="program-list">
@@ -4100,53 +4100,7 @@
                 </div>
               </div>
             </article>
-            <article class="program-card" data-date="2026-12-23" data-edition="manana" data-time="08:11" data-search="como amanecemos con nena manana miércoles edicion internacional debut ucrania ucrania zelenski habla con trump antes de las treguas festivas" data-pais="ua" data-estado="ucrania" data-idioma="uk" data-audio="https://muse.ai/files/995663493641320/1918477519144545/oghbqnd3hraz8dtcbay2qucc/noticias-con-nena-manana-23-diciembre-2026-ucrania-uk-64k.mp3">
-              <div class="prog-date">
-                <span class="dow">Miércoles</span>
-                <span class="day">23</span>
-                <span class="my">dic · 2026</span>
-                <span class="hour">8:11 am</span>
-              </div>
-              <div class="prog-body">
-                <p class="prog-sub">Edición de la mañana · Edición internacional · Українська · 16 min 27 s</p>
-                <h3>Como amanecemos con Nena — Ucrania (Українська)</h3>
-                <p class="prog-desc">Zelenski habla con Trump antes de las treguas festivas</p>
-                <ul class="prog-topics">
-                  <li>Ucrania</li><li>Internacional</li><li>Como amanecemos</li>
-                </ul>
-                <div class="prog-foot">
-                  <span class="status-tag published"><i></i> Publicado</span>
-                  <div class="prog-links">
-                    <a class="primary" href="https://muse.ai/files/995663493641320/1918477519144545/oghbqnd3hraz8dtcbay2qucc/noticias-con-nena-manana-23-diciembre-2026-ucrania-uk-64k.mp3" target="_blank" rel="noopener noreferrer">▶ Escuchar en Українська · idioma local</a>
-                    <a href="https://gembasya-dotcom.github.io/?estado=ucrania&idioma=uk" target="_blank" rel="noopener noreferrer">Programa</a>
-                  </div>
-                </div>
-              </div>
-            </article>
-<article class="program-card" data-date="2026-12-23" data-edition="manana" data-time="08:11" data-search="como amanecemos con nena manana miércoles edicion internacional debut rusia rusia el kremlin ratifica las treguas navideñas con ucrania" data-pais="ru" data-estado="rusia" data-idioma="ru" data-audio="https://muse.ai/files/995663493641320/1246039111280637/5qfkvoryyd23o2f3uatr4fzb/noticias-con-nena-manana-23-diciembre-2026-rusia-ru-64k.mp3">
-              <div class="prog-date">
-                <span class="dow">Miércoles</span>
-                <span class="day">23</span>
-                <span class="my">dic · 2026</span>
-                <span class="hour">8:11 am</span>
-              </div>
-              <div class="prog-body">
-                <p class="prog-sub">Edición de la mañana · Edición internacional · Русский · 13 min 49 s</p>
-                <h3>Como amanecemos con Nena — Rusia (Русский)</h3>
-                <p class="prog-desc">El Kremlin ratifica las treguas navideñas con Ucrania</p>
-                <ul class="prog-topics">
-                  <li>Rusia</li><li>Internacional</li><li>Como amanecemos</li>
-                </ul>
-                <div class="prog-foot">
-                  <span class="status-tag published"><i></i> Publicado</span>
-                  <div class="prog-links">
-                    <a class="primary" href="https://muse.ai/files/995663493641320/1246039111280637/5qfkvoryyd23o2f3uatr4fzb/noticias-con-nena-manana-23-diciembre-2026-rusia-ru-64k.mp3" target="_blank" rel="noopener noreferrer">▶ Escuchar en Русский · idioma local</a>
-                    <a href="https://gembasya-dotcom.github.io/?estado=rusia&idioma=ru" target="_blank" rel="noopener noreferrer">Programa</a>
-                  </div>
-                </div>
-              </div>
-            </article>
-</div>
+            </div>
 
           <div class="hist-empty" id="hist-empty" role="status">
             <b>Sin programas con ese criterio</b>
@@ -4780,7 +4734,7 @@
           if (pTxt) pTxt.textContent = 'Escuchar en ' + langNom;
           var paisSel = (typeof pPais !== 'undefined' && pPais) ? pPais.value : 'mx';
           var localNom = (typeof IDIOMA_LOCAL !== 'undefined' && IDIOMA_LOCAL[paisSel]) ? IDIOMA_LOCAL[paisSel] : '';
-          var aviso = (langSel==='es' && localNom && localNom!=='Español') ? ' · Idioma local ('+localNom+') pendiente: por ahora se escucha en español.' : (langSel!=='es' ? ' · Idioma local.' : '');
+          var aviso = info.aviso ? info.aviso : ((langSel==='es' && localNom && localNom!=='Español') ? ' · Idioma local ('+localNom+') pendiente: por ahora se escucha en español.' : (langSel!=='es' ? ' · Idioma local.' : ''));
           if (pNow) pNow.innerHTML = 'Edición de <b>' + info.name + '</b>' + (info.fecha ? ' · ' + info.fecha : '') + ' · ' + info.dur + aviso;
         }
         var pPais = document.getElementById('player-pais'),
@@ -4793,6 +4747,71 @@
           }
         }
         REGIONES.mx = MX_OPCIONES;
+
+        /* Corrección 31 dic 2026 (orden Manuel: Not found inaceptable):
+           el selector internacional se reconstruye desde las tarjetas
+           vigentes del 30 dic (195 países). Si hoy no hay edición nueva,
+           suena la última emisión disponible en español y, cuando existe,
+           en idioma local (Arabia Saudita árabe, Barbados inglés); en el
+           resto se dice con honestidad que el idioma local está en
+           preparación. Fecha visible siempre. Nada de enlaces caducados. */
+        (function(){
+          var NATIVO_ES = {'chile':1,'venezuela':1,'cuba':1,'mexico':1,'guatemala':1,'el-salvador':1,'ecuador':1,'costa-rica':1,'colombia':1,'bolivia':1,'argentina':1,'espana':1};
+          var cards = document.querySelectorAll('.program-card[data-date="2026-12-30"][data-idioma="es"]');
+          if (!cards.length) return;
+          var nuevo = {}, paises = {};
+          cards.forEach(function(card){
+            var slug = card.getAttribute('data-estado');
+            var code = card.getAttribute('data-pais');
+            var url = card.getAttribute('data-audio');
+            if (!slug || !code || !url || url.indexOf('.mp3') < 0) return;
+            var h = card.querySelector('h3');
+            var name = h ? h.textContent.replace(/^Noticias con Nena\s*[—-]\s*/, '').trim() : slug;
+            var sub = card.querySelector('.prog-sub');
+            var durM = sub ? sub.textContent.match(/(\d+\s*min\s*\d+\s*s|\d+\s*min|\d+\s*s)\s*$/) : null;
+            var dur = durM ? durM[1] : '';
+            var localLinks = [];
+            card.querySelectorAll('a[href*="-64k.mp3"]').forEach(function(a){
+              var m = a.getAttribute('href').match(/-(ar|en)-64k\.mp3$/);
+              if (m && a.getAttribute('href') !== url) localLinks.push([m[1], a.getAttribute('href')]);
+            });
+            var pendiente = !NATIVO_ES[slug] && !localLinks.length;
+            nuevo[slug + '-es'] = {
+              name: name, dur: dur,
+              fecha: 'Miércoles 30 de diciembre de 2026 · última emisión disponible',
+              url: url, pendienteLocal: pendiente,
+              aviso: pendiente ? ' · Idioma local en preparación: por ahora se escucha en español.' : ''
+            };
+            localLinks.forEach(function(pair){
+              nuevo[slug + '-' + pair[0]] = {
+                name: name, dur: dur,
+                fecha: 'Miércoles 30 de diciembre de 2026 · última emisión disponible',
+                url: pair[1], aviso: ' · Idioma local.'
+              };
+            });
+            if (code !== 'mx') paises[code] = [slug, name];
+          });
+          if (!Object.keys(nuevo).length) return;
+          INTL = nuevo;
+          for (var k in INTL) LATEST[k] = INTL[k];
+          if (INTL['estados-unidos-es']) LATEST['california'] = INTL['estados-unidos-es'];
+          for (var code in paises) REGIONES[code] = [paises[code]];
+          if (pPais){
+            var actual = pPais.value;
+            var lista = Object.keys(paises).map(function(c){ return [c, paises[c][1]]; });
+            lista.sort(function(a,b){ return a[1].localeCompare(b[1], 'es'); });
+            pPais.innerHTML = '';
+            var omx = document.createElement('option');
+            omx.value = 'mx'; omx.textContent = 'México';
+            pPais.appendChild(omx);
+            lista.forEach(function(pair){
+              var o = document.createElement('option');
+              o.value = pair[0]; o.textContent = pair[1];
+              pPais.appendChild(o);
+            });
+            pPais.value = (actual === 'mx' || paises[actual]) ? actual : 'mx';
+          }
+        })();
         var NOMBRES_IDIOMA = {es:'Español', en:'English', fr:'Français', zh:'中文', hi:'हिन्दी', ar:'العربية', de:'Deutsch', pt:'Português', it:'Italiano', ja:'日本語', ko:'한국어', he:'עברית', ru:'Русский', uk:'Українська', tr:'Türkçe', nl:'Nederlands', mg:'Malagasy'};
         var CODIGO_IDIOMA_LOCAL = {mx:'es',us:'en',ca:'en',gt:'es',sv:'es',hn:'es',ni:'es',cu:'es',jm:'en',do:'es',pa:'es',pe:'es',ag:'en',ar:'es',bb:'en',bo:'es',br:'pt',bs:'en',bz:'en',cl:'es',cn:'zh',co:'es',cr:'es',de:'de',dm:'en',ec:'es',eg:'ar',es:'es',fr:'fr',gb:'en',gd:'en',gy:'en',ht:'fr',il:'he',in:'hi',it:'it',jp:'ja',kn:'en',kr:'ko',kw:'ar',lc:'en',mg:'fr',mz:'pt',ng:'en',pt:'pt',py:'es',qa:'ar',ru:'ru',sa:'ar',sr:'nl',tr:'tr',tt:'en',ua:'uk',uy:'es',vc:'en',ve:'es',za:'en',au:'en',fj:'en',fm:'en',ki:'en',mh:'en',nr:'en',nz:'en',pg:'en',pw:'en',sb:'en',to:'en',tv:'en',vu:'en',ws:'en'};
         var IDIOMA_LOCAL = {mx:'Español',us:'English',ca:'English / Français',gt:'Español',sv:'Español',hn:'Español',ni:'Español',cu:'Español',jm:'English',do:'Español',pa:'Español',pe:'Español',ag:'English',ar:'Español',bb:'English',bo:'Español',br:'Português',bs:'English',bz:'English',cl:'Español',cn:'中文',co:'Español',cr:'Español',de:'Deutsch',dm:'English',ec:'Español',eg:'العربية',es:'Español',fr:'Français',gb:'English',gd:'English',gy:'English',ht:'Français / Kreyòl',il:'עברית',in:'हिन्दी',it:'Italiano',jp:'日本語',kn:'English',kr:'한국어',kw:'العربية',lc:'English',mg:'Malagasy / Français',mz:'Português',ng:'English',pt:'Português',py:'Español',qa:'العربية',ru:'Русский',sa:'العربية',sr:'Nederlands',tr:'Türkçe',tt:'English',ua:'Українська',uy:'Español',vc:'English',ve:'Español',za:'English',au:'English',fj:'English / Fijian',fm:'English',ki:'English / Kiribati',mh:'English / Marshallese',nr:'English / Nauruan',nz:'English',pg:'English / Tok Pisin',pw:'English / Palauan',sb:'English / Pijin',to:'English / Tongan',tv:'English / Tuvaluan',vu:'English / Bislama',ws:'English / Samoan'};
@@ -4810,6 +4829,8 @@
           }
           if (esperado && esperado !== 'es' && !vistos[esperado]){
             out.push([esperado + '-pendiente', (IDIOMA_LOCAL[pais] || NOMBRES_IDIOMA[esperado] || esperado) + ' · idioma local pendiente', true]);
+          } else if (!esperado && INTL[region + '-es'] && INTL[region + '-es'].pendienteLocal){
+            out.push(['local-pendiente', 'Idioma local pendiente · por ahora en español', true]);
           }
           return out;
         }
@@ -4826,6 +4847,11 @@
           var defecto = { mx:'nayarit', us:'texas', ca:'ontario', gt:'guatemala', sv:'el-salvador', hn:'honduras', ni:'nicaragua', cu:'cuba', jm:'jamaica', do:'republica-dominicana', pa:'panama', pe:'peru' }[pPais.value] || 'nayarit';
           var ok = false;
           for (var j = 0; j < lista.length; j++){ if (lista[j][0] === anterior) ok = true; }
+          if (!ok && lista.length && lista[0][0] !== defecto){
+            var enLista = false;
+            for (var j3 = 0; j3 < lista.length; j3++){ if (lista[j3][0] === defecto) enLista = true; }
+            if (!enLista) defecto = lista[0][0];
+          }
           pSel.value = (anterior && ok) ? anterior : defecto;
         }
         function rebuildIdioma(){
@@ -4882,7 +4908,16 @@
             else if (slug === 'republica-dominicana') pais = 'do';
             else if (slug === 'panama') pais = 'pa';
             else if (slug === 'peru') pais = 'pe';
-            else pais = 'mx';
+            else {
+              pais = 'mx';
+              for (var rc in REGIONES){
+                var rl = REGIONES[rc] || [];
+                for (var ri = 0; ri < rl.length; ri++){
+                  if (rl[ri][0] === slug){ pais = rc; break; }
+                }
+                if (pais !== 'mx') break;
+              }
+            }
           }
           if (!REGIONES[pais]) pais = 'mx';
           if (pPais){ pPais.value = pais; rebuildRegiones(false); }
