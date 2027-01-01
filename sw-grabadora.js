@@ -1,4 +1,4 @@
-const C='grabadora-v94';
+const C='grabadora-v95';
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(['grabadora.html','grabadora-instalar.js','grabadora-version.json','manifest-grabadora.json','icon-192.png','icon-512.png'])));self.skipWaiting()});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==C).map(k=>caches.delete(k)))).then(()=>clients.claim())));
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(u.origin!==self.location.origin||e.request.destination==='audio'||e.request.destination==='video'||e.request.headers.has('range')||!e.request.url.startsWith('http')||e.request.url.includes('index.html')||e.request.url.includes('audio-seg/')||e.request.url.includes('audio-boletines/')||e.request.url.includes('boletines.json')||e.request.url.includes('grabadora-estados.json'))return;e.respondWith(fetch(e.request,{cache:'no-store'}).catch(()=>caches.match(e.request)))});
