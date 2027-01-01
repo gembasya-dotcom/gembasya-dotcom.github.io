@@ -4,14 +4,67 @@
 <meta name="description" content="Aprende español mexicano con canciones: Amor de lejos, La Chona y una canción por estado. Versiones legítimas enlazadas, glosario, ejercicios A2-C1. Learn Mexican Spanish with songs.">
 <meta property="og:title" content="Español mexicano en canciones"><meta property="og:description" content="Cultura y riqueza literaria a través de canciones populares de México, para estudiantes de español. Sección fija de los viernes, Agencia moszar.">
 <style>body{font-family:system-ui,sans-serif;max-width:56rem;margin:auto;padding:1rem;line-height:1.55}h1{font-size:2rem}.card{border:1px solid #ccc;border-radius:.75rem;padding:1rem;margin:.75rem 0}a{color:#8a1538}nav a{margin-right:.75rem}audio{width:100%;margin:.5rem 0}</style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Español mexicano en canciones","inLanguage":["es","en"],"author":{"@type":"Organization","name":"Agencia moszar"},"datePublished":"2026-12-25"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Español mexicano en canciones","inLanguage":["es","en"],"author":{"@type":"Organization","name":"Agencia moszar"},"datePublished":"2026-12-25"}
+const _ep02Chunks=5;
+let _ep02Listo=false,_ep02Cargando=null;
+async function cargarEp02(){
+ if(_ep02Listo)return document.getElementById('au-episodio-02');
+ if(_ep02Cargando)return _ep02Cargando;
+ _ep02Cargando=(async()=>{
+  const est=document.getElementById('estado-episodio-02');
+  const a=document.getElementById('au-episodio-02');
+  try{
+   let hechas=0;
+   const partes=await Promise.all(Array.from({length:_ep02Chunks},async(_,i)=>{
+    const r=await fetch('audio-b64/espanol-mexicano-canciones/episodio-02-'+String(i).padStart(2,'0')+'.txt?v=ep02-20270101');
+    if(!r.ok)throw new Error(r.status); const t=await r.text(); hechas++;
+    if(est)est.textContent='Cargando audio… '+hechas+' de '+_ep02Chunks; return t.replace(/\s/g,'');}));
+   const bin=atob(partes.join('')); const bytes=new Uint8Array(bin.length);
+   for(let i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+   a.src=URL.createObjectURL(new Blob([bytes],{type:'audio/mpeg'}));
+   a.preload='metadata'; a.load();
+   await new Promise(res=>{a.onloadedmetadata=res;a.onerror=res;setTimeout(res,8000);});
+   a.style.display='block'; if(est)est.textContent='Audio listo: duración real '+Math.floor(a.duration/60)+':'+String(Math.round(a.duration%60)).padStart(2,'0')+'.';
+   _ep02Listo=true; return a;
+  }catch(e){ if(est)est.textContent='No cargó. Revisa tu conexión y pulsa el botón grande para reintentar.'; _ep02Cargando=null; throw e; }
+ })();
+ return _ep02Cargando;
+}
+async function reproducirEp02(btn){
+ const t=btn.textContent; btn.disabled=true; btn.textContent='Cargando…';
+ try{ const a=await cargarEp02(); await a.play(); btn.textContent=t; }
+ catch(e){ btn.textContent='Reintentar ▶ ESCUCHAR EPISODIO 02 (5:00)'; }
+ btn.disabled=false;
+}
+</script>
 </head><body>
 <header><h1>Español mexicano en canciones</h1>
 <p>Una experiencia cultural y de riqueza literaria a través de canciones populares, para quienes estudian el español de México. Primero con el corazón, después con la gramática. <strong>Sección fija de los viernes</strong>, desde Tepic, Nayarit, para México y el mundo.</p>
 <p lang="en"><em>Learn Mexican Spanish through its songs: one representative song per state, legitimate versions linked, glossary and exercises A2–C1. New episode every Friday.</em></p>
-<nav><a href="#episodio-01">Episodio 01</a><a href="#calendario">Calendario</a><a href="#niveles">Por nivel</a><a href="#estados">Por estado</a><a href="#temas">Por tema</a><a href="#derechos">Derechos</a></nav>
+<nav><a href="#episodio-02">Episodio 02</a><a href="#episodio-01">Episodio 01</a><a href="#calendario">Calendario</a><a href="#niveles">Por nivel</a><a href="#estados">Por estado</a><a href="#temas">Por tema</a><a href="#derechos">Derechos</a></nav>
 <p><strong>Presentación incluida en el episodio final.</strong></p>
 </header>
+
+<section id="episodio-02"><h2>Episodio 02 — La Chona: métrica que baila</h2>
+<p><strong>Viernes 1 de enero de 2027 · Nivel B2 · Los Tucanes de Tijuana.</strong> Empezamos el año bailando con la métrica: dos bloques de siete golpes, «y la Chona se mueve» y «y la gente le grita», como dos pasos de baile. La métrica no es solo regla de libros: es memoria del cuerpo, y por eso quien aprende español puede entrar al coro sin miedo.</p>
+<p><strong>Escuchar como va al aire (Nena y Alex, 5:00):</strong> fragmento breve de la canción antes de los comentarios, la canción muy bajita de fondo durante el análisis y otro fragmento después. No es la canción completa. Crédito: Los Tucanes de Tijuana, audio oficial Master Q Music.</p>
+<p><strong>Duración: 5:00</strong> · <span id="estado-episodio-02">Pulsa el botón grande: el audio carga en segundos y el reproductor mostrará 5:00.</span></p><audio id="au-episodio-02" controls preload="none" style="width:100%;display:none"></audio><p><button id="btn-episodio-02" style="font-size:1.4em;padding:.8em 1.2em;width:100%" onclick="reproducirEp02(this)">▶ ESCUCHAR EPISODIO 02 COMO VA AL AIRE (5:00)</button></p>
+<h3>Lo que sí es verdad / Lo que no está probado</h3>
+<p><strong>Lo que sí es verdad:</strong> el estribillo se sostiene en frases cortas y parejas que el oído anticipa; en el español mexicano hablado las palabras se enlazan y el ritmo manda sobre la separación escrita, por eso se aprende por bloques, primero el golpe y luego el sentido.</p>
+<p><strong>Lo que no está probado:</strong> que contar sílabas baste para bailar o para hablar: la métrica ayuda a entrar al coro, pero el español de la fiesta, la calle y la familia se aprende escuchando y practicando con frases propias.</p>
+<h3>Glosario del episodio</h3>
+<ul>
+<li><strong>Hemistiquio:</strong> cada mitad de un verso partido en dos.</li>
+<li><strong>Métrica:</strong> medida y ritmo de los versos; aquí, bloques de siete golpes.</li>
+<li><strong>Fraseo:</strong> manera de agrupar las palabras al cantar o hablar.</li>
+<li><strong>Dislocación acentual:</strong> desplazamiento del acento cuando la frase se acelera.</li>
+<li><strong>Estribillo:</strong> parte que se repite y todo el mundo reconoce.</li>
+</ul>
+<h3>Versiones legítimas para escuchar</h3>
+<p><a rel="noopener" target="_blank" href="https://www.youtube.com/watch?v=4gqBMQen0HY">Los Tucanes de Tijuana — «La Chona» (YouTube, audio oficial, Master Q Music)</a> · <a rel="noopener" target="_blank" href="https://music.apple.com/us/album/la-chona/1301513525?i=1301513530">«La Chona» en Apple Music (℗2017 Master Q)</a></p>
+<h3>Ejercicio</h3>
+<p><strong>A2–B1:</strong> palmadas en siete tiempos y frases propias de movimiento. <strong>B2:</strong> cambia el verbo y mantén el ritmo de siete y siete. <strong>C1:</strong> observa dónde cae el acento cuando la frase se acelera y compáralo con la conversación tranquila.</p>
+</section>
 
 <section id="episodio-01"><h2>Episodio 01 — Amor de lejos: la palabra que no se dice</h2>
 <p><strong>Viernes 25 de diciembre de 2026 · Nivel B2–C1 · Salvador Flores Rivera, Chava Flores.</strong> Refrán, pausa alburesca, eufemismo e implicatura: «amor de lejos es de pen…sarse». El oyente completa la palabra fuerte en su cabeza; el cantante la desvía con ingenio.</p>
@@ -39,7 +92,7 @@
 <section id="calendario"><h2>Calendario de los viernes — Temporada 1</h2>
 <ul>
 <li>25 dic 2026 — Amor de lejos (Chava Flores) · <strong>al aire</strong></li>
-<li>1 ene 2027 — La Chona</li>
+<li>1 ene 2027 — La Chona (Los Tucanes de Tijuana) · <strong>al aire</strong></li>
 <li>8 ene — Cielito lindo</li>
 <li>15 ene — La Bamba</li>
 <li>22 ene — El Sonidito</li>
@@ -66,7 +119,7 @@
 
 <section id="derechos"><h2>Derechos y créditos</h2>
 <p>Enlazamos a canales oficiales, sellos, plataformas con licencia e instituciones. No descargamos ni reemitimos audio ajeno ni letras completas; fragmentos breves solo para comentario y enseñanza. Crédito a autores e intérpretes en cada ficha. Derecho de réplica permanente y abierto: aimoszar@gmail.com · +52 813 209 1419.</p></section>
-<footer><p>Agencia moszar · Noticias con Nena · <a href="https://gembasya-dotcom.github.io/">Inicio</a> · Actualizado: 26 de diciembre de 2026, Tepic, Nayarit.</p></footer>
+<footer><p>Agencia moszar · Noticias con Nena · <a href="https://gembasya-dotcom.github.io/">Inicio</a> · Actualizado: 1 de enero de 2027, Tepic, Nayarit.</p></footer>
 <script>
 const _finalChunks=5;
 let _finalListo=false,_finalCargando=null;
